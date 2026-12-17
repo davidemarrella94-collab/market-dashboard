@@ -104,6 +104,22 @@
     "^BVSP": [
       "Bovespa",
       "Americas"
+    ],
+    "ES=F": [
+      "S&P 500 fut",
+      "Futures"
+    ],
+    "NQ=F": [
+      "Nasdaq 100 fut",
+      "Futures"
+    ],
+    "YM=F": [
+      "Dow fut",
+      "Futures"
+    ],
+    "RTY=F": [
+      "Russell 2000 fut",
+      "Futures"
     ]
   },
   "news_queries": {
@@ -128,7 +144,11 @@
     "CL=F": "TVC:USOIL",
     "BZ=F": "TVC:UKOIL",
     "^VIX": "TVC:VIX",
-    "^GSPC": "SP:SPX"
+    "^GSPC": "SP:SPX",
+    "ES=F": "CME_MINI:ES1!",
+    "NQ=F": "CME_MINI:NQ1!",
+    "YM=F": "CBOT_MINI:YM1!",
+    "RTY=F": "CME_MINI:RTY1!"
   },
   "calendar_currencies": [
     "USD",
