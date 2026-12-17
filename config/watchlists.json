@@ -5,7 +5,7 @@
       "NVDA": "Nvidia", "MSFT": "Microsoft", "AAPL": "Apple", "GOOGL": "Alphabet", "AMZN": "Amazon", "META": "Meta",
       "AVGO": "Broadcom", "TSLA": "Tesla", "BRK-B": "Berkshire Hathaway", "LLY": "Eli Lilly", "JPM": "JPMorgan", "WMT": "Walmart"}},
     {"id": "eu", "name": "Europe largest", "tickers": {
-      "ASML.AS": "ASML", "SAP.DE": "SAP", "MC.PA": "LVMH", "NOVO-B.CO": "Novo Nordisk", "NESN.SW": "Nestle", "ROG.SW": "Roche",
+      "ASML.AS": "ASML", "SAP.DE": "SAP", "MC.PA": "LVMH", "NOVO-B.CO": "Novo Nordisk", "NESN.SW": "Nestle", "ROP.SW": "Roche",
       "NOVN.SW": "Novartis", "AZN.L": "AstraZeneca", "HSBA.L": "HSBC", "SHEL.L": "Shell", "SIE.DE": "Siemens", "OR.PA": "L'Oreal",
       "RMS.PA": "Hermes", "TTE.PA": "TotalEnergies"}},
     {"id": "jp", "name": "Japan largest", "tickers": {

@@ -114,7 +114,6 @@
   },
   "tv_fallback": {
     "DX-Y.NYB": "TVC:DXY",
-    "ROG.SW": "SIX:ROG",
     "EURUSD=X": "FX_IDC:EURUSD",
     "USDJPY=X": "FX_IDC:USDJPY",
     "GBPUSD=X": "FX_IDC:GBPUSD",
