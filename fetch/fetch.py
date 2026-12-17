@@ -511,6 +511,46 @@ def corp_events(tickers: list[str]) -> dict[str, dict]:
     return ev
 
 
+# ---------------------------------------------------------------- policy rates, automatic
+POLICY_SYMS = {"fed": ["ECONOMICS:USINTR"], "ecb": ["ECONOMICS:EUDIR", "ECONOMICS:EUDFR", "ECONOMICS:EUINTR"], "boe": ["ECONOMICS:GBINTR"],
+               "boj": ["ECONOMICS:JPINTR"], "snb": ["ECONOMICS:CHINTR"]}
+
+
+def auto_policy_rates(banks: list[dict]) -> list[dict]:
+    """Current policy rates from TradingView's economics series, so a decision shows up without anyone editing the config.
+    A change against our stored history becomes the 'last move'; a meeting that passes without a change becomes a hold."""
+    path = DATA / "policy_history.json"
+    hist = json.loads(path.read_text()) if path.exists() else {}
+    syms = [x for v in POLICY_SYMS.values() for x in v]
+    got = tv_scan(syms, ["close", "description"])
+    today, notes = TODAY.isoformat(), []
+    for b in banks:
+        sym = next((x for x in POLICY_SYMS.get(b["id"], []) if isinstance((got.get(x) or {}).get("close"), (int, float))), None)
+        if not sym:
+            notes.append(f"{b['id']}: no series")
+            continue
+        val = round(float(got[sym]["close"]), 3)
+        h = hist.setdefault(b["id"], {"sym": sym, "rate": None, "last_move": b.get("last_move"), "seen": None})
+        if h.get("sym") != sym:  # series changed (e.g. deposit vs refi): restart rather than invent a move
+            h.update({"sym": sym, "rate": None})
+        if h["rate"] is None:
+            h["rate"] = val
+        elif abs(val - h["rate"]) > 1e-6:
+            h["last_move"] = f"{(val - h['rate']) * 100:+.0f}bp, seen {today}"
+            h["rate"] = val
+        else:
+            passed = [m for m in (b.get("meetings") or []) if (h.get("seen") or b.get("as_of") or "") < m <= today]
+            if passed and h.get("seen"):
+                h["last_move"] = f"hold on {passed[-1]}"
+        h["seen"] = today
+        b["rate"] = f"{val - 0.25:.2f}-{val:.2f}" if b["id"] == "fed" else f"{val:.2f}"
+        b["last_move"], b["as_of"], b["rate_src"] = h["last_move"], today, f"auto: {sym} ({got[sym].get('description')})"
+        notes.append(f"{b['id']}={val} via {sym}")
+    path.write_text(json.dumps(hist, indent=1))
+    LOG.append({"source": "  Policy rates (automatic)", "ok": all("no series" not in n for n in notes), "n": len(notes), "ms": 0, "error": "; ".join(notes)[:400]})
+    return banks
+
+
 # ---------------------------------------------------------------- central banks
 def central_banks(cfg: dict, cal: list[dict], strips: list[dict]) -> list[dict]:
     front = {}
@@ -520,7 +560,12 @@ def central_banks(cfg: dict, cal: list[dict], strips: list[dict]) -> list[dict]:
             front[curve] = rows
     curve_of = {"USD": "SOFR", "EUR": "EURIBOR", "GBP": "SONIA"}
     out = []
-    for b in cfg["banks"]:
+    banks = [dict(b) for b in cfg["banks"]]
+    try:
+        banks = auto_policy_rates(banks)
+    except Exception as e:  # noqa: BLE001
+        LOG.append({"source": "  Policy rates (automatic)", "ok": False, "n": 0, "ms": 0, "error": f"{type(e).__name__}: {e}"[:300]})
+    for b in banks:
         row = dict(b)
         row["config_as_of"] = b.get("as_of")
         today = TODAY.isoformat()
