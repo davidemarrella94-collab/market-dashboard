@@ -1,0 +1,38 @@
+{
+ "query": "roche",
+ "at": "2026-12-17T13:54:54+00:00",
+ "source": "Yahoo Finance",
+ "results": [
+  {
+   "symbol": "ROP.SW",
+   "name": "Roche Holding AG",
+   "exchange": "Swiss",
+   "type": "Equity"
+  },
+  {
+   "symbol": "RHHBY",
+   "name": "Roche Holding AG",
+   "exchange": "OQX",
+   "type": "Equity"
+  },
+  {
+   "symbol": "RO.SW",
+   "name": "Roche Holding AG",
+   "exchange": "Swiss",
+   "type": "Equity"
+  },
+  {
+   "symbol": "ORNAX",
+   "name": "Invesco Rochester Municipal Opps A",
+   "exchange": "NASDAQ",
+   "type": "Fund"
+  },
+  {
+   "symbol": "RMUNX",
+   "name": "Invesco Rochester New York Municipals A",
+   "exchange": "NASDAQ",
+   "type": "Fund"
+  }
+ ],
+ "errors": []
+}
