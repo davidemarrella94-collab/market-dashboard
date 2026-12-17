@@ -1,0 +1,6 @@
+yahoo_q2: 429 acao=None len=19 body='Too Many Requests\r\n'
+yahoo_q1: 429 acao=None len=19 body='Too Many Requests\r\n'
+yahoo_autoc: 404 acao=None len=4907 body='<!DOCTYPE html>\n<html lang="en-us">\n  <head>\n    <meta http-equiv="content-type" content="text/html; charset=UTF-8">\n    <meta charset="utf-'
+tv_search: 403 acao=https://davidemarrella94-collab.github.io len=548 body='<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</h'
+tv_search_old: 403 acao=https://davidemarrella94-collab.github.io len=548 body='<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</h'
+openfigi: 200 acao=None body='{"data":[{"figi":"BBG00LD4DC27","name":"ROCHE BOBOIS SA","ticker":"RBOP","exchCode":"PO","compositeFIGI":"BBG00LD4DC18","securityType":"Common Stock","marketSector":"Equity","shareClassFIGI":"BBG001SH'
