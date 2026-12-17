@@ -1,0 +1,38 @@
+{
+ "query": "enr",
+ "at": "2026-12-17T14:07:54+00:00",
+ "source": "Yahoo Finance",
+ "results": [
+  {
+   "symbol": "ENR",
+   "name": "Energizer Holdings, Inc.",
+   "exchange": "NYSE",
+   "type": "Equity"
+  },
+  {
+   "symbol": "ENRD",
+   "name": "Einride AB (publ)",
+   "exchange": "NASDAQ",
+   "type": "Equity"
+  },
+  {
+   "symbol": "ENR.DE",
+   "name": "Siemens Energy AG",
+   "exchange": "XETRA",
+   "type": "Equity"
+  },
+  {
+   "symbol": "ENR.F",
+   "name": "Siemens Energy AG",
+   "exchange": "Frankfurt",
+   "type": "Equity"
+  },
+  {
+   "symbol": "ENRG.JK",
+   "name": "PT Energi Mega Persada Tbk",
+   "exchange": "Jakarta",
+   "type": "Equity"
+  }
+ ],
+ "errors": []
+}
