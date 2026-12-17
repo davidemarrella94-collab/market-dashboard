@@ -470,7 +470,7 @@ def ticker_news(tickers: dict[str, str]) -> dict[str, list[dict]]:
     """Latest headlines per watchlist name (Google News search), refreshed at most once an hour."""
     path = DATA / "ticker_news.json"
     cache = json.loads(path.read_text()) if path.exists() else {}
-    fresh = cache.get("at") and (NOW - dt.datetime.fromisoformat(cache["at"])).total_seconds() < 3300
+    fresh = cache.get("at") and (NOW - dt.datetime.fromisoformat(cache["at"])).total_seconds() < 7000
     if fresh and set(tickers) <= set(cache.get("news", {})):
         return {t: v for t, v in cache["news"].items() if t in tickers and v}
     out, errs = {}, 0
@@ -482,7 +482,7 @@ def ticker_news(tickers: dict[str, str]) -> dict[str, list[dict]]:
             errs += 1
             if errs > 8:
                 break
-        time.sleep(0.25)
+        time.sleep(0.6)
     got = {t: v for t, v in out.items() if v}
     if got:
         path.write_text(json.dumps({"at": NOW.isoformat(), "news": {t: out.get(t, []) for t in tickers}}))
@@ -584,11 +584,30 @@ def main():
 
     cal = step("Calendar (ForexFactory feed)", lambda: ff_calendar(uni["calendar_currencies"]), [])
 
+    npath = DATA / "news_cache.json"
+    ncache = json.loads(npath.read_text()) if npath.exists() else {}
+
+    def cached(key, fn):
+        """Google News rate-limits now and then: keep the last good headlines instead of blanking the panel."""
+        try:
+            res = fn()
+            if res:
+                ncache[key] = res
+                return res
+        except Exception as e:  # noqa: BLE001
+            if ncache.get(key):
+                LOG.append({"source": f"  News: {key} served from last good run", "ok": True, "n": len(ncache[key]), "ms": 0, "error": str(e)[:120]})
+                return ncache[key]
+            raise
+        return ncache.get(key, [])
+
     news = {}
     for key, query in uni["news_queries"].items():
-        news[key] = step(f"News: {key}", lambda query=query: gnews(query), [])
-    news["world"] = step("News: world", lambda: gtopic("WORLD"), [])
-    news["business"] = step("News: business", lambda: gtopic("BUSINESS"), [])
+        news[key] = step(f"News: {key}", lambda key=key, query=query: cached(key, lambda: gnews(query)), [])
+        time.sleep(0.5)
+    news["world"] = step("News: world", lambda: cached("world", lambda: gtopic("WORLD")), [])
+    news["business"] = step("News: business", lambda: cached("business", lambda: gtopic("BUSINESS")), [])
+    npath.write_text(json.dumps(ncache))
     tnews = step("News: watchlist tickers", lambda: ticker_news(wl_tickers), {})
     events = step("Corporate events (earnings, dividends)", lambda: corp_events(list(wl_tickers)), {})
 
