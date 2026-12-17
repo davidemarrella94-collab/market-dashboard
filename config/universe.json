@@ -1,18 +1,142 @@
 {
-  "fx": {"EURUSD=X": "EUR/USD", "USDJPY=X": "USD/JPY", "GBPUSD=X": "GBP/USD", "USDCHF=X": "USD/CHF", "EURGBP=X": "EUR/GBP",
-         "EURJPY=X": "EUR/JPY", "EURCHF=X": "EUR/CHF", "GBPJPY=X": "GBP/JPY", "GBPCHF=X": "GBP/CHF", "CHFJPY=X": "CHF/JPY", "DX-Y.NYB": "Dollar index"},
-  "commodities": {"GC=F": "Gold", "CL=F": "WTI crude", "BZ=F": "Brent crude", "NG=F": "US nat gas", "SI=F": "Silver", "HG=F": "Copper"},
+  "fx": {
+    "EURUSD=X": "EUR/USD",
+    "USDJPY=X": "USD/JPY",
+    "GBPUSD=X": "GBP/USD",
+    "USDCHF=X": "USD/CHF",
+    "EURGBP=X": "EUR/GBP",
+    "EURJPY=X": "EUR/JPY",
+    "EURCHF=X": "EUR/CHF",
+    "GBPJPY=X": "GBP/JPY",
+    "GBPCHF=X": "GBP/CHF",
+    "CHFJPY=X": "CHF/JPY",
+    "DX-Y.NYB": "Dollar index"
+  },
+  "commodities": {
+    "GC=F": "Gold",
+    "CL=F": "WTI crude",
+    "BZ=F": "Brent crude",
+    "NG=F": "US nat gas",
+    "SI=F": "Silver",
+    "HG=F": "Copper"
+  },
   "indices": {
-    "^GSPC": ["S&P 500", "US"], "^NDX": ["Nasdaq 100", "US"], "^DJI": ["Dow Jones", "US"], "^RUT": ["Russell 2000", "US"], "^VIX": ["VIX", "US"],
-    "^STOXX50E": ["Euro Stoxx 50", "Europe"], "^STOXX": ["STOXX 600", "Europe"], "^GDAXI": ["DAX", "Europe"], "^FCHI": ["CAC 40", "Europe"],
-    "^FTSE": ["FTSE 100", "Europe"], "FTSEMIB.MI": ["FTSE MIB", "Europe"], "^SSMI": ["SMI", "Europe"], "^IBEX": ["IBEX 35", "Europe"],
-    "^N225": ["Nikkei 225", "Asia"], "^KS11": ["KOSPI", "Asia"], "^HSI": ["Hang Seng", "Asia"], "000001.SS": ["Shanghai Comp", "Asia"],
-    "^NSEI": ["Nifty 50", "Asia"], "^AXJO": ["ASX 200", "Asia"], "^GSPTSE": ["TSX", "Americas"], "^BVSP": ["Bovespa", "Americas"]},
+    "^GSPC": [
+      "S&P 500",
+      "US"
+    ],
+    "^NDX": [
+      "Nasdaq 100",
+      "US"
+    ],
+    "^DJI": [
+      "Dow Jones",
+      "US"
+    ],
+    "^RUT": [
+      "Russell 2000",
+      "US"
+    ],
+    "^VIX": [
+      "VIX",
+      "US"
+    ],
+    "^STOXX50E": [
+      "Euro Stoxx 50",
+      "Europe"
+    ],
+    "^STOXX": [
+      "STOXX 600",
+      "Europe"
+    ],
+    "^GDAXI": [
+      "DAX",
+      "Europe"
+    ],
+    "^FCHI": [
+      "CAC 40",
+      "Europe"
+    ],
+    "^FTSE": [
+      "FTSE 100",
+      "Europe"
+    ],
+    "FTSEMIB.MI": [
+      "FTSE MIB",
+      "Europe"
+    ],
+    "^SSMI": [
+      "SMI",
+      "Europe"
+    ],
+    "^IBEX": [
+      "IBEX 35",
+      "Europe"
+    ],
+    "^N225": [
+      "Nikkei 225",
+      "Asia"
+    ],
+    "^KS11": [
+      "KOSPI",
+      "Asia"
+    ],
+    "^HSI": [
+      "Hang Seng",
+      "Asia"
+    ],
+    "000001.SS": [
+      "Shanghai Comp",
+      "Asia"
+    ],
+    "^NSEI": [
+      "Nifty 50",
+      "Asia"
+    ],
+    "^AXJO": [
+      "ASX 200",
+      "Asia"
+    ],
+    "^GSPTSE": [
+      "TSX",
+      "Americas"
+    ],
+    "^BVSP": [
+      "Bovespa",
+      "Americas"
+    ]
+  },
   "news_queries": {
     "fed": "Fed official comments OR Federal Reserve governor says",
     "ecb": "ECB official comments OR ECB Governing Council says",
     "boe": "Bank of England MPC comments OR BoE says",
-    "geopolitics": "geopolitics OR sanctions OR ceasefire OR conflict OR summit"},
-  "tv_fallback": {"DX-Y.NYB": "TVC:DXY", "ROG.SW": "SIX:ROG"},
-  "calendar_currencies": ["USD", "EUR", "GBP", "JPY", "CHF", "CNY"]
+    "geopolitics": "geopolitics OR sanctions OR ceasefire OR conflict OR summit"
+  },
+  "tv_fallback": {
+    "DX-Y.NYB": "TVC:DXY",
+    "ROG.SW": "SIX:ROG",
+    "EURUSD=X": "FX_IDC:EURUSD",
+    "USDJPY=X": "FX_IDC:USDJPY",
+    "GBPUSD=X": "FX_IDC:GBPUSD",
+    "USDCHF=X": "FX_IDC:USDCHF",
+    "EURGBP=X": "FX_IDC:EURGBP",
+    "EURJPY=X": "FX_IDC:EURJPY",
+    "EURCHF=X": "FX_IDC:EURCHF",
+    "GBPJPY=X": "FX_IDC:GBPJPY",
+    "GBPCHF=X": "FX_IDC:GBPCHF",
+    "CHFJPY=X": "FX_IDC:CHFJPY",
+    "GC=F": "TVC:GOLD",
+    "CL=F": "TVC:USOIL",
+    "BZ=F": "TVC:UKOIL",
+    "^VIX": "TVC:VIX",
+    "^GSPC": "SP:SPX"
+  },
+  "calendar_currencies": [
+    "USD",
+    "EUR",
+    "GBP",
+    "JPY",
+    "CHF",
+    "CNY"
+  ]
 }
