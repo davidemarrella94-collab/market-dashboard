@@ -210,16 +210,20 @@ TV_YIELDS = {"USD": "US", "EUR": "DE", "GBP": "GB"}
 def tv_strip(curve: str) -> list[dict]:
     cons = quarterly_contracts(10)
     want = {f"{root}{MONTH_CODES[m]}{y}": (root, y, m) for root in TV_ROOTS[curve] for y, m in cons}
-    got = tv_scan(list(want), ["close", "change_abs", "description", "update_mode"])
+    got = tv_scan(list(want), ["close", "change_abs", "description", "update_mode", "Perf.W"])
     by_root: dict[str, list[dict]] = {}
     for sym, d in got.items():
         root, y, m = want[sym]
         px = d.get("close")
         if not isinstance(px, (int, float)) or not 90 < px < 101:
             continue
-        ch = d.get("change_abs")
+        ch, pw = d.get("change_abs"), d.get("Perf.W")
+        wk_px = px / (1 + pw / 100) if isinstance(pw, (int, float)) and pw > -50 else None  # price one week ago from the weekly % change
         by_root.setdefault(root, []).append({"curve": curve, "contract": f"{dt.date(y, m, 1):%b %y}", "sort": y * 100 + m, "price": rnd(px, 4),
                                              "implied": rnd(100 - px, 3), "d_bp": rnd(-float(ch) * 100, 1) if isinstance(ch, (int, float)) else None,
+                                             "prev_implied": rnd(100 - (px - float(ch)), 3) if isinstance(ch, (int, float)) else None,
+                                             "wk_implied": rnd(100 - wk_px, 3) if wk_px else None,
+                                             "w_bp": rnd((wk_px - px) * 100, 1) if wk_px else None,
                                              "asof": str(d.get("update_mode") or ""), "src": f"TradingView {sym} ({d.get('description')})"})
     best = max(by_root.values(), key=len, default=[])
     if len(best) < 4:
@@ -385,6 +389,34 @@ def ice_strip(curve: str) -> list[dict]:
     raise RuntimeError(f"no usable ICE contracts for {curve}; tried {tried}; {' | '.join(notes)}"[:900])
 
 
+def strips_with_history(rows: list[dict]) -> list[dict]:
+    """Daily implied-rate history per contract; once it is a week old it replaces the vendor's weekly change."""
+    path = DATA / "strips_history.csv"
+    hist: dict[tuple[str, str, str], float] = {}
+    if path.exists():
+        for r in csv.DictReader(path.open()):
+            hist[(r["date"], r["curve"], r["sort"])] = float(r["implied"])
+    for r in rows:
+        hist[(TODAY.isoformat(), r["curve"], str(r["sort"]))] = r["implied"]
+    cutoff = (TODAY - dt.timedelta(days=120)).isoformat()
+    hist = {k: v for k, v in hist.items() if k[0] >= cutoff}
+    with path.open("w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["date", "curve", "sort", "implied"])
+        for (d, c, k), v in sorted(hist.items()):
+            w.writerow([d, c, k, v])
+    target, floor = (TODAY - dt.timedelta(days=7)).isoformat(), (TODAY - dt.timedelta(days=12)).isoformat()
+    for r in rows:
+        past = sorted(d for (d, c, k) in hist if c == r["curve"] and k == str(r["sort"]) and floor <= d <= target)
+        if past:
+            r["wk_implied"] = hist[(past[-1], r["curve"], str(r["sort"]))]
+            r["w_bp"] = rnd((r["implied"] - r["wk_implied"]) * 100, 1)
+            r["wk_src"] = "own history " + past[-1]
+        elif r.get("wk_implied") is not None:
+            r["wk_src"] = "TradingView weekly change"
+    return rows
+
+
 # ---------------------------------------------------------------- calendar
 def ff_calendar(currencies: list[str]) -> list[dict]:
     rows = []
@@ -548,6 +580,7 @@ def main():
     strips = []
     for curve in ("SOFR", "EURIBOR", "SONIA"):
         strips += step(f"{curve} 3M futures strip", lambda curve=curve: strip(curve), [])
+    strips = step("  Strip history / week-ago", lambda: strips_with_history(strips), strips) if strips else strips
 
     cal = step("Calendar (ForexFactory feed)", lambda: ff_calendar(uni["calendar_currencies"]), [])
 

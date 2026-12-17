@@ -65,7 +65,7 @@ select{background:var(--panel);color:var(--fg);border:1px solid var(--line);font
     <div class="card wide"><h2>Government yields <small>%, change in bp</small></h2><div class="scroll" id="ylds"></div></div>
     <div class="card"><h2>Curve and cross-market spreads <small>bp</small></h2><div class="scroll" id="sprd"></div></div>
     <div class="card wide"><h2>Curves <small>now vs previous close vs one week ago</small></h2><div class="grid" id="curves"></div></div>
-    <div class="card wide"><h2>3M futures strips <small>implied rate = 100 − price</small></h2><div id="stripchart"></div><div class="scroll" id="strips"></div></div>
+    <div class="card wide"><h2>3M futures strips <small>implied rate = 100 − price; now vs previous close vs one week ago; changes in bp of implied rate</small></h2><div id="stripchart"></div><div class="scroll" id="strips"></div></div>
   </div></section>
   <section id="watch" hidden>
     <p><select id="wlsel" aria-label="Watchlist"></select></p>
@@ -125,10 +125,13 @@ function renderRates(D){ const R = D.rates || [], ten = ['2Y','5Y','10Y','30Y'],
   const ST = D.strips || [];
   if (!ST.length) { put('strips', empty()); $('stripchart').replaceChildren(); return; }
   const curves = ['SOFR','EURIBOR','SONIA'].filter(c => ST.some(s => s.curve === c)), keys = [...new Set(ST.map(s => s.sort))].sort(), lab = k => (ST.find(s => s.sort === k) || {}).contract;
-  const cols = {SOFR:'var(--acc)', EURIBOR:'var(--blue)', SONIA:'var(--violet)'};
-  const series = curves.map(c => ({n:c, col:cols[c], pts: keys.map(k => (ST.find(s => s.curve === c && s.sort === k) || {}).implied)}));
-  put('stripchart', h('div', null, lineChart(keys.map(lab), series, 'Implied 3M rates by contract'), h('div', {class:'legend'}, series.map(s => h('span', null, h('i', {style:'background:' + s.col}), s.n)))));
-  put('strips', table(['Contract', ...curves.flatMap(c => [c + ' px', 'impl %', 'd bp'])], keys.map(k => h('tr', null, h('td', null, lab(k)), curves.flatMap(c => { const s = ST.find(x => x.curve === c && x.sort === k); return s ? [h('td', {title:s.src + ' ' + s.asof}, num(s.price, 3)), h('td', null, num(s.implied, 3)), chg(s.d_bp, 1, '')] : [h('td', {class:'mut'}, '—'), h('td', {class:'mut'}, '—'), h('td', {class:'mut'}, '—')]; })))));
+  const names = {SOFR:'USD · 3M SOFR (CME)', EURIBOR:'EUR · 3M Euribor (ICE)', SONIA:'GBP · 3M SONIA (ICE)'};
+  const box = h('div', {class:'grid'});
+  for (const c of curves) { const rows = ST.filter(s => s.curve === c).sort((x, y) => x.sort - y.sort);
+    const series = [['now','implied','var(--acc)'],['prev close','prev_implied','var(--blue)'],['1w ago','wk_implied','var(--violet)']].map(([n, k, col]) => ({n, col, pts: rows.map(r => r[k])})).filter(s => s.pts.some(v => v != null));
+    box.append(h('div', null, h('div', {class:'mut'}, names[c]), lineChart(rows.map(r => r.contract), series, names[c] + ' implied rates by contract'), h('div', {class:'legend'}, series.map(s => h('span', null, h('i', {style:'background:' + s.col}), s.n))))); }
+  put('stripchart', box);
+  put('strips', table(['Contract', ...curves.flatMap(c => [c + ' px', 'impl %', 'd bp', 'w bp'])], keys.map(k => h('tr', null, h('td', null, lab(k)), curves.flatMap(c => { const s = ST.find(x => x.curve === c && x.sort === k); return s ? [h('td', {title:s.src + ' ' + s.asof}, num(s.price, 3)), h('td', null, num(s.implied, 3)), chg(s.d_bp, 1, ''), chg(s.w_bp, 1, '')] : [0,1,2,3].map(() => h('td', {class:'mut'}, '—')); })))));
   const miss = ['SOFR','EURIBOR','SONIA'].filter(c => !curves.includes(c)); if (miss.length) $('strips').append(h('p', {class:'note'}, 'Not available in the last refresh: ' + miss.join(', ') + '. See the Status tab.')); }
 
 function lineChart(labels, series, aria){ const W = 420, H = 190, m = {l:38, r:10, t:8, b:22}, all = series.flatMap(s => s.pts).filter(v => v != null); if (!all.length) return empty('No curve data.');
