@@ -517,6 +517,19 @@ def main():
 
     q = step("Yahoo prices: FX, commodities, indices", lambda: yahoo_quotes(macro_tickers), {})
     qw = step("Yahoo prices: watchlists", lambda: yahoo_quotes(list(wl_tickers)), {})
+    fb = uni.get("tv_fallback", {})
+    miss = [t for t in list(macro_tickers) + list(wl_tickers) if t not in q and t not in qw and t in fb]
+    if miss:  # names Yahoo did not return: take level and changes from TradingView
+        try:
+            got = tv_scan([fb[t] for t in miss], ["close", "change", "Perf.W", "Perf.1M", "Perf.YTD"])
+            for t in miss:
+                d = got.get(fb[t])
+                if d and isinstance(d.get("close"), (int, float)):
+                    rec = {"last": rnd(d["close"]), "prev": None, "d1": rnd(d.get("change"), 2), "w1": rnd(d.get("Perf.W"), 2), "m1": rnd(d.get("Perf.1M"), 2),
+                           "ytd": rnd(d.get("Perf.YTD"), 2), "asof": TODAY.isoformat() + " (TradingView)", "spark": []}
+                    (q if t in macro_tickers else qw)[t] = rec
+        except Exception as e:  # noqa: BLE001
+            LOG.append({"source": "  TradingView price fallback", "ok": False, "n": 0, "ms": 0, "error": str(e)[:200]})
     missing = [t for t in macro_tickers if t not in q] + [t for t in wl_tickers if t not in qw]
     if missing:
         LOG.append({"source": "  Tickers without a price", "ok": False, "n": len(missing), "ms": 0, "error": ", ".join(missing)[:300]})
