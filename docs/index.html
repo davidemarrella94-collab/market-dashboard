@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Market monitor</title>
+<style>
+:root{--bg:#0b0e11;--panel:#12161b;--line:#222a33;--fg:#d6dde5;--mut:#7d8a99;--up:#35c27a;--dn:#f0575f;--acc:#f5a623;--blue:#5aa9ff;--violet:#b48cff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:13px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 14px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+h1{font-size:14px;margin:0;color:var(--acc);letter-spacing:.08em;text-transform:uppercase}
+#stamp{color:var(--mut)}#stamp.stale{color:var(--dn)}
+nav{display:flex;gap:2px;flex-wrap:wrap}
+nav button,.btn{background:none;border:1px solid var(--line);color:var(--mut);padding:4px 10px;font:inherit;cursor:pointer;border-radius:3px}
+nav button.on{color:var(--bg);background:var(--acc);border-color:var(--acc)}
+.btn{color:var(--fg)}.btn:hover{border-color:var(--acc);text-decoration:none}
+.sp{flex:1}
+main{padding:12px 14px 40px;max-width:1500px;margin:0 auto}
+section[hidden]{display:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:10px 12px;min-width:0}
+.card.wide{grid-column:1/-1}
+h2{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin:0 0 8px;font-weight:600}
+h2 small{color:var(--mut);text-transform:none;letter-spacing:0;font-weight:400;margin-left:6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th{color:var(--mut);font-weight:400;text-align:right;padding:2px 6px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{text-align:right;padding:3px 6px;border-bottom:1px solid #171c22;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+td.l,th.l{text-align:left}td.wrap{white-space:normal}
+.up{color:var(--up)}.dn{color:var(--dn)}.mut{color:var(--mut)}
+.news{list-style:none;margin:0;padding:0}.news li{padding:4px 0;border-bottom:1px solid #171c22}
+.news .meta{color:var(--mut);font-size:11px}
+.imp-High{color:var(--dn)}.imp-Medium{color:var(--acc)}
+.day{color:var(--acc);padding-top:10px}
+svg text{fill:var(--mut);font:10px ui-monospace,Menlo,monospace}
+.legend{display:flex;gap:12px;flex-wrap:wrap;color:var(--mut);font-size:11px;margin-top:4px}
+.legend i{display:inline-block;width:14px;height:2px;vertical-align:middle;margin-right:4px}
+details summary{cursor:pointer;color:var(--mut)}
+.pill{display:inline-block;padding:0 6px;border:1px solid var(--line);border-radius:10px;color:var(--mut);font-size:11px}
+.ok{color:var(--up)}.fail{color:var(--dn)}
+select{background:var(--panel);color:var(--fg);border:1px solid var(--line);font:inherit;padding:3px 6px}
+.note{color:var(--mut);font-size:11px;margin-top:6px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Market monitor</h1>
+  <nav id="tabs"></nav>
+  <span class="sp"></span>
+  <span id="stamp">loading…</span>
+  <a class="btn" id="refresh" target="_blank" rel="noopener" title="Opens the workflow page: press 'Run workflow', data lands about a minute later">Refresh now ↗</a>
+</header>
+<main>
+  <section id="macro"><div class="grid">
+    <div class="card wide"><h2>Central banks <small>policy rate, next decision, what the futures strip prices</small></h2><div class="scroll" id="cb"></div></div>
+    <div class="card"><h2>G5 FX</h2><div class="scroll" id="fx"></div></div>
+    <div class="card"><h2>Gold and energy</h2><div class="scroll" id="cmd"></div></div>
+    <div class="card wide"><h2>Equity indices and VIX</h2><div class="scroll" id="idx"></div></div>
+  </div></section>
+  <section id="rates" hidden><div class="grid">
+    <div class="card wide"><h2>Government yields <small>%, change in bp</small></h2><div class="scroll" id="ylds"></div></div>
+    <div class="card"><h2>Curve and cross-market spreads <small>bp</small></h2><div class="scroll" id="sprd"></div></div>
+    <div class="card wide"><h2>Curves <small>now vs previous close vs one week ago</small></h2><div class="grid" id="curves"></div></div>
+    <div class="card wide"><h2>3M futures strips <small>implied rate = 100 − price</small></h2><div id="stripchart"></div><div class="scroll" id="strips"></div></div>
+  </div></section>
+  <section id="watch" hidden>
+    <p><select id="wlsel" aria-label="Watchlist"></select></p>
+    <div class="card"><div class="scroll" id="wl"></div></div>
+  </section>
+  <section id="news" hidden><div class="grid">
+    <div class="card"><h2>Fed officials</h2><ul class="news" id="n-fed"></ul></div>
+    <div class="card"><h2>ECB officials</h2><ul class="news" id="n-ecb"></ul></div>
+    <div class="card"><h2>BoE officials</h2><ul class="news" id="n-boe"></ul></div>
+    <div class="card"><h2>Geopolitics</h2><ul class="news" id="n-geopolitics"></ul></div>
+    <div class="card"><h2>World</h2><ul class="news" id="n-world"></ul></div>
+    <div class="card"><h2>Business</h2><ul class="news" id="n-business"></ul></div>
+  </div></section>
+  <section id="cal" hidden><div class="card"><h2>Macro calendar <small>times in Zurich/CET, high and medium impact</small></h2><div class="scroll" id="calt"></div></div></section>
+  <section id="status" hidden><div class="card"><h2>Data sources <small>result of the last refresh</small></h2><div class="scroll" id="log"></div>
+    <p class="note">Prices are delayed public quotes, not a trading feed. Edit <code>config/watchlists.json</code> in the repository to add names or lists.</p></div></section>
+</main>
+<script>
+const REPO = (() => { const m = location.hostname.match(/^(.+)\.github\.io$/); const p = location.pathname.split('/').filter(Boolean)[0]; return m && p ? m[1] + '/' + p : 'davidemarrella94-collab/market-dashboard'; })();
+document.getElementById('refresh').href = 'https://github.com/' + REPO + '/actions/workflows/refresh.yml';
+const TABS = [['macro','Macro'],['rates','Rates'],['watch','Watchlists'],['news','News'],['cal','Calendar'],['status','Status']];
+const $ = id => document.getElementById(id);
+function h(tag, attrs, ...kids){ const e = document.createElement(tag); for (const k in (attrs||{})) { if (k === 'class') e.className = attrs[k]; else if (attrs[k] != null) e.setAttribute(k, attrs[k]); } for (const k of kids.flat()) if (k != null) e.append(k.nodeType ? k : document.createTextNode(String(k))); return e; }
+const S = (tag, attrs, ...kids) => { const e = document.createElementNS('http://www.w3.org/2000/svg', tag); for (const k in (attrs||{})) e.setAttribute(k, attrs[k]); for (const k of kids.flat()) if (k != null) e.append(k.nodeType ? k : document.createTextNode(String(k))); return e; };
+const num = (v, d=2) => v == null ? '—' : Number(v).toLocaleString('en-US', {minimumFractionDigits:d, maximumFractionDigits:d});
+const dp = v => v == null ? 2 : Math.abs(v) >= 1000 ? 0 : Math.abs(v) >= 20 ? 2 : 4;
+function chg(v, d=2, suf='%'){ if (v == null) return h('td', {class:'mut'}, '—'); return h('td', {class: v > 0 ? 'up' : v < 0 ? 'dn' : 'mut'}, (v > 0 ? '+' : '') + num(v, d) + suf); }
+function spark(a){ if (!a || a.length < 2) return ''; a = a.filter(x => x != null); const w = 80, hh = 18, mn = Math.min(...a), mx = Math.max(...a), r = (mx - mn) || 1; const pts = a.map((v, i) => (i * w / (a.length - 1)).toFixed(1) + ',' + (hh - 1 - (v - mn) / r * (hh - 2)).toFixed(1)).join(' '); return S('svg', {width:w, height:hh, viewBox:`0 0 ${w} ${hh}`, 'aria-hidden':'true'}, S('polyline', {points:pts, fill:'none', stroke: a[a.length-1] >= a[0] ? 'var(--up)' : 'var(--dn)', 'stroke-width':1.2})); }
+function table(heads, rows){ return h('table', null, h('thead', null, h('tr', null, heads.map(x => h('th', null, x)))), h('tbody', null, rows)); }
+function put(id, node){ const el = $(id); el.replaceChildren(); el.append(node); }
+function empty(msg){ return h('p', {class:'mut'}, msg || 'No data from the last refresh. See the Status tab.'); }
+const zurich = (iso, opt) => { if (!iso) return ''; const d = new Date(iso); return isNaN(d) ? String(iso) : d.toLocaleString('en-GB', Object.assign({timeZone:'Europe/Zurich'}, opt)); };
+const ago = iso => { const m = Math.round((Date.now() - new Date(iso)) / 60000); return m < 60 ? m + 'm ago' : m < 1440 ? Math.round(m / 60) + 'h ago' : Math.round(m / 1440) + 'd ago'; };
+
+function quoteTable(id, rows, first){ if (!rows || !rows.length) return put(id, empty());
+  put(id, table([first, 'Last', '1d', '1w', '1m', 'YTD', '30d', 'As of'], rows.map(r => h('tr', null, h('td', {title:r.ticker}, r.name), h('td', null, num(r.last, dp(r.last))), chg(r.d1), chg(r.w1), chg(r.m1), chg(r.ytd), h('td', null, spark(r.spark)), h('td', {class:'mut'}, r.asof || ''))))); }
+
+function renderCB(D){ const rows = D.cbanks || []; if (!rows.length) return put('cb', empty());
+  put('cb', table(['Bank', 'Policy rate', 'Last move', 'Next decision', 'Consensus', 'Going in', 'Result', 'Front 3M implied', 'Furthest implied', 'Strip path'], rows.map(b => {
+    const next = b.cal_when ? zurich(b.cal_when, {weekday:'short', day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit'}) : (b.next_meeting || '—');
+    return h('tr', null, h('td', null, b.name), h('td', null, b.rate != null ? b.rate + '%' : (b.cal_previous || '—')), h('td', {class:'l mut'}, b.last_move || '—'), h('td', {class:'l'}, next),
+      h('td', null, b.cal_forecast || '—'), h('td', null, b.cal_previous || '—'), h('td', null, b.cal_actual || '—'),
+      h('td', null, b.implied_first != null ? num(b.implied_first, 3) + '% ' + b.implied_first_contract : '—'),
+      h('td', null, b.implied_last != null ? num(b.implied_last, 3) + '% ' + b.implied_last_contract : '—'),
+      b.path_bp != null ? chg(b.path_bp, 0, 'bp') : h('td', {class:'mut'}, '—')); })));
+  $('cb').append(h('p', {class:'note'}, 'Consensus, going-in rate and result come from the calendar feed in the week of a decision. Strip path = implied rate of the furthest listed contract minus the front one (USD SOFR, EUR Euribor, GBP SONIA). Static fields were last checked ' + (rows[0].config_as_of || '') + '.')); }
+
+function renderRates(D){ const R = D.rates || [], ten = ['2Y','5Y','10Y','30Y'], ccy = [['USD','UST'],['EUR','Bund'],['GBP','Gilt']];
+  if (!R.length) { put('ylds', empty()); put('sprd', empty()); put('curves', empty()); } else {
+    const at = (c, t) => R.find(r => r.ccy === c && r.tenor === t) || {};
+    put('ylds', table(['', ...ten.flatMap(t => [t, 'd', 'w'])], ccy.map(([c, lab]) => h('tr', null, h('td', null, lab), ten.flatMap(t => { const r = at(c, t); return [h('td', null, num(r.yield, 3)), chg(r.d_bp, 1, ''), chg(r.w_bp, 1, '')]; })))));
+    put('sprd', table(['Spread', 'bp', '1d', '1w'], (D.spreads || []).map(s => h('tr', null, h('td', null, s.name), h('td', null, num(s.bp, 1)), chg(s.d_bp, 1, ''), chg(s.w_bp, 1, '')))));
+    const box = $('curves'); box.replaceChildren();
+    for (const [c, lab] of ccy) { const series = [['now','yield','var(--acc)'],['prev close','prev','var(--blue)'],['1w ago','wk_ago','var(--violet)']].map(([n, k, col]) => ({n, col, pts: ten.map(t => at(c, t)[k])})).filter(s => s.pts.some(v => v != null));
+      box.append(h('div', null, h('div', {class:'mut'}, lab), lineChart(ten, series, lab + ' yield curve'), h('div', {class:'legend'}, series.map(s => h('span', null, h('i', {style:'background:' + s.col}), s.n))))); } }
+  const ST = D.strips || [];
+  if (!ST.length) { put('strips', empty()); $('stripchart').replaceChildren(); return; }
+  const curves = ['SOFR','EURIBOR','SONIA'].filter(c => ST.some(s => s.curve === c)), keys = [...new Set(ST.map(s => s.sort))].sort(), lab = k => (ST.find(s => s.sort === k) || {}).contract;
+  const cols = {SOFR:'var(--acc)', EURIBOR:'var(--blue)', SONIA:'var(--violet)'};
+  const series = curves.map(c => ({n:c, col:cols[c], pts: keys.map(k => (ST.find(s => s.curve === c && s.sort === k) || {}).implied)}));
+  put('stripchart', h('div', null, lineChart(keys.map(lab), series, 'Implied 3M rates by contract'), h('div', {class:'legend'}, series.map(s => h('span', null, h('i', {style:'background:' + s.col}), s.n)))));
+  put('strips', table(['Contract', ...curves.flatMap(c => [c + ' px', 'impl %', 'd bp'])], keys.map(k => h('tr', null, h('td', null, lab(k)), curves.flatMap(c => { const s = ST.find(x => x.curve === c && x.sort === k); return s ? [h('td', {title:s.src + ' ' + s.asof}, num(s.price, 3)), h('td', null, num(s.implied, 3)), chg(s.d_bp, 1, '')] : [h('td', {class:'mut'}, '—'), h('td', {class:'mut'}, '—'), h('td', {class:'mut'}, '—')]; })))));
+  const miss = ['SOFR','EURIBOR','SONIA'].filter(c => !curves.includes(c)); if (miss.length) $('strips').append(h('p', {class:'note'}, 'Not available in the last refresh: ' + miss.join(', ') + '. See the Status tab.')); }
+
+function lineChart(labels, series, aria){ const W = 420, H = 190, m = {l:38, r:10, t:8, b:22}, all = series.flatMap(s => s.pts).filter(v => v != null); if (!all.length) return empty('No curve data.');
+  let mn = Math.min(...all), mx = Math.max(...all); const pad = (mx - mn) * .12 || .05; mn -= pad; mx += pad;
+  const x = i => m.l + (labels.length < 2 ? 0 : i * (W - m.l - m.r) / (labels.length - 1)), y = v => m.t + (mx - v) / (mx - mn) * (H - m.t - m.b);
+  const svg = S('svg', {viewBox:`0 0 ${W} ${H}`, width:'100%', role:'img', 'aria-label':aria, style:'max-width:560px'});
+  for (let i = 0; i <= 4; i++) { const v = mn + (mx - mn) * i / 4; svg.append(S('line', {x1:m.l, x2:W - m.r, y1:y(v), y2:y(v), stroke:'#222a33'}), S('text', {x:m.l - 4, y:y(v) + 3, 'text-anchor':'end'}, v.toFixed(2))); }
+  labels.forEach((l, i) => svg.append(S('text', {x:x(i), y:H - 6, 'text-anchor': i === 0 ? 'start' : i === labels.length - 1 ? 'end' : 'middle'}, l)));
+  for (const s of series) { const pts = s.pts.map((v, i) => v == null ? null : [x(i), y(v)]).filter(Boolean); svg.append(S('polyline', {points: pts.map(p => p.map(n => n.toFixed(1)).join(',')).join(' '), fill:'none', stroke:s.col, 'stroke-width':1.6}));
+    s.pts.forEach((v, i) => { if (v != null) svg.append(S('circle', {cx:x(i), cy:y(v), r:2.6, fill:s.col}, S('title', null, `${s.n} ${labels[i]}: ${v.toFixed(3)}%`))); }); }
+  return svg; }
+
+function renderWatch(D){ const L = D.watchlists || [], sel = $('wlsel'); if (!L.length) return put('wl', empty());
+  const cur = sel.value || location.hash.replace('#watch-', '') || L[0].id; sel.replaceChildren(...L.map(l => h('option', {value:l.id}, l.name + ' (' + l.rows.length + ')'))); sel.value = L.some(l => l.id === cur) ? cur : L[0].id;
+  const draw = () => { const l = L.find(x => x.id === sel.value) || L[0];
+    put('wl', table(['Name', 'Ticker', 'Last', '1d', '1w', '1m', 'YTD', '30d', 'Next earnings', 'Ex-div', 'Latest news'], l.rows.map(r => { const n = r.news || [];
+      return h('tr', null, h('td', null, r.name), h('td', {class:'l mut'}, r.ticker), h('td', null, num(r.last, dp(r.last))), chg(r.d1), chg(r.w1), chg(r.m1), chg(r.ytd), h('td', null, spark(r.spark)), h('td', null, r.earnings || '—'), h('td', null, r.ex_div || '—'),
+        h('td', {class:'l wrap'}, n.length ? h('details', null, h('summary', null, n[0].title.slice(0, 70) + (n[0].title.length > 70 ? '…' : '')), h('ul', {class:'news'}, n.map(newsItem))) : h('span', {class:'mut'}, '—'))); }))); };
+  sel.onchange = draw; draw(); }
+
+function newsItem(n){ return h('li', null, h('a', {href:n.url, target:'_blank', rel:'noopener noreferrer'}, n.title), ' ', h('span', {class:'meta'}, [n.source, n.when ? ago(n.when) : ''].filter(Boolean).join(' · '))); }
+function renderNews(D){ for (const k of ['fed','ecb','boe','geopolitics','world','business']) { const el = $('n-' + k), a = (D.news || {})[k] || []; el.replaceChildren(...(a.length ? a.map(newsItem) : [h('li', {class:'mut'}, 'Nothing from the last refresh.')])); } }
+
+function renderCal(D){ const C = D.calendar || []; if (!C.length) return put('calt', empty()); const body = []; let day = '';
+  for (const e of C) { const d = zurich(e.when, {weekday:'long', day:'2-digit', month:'short'}); if (d !== day) { day = d; body.push(h('tr', null, h('td', {class:'day', colspan:7}, d))); }
+    const past = new Date(e.when) < Date.now(); body.push(h('tr', past ? {class:'mut'} : null, h('td', null, zurich(e.when, {hour:'2-digit', minute:'2-digit'})), h('td', {class:'l'}, e.ccy), h('td', {class:'l imp-' + e.impact}, e.impact === 'High' ? '●●●' : '●●'), h('td', {class:'l wrap'}, e.event), h('td', null, e.actual || '—'), h('td', null, e.forecast || '—'), h('td', null, e.previous || '—'))); }
+  put('calt', table(['CET', 'Ccy', 'Impact', 'Event', 'Actual', 'Consensus', 'Previous'], body)); }
+
+function renderLog(D){ put('log', table(['Source', 'Status', 'Rows', 'ms', 'Message'], (D.log || []).map(l => h('tr', null, h('td', null, l.source), h('td', {class: l.ok ? 'ok' : 'fail'}, l.ok ? 'ok' : 'failed'), h('td', null, l.n), h('td', null, l.ms), h('td', {class:'l wrap mut'}, l.error || ''))))); }
+
+function show(id){ for (const [t] of TABS) { $(t).hidden = t !== id; } document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.t === id)); history.replaceState(null, '', '#' + id); }
+$('tabs').append(...TABS.map(([t, n]) => { const b = h('button', {'data-t':t}, n); b.onclick = () => show(t); return b; }));
+show((TABS.find(([t]) => '#' + t === location.hash) || TABS[0])[0]);
+
+async function load(){ try { const D = await (await fetch('data.json?ts=' + Date.now(), {cache:'no-store'})).json();
+    const age = (Date.now() - new Date(D.generated_at)) / 60000, bad = (D.log || []).filter(l => !l.ok).length, st = $('stamp');
+    st.textContent = 'data ' + zurich(D.generated_at, {day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit'}) + ' CET (' + ago(D.generated_at) + ')' + (bad ? ' · ' + bad + ' source' + (bad > 1 ? 's' : '') + ' failed' : ''); st.className = age > 90 || bad ? 'stale' : '';
+    renderCB(D); quoteTable('fx', D.fx, 'Pair'); quoteTable('cmd', D.commodities, 'Contract');
+    const idx = D.indices || []; if (!idx.length) put('idx', empty()); else put('idx', table(['Index', 'Region', 'Last', '1d', '1w', '1m', 'YTD', '30d', 'As of'], idx.map(r => h('tr', null, h('td', {title:r.ticker}, r.name), h('td', {class:'l mut'}, r.region), h('td', null, num(r.last, 2)), chg(r.d1), chg(r.w1), chg(r.m1), chg(r.ytd), h('td', null, spark(r.spark)), h('td', {class:'mut'}, r.asof || '')))));
+    renderRates(D); renderWatch(D); renderNews(D); renderCal(D); renderLog(D);
+  } catch (e) { $('stamp').textContent = 'no data yet: ' + e.message; $('stamp').className = 'stale'; } }
+load(); setInterval(load, 5 * 60 * 1000);
+</script>
+</body>
+</html>
