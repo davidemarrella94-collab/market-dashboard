@@ -619,7 +619,7 @@ def write_digest(out: dict):
     L += ["", "## 3M FUTURES STRIPS (implied rate %, d and w in bp of implied rate)"]
     for x in out["strips"]:
         L.append(f"{x['curve']} {x['contract']}: {x['implied']:.3f} d {f(x.get('d_bp'), 1)} w {f(x.get('w_bp'), 1)}")
-    L += ["", "## CENTRAL BANKS (policy rate and last move are entered by hand, date checked shown per bank; consensus only when a decision is upcoming this week)"]
+    L += ["", "## CENTRAL BANKS (policy rates read automatically, date checked shown per bank; consensus only when a decision is upcoming this week)"]
     for b in out["cbanks"]:
         L.append(f"{b['name']}: rate {b.get('rate') or 'n/a'} (checked {b.get('config_as_of')}{'; MEETING ON ' + b['stale_since'] + ' NOT YET REFLECTED, verify' if b.get('stale_since') else ''}); last move {b.get('last_move') or 'n/a'}; next meeting {b.get('cal_when') or b.get('next_meeting') or 'n/a'}; "
                  f"consensus {b.get('cal_forecast') or 'n/a'}; going in {b.get('cal_previous') or 'n/a'}; front implied {b.get('implied_first', 'n/a')} ({b.get('implied_first_contract', '')}); "

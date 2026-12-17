@@ -1,9 +1,9 @@
 {
-  "_comment": "Policy rates are entered by hand after each decision (as_of = date last checked per bank). meetings = announcement dates; the fetcher picks the next one and flags a bank whose meeting has passed since as_of.",
+  "_comment": "Policy rates are read automatically on every refresh; the rate and last_move here are only the fallback if that source fails. meetings = announcement dates; the fetcher picks the next one and flags a bank whose meeting has passed since as_of.",
   "banks": [
     {"id": "fed", "name": "Fed", "ccy": "USD", "rate": "4.00-4.25", "last_move": "+25bp on 2026-12-09", "as_of": "2026-12-17", "calendar_key": "Federal Funds Rate",
      "meetings": ["2027-01-27", "2027-03-17", "2027-04-28", "2027-06-09", "2027-07-28", "2027-09-15"]},
-    {"id": "ecb", "name": "ECB (deposit; refi 2.90)", "ccy": "EUR", "rate": "2.75", "last_move": "+25bp on 2026-12-17 (effective 23 Dec)", "as_of": "2026-12-17", "calendar_key": "Main Refinancing Rate",
+    {"id": "ecb", "name": "ECB (deposit)", "ccy": "EUR", "rate": "2.75", "last_move": "+25bp on 2026-12-17 (effective 23 Dec)", "as_of": "2026-12-17", "calendar_key": "Main Refinancing Rate",
      "meetings": ["2027-02-04", "2027-03-18", "2027-04-29", "2027-06-10", "2027-07-22", "2027-09-09"]},
     {"id": "boe", "name": "BoE", "ccy": "GBP", "rate": "4.00", "last_move": "hold 5-4 on 2026-12-17 (4 for +25bp)", "as_of": "2026-12-17", "calendar_key": "Official Bank Rate",
      "meetings": ["2027-02-04"]},

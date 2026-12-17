@@ -138,7 +138,7 @@ function renderCB(D){ const rows = D.cbanks || []; if (!rows.length) return put(
       h('td', null, b.implied_last != null ? num(b.implied_last, 3) + '% ' + b.implied_last_contract : '—'),
       b.path_bp != null ? chg(b.path_bp, 0, 'bp') : h('td', {class:'mut'}, '—'),
       h('td', {class: b.stale_since ? 'fail' : 'mut', title: b.stale_since ? 'A meeting took place on ' + b.stale_since + ' and the rate has not been updated since' : ''}, b.stale_since ? 'outdated: met ' + b.stale_since : (b.config_as_of || '—'))); })));
-  $('cb').append(h('p', {class:'note'}, 'Policy rate and last move are entered by hand after each decision; "Checked" is the date they were last verified and turns red when a meeting has passed since. Consensus comes from the calendar feed in the week of a decision. Implied rates are 100 minus the 3M futures price (USD SOFR, EUR Euribor, GBP SONIA).')); }
+  $('cb').append(h('p', {class:'note'}, 'Policy rates are read automatically on every refresh; a change is recorded as the last move and a meeting that passes without one as a hold. "Checked" is the date of the last successful read and turns red if a meeting has passed since. Consensus comes from the calendar feed in the week of a decision. Implied rates are 100 minus the 3M futures price (USD SOFR, EUR Euribor, GBP SONIA).')); }
 
 function renderRates(D){ const R = D.rates || [], ten = ['2Y','5Y','10Y','30Y'], ccy = [['USD','UST'],['EUR','Bund'],['GBP','Gilt']];
   if (!R.length) { put('ylds', empty()); put('sprd', empty()); put('curves', empty()); } else {
