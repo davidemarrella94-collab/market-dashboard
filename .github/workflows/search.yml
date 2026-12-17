@@ -1,0 +1,38 @@
+name: Symbol search
+on:
+  workflow_dispatch:
+    inputs:
+      query:
+        description: Company name to look up
+        required: true
+      id:
+        description: Result file id
+        required: true
+  push:
+    branches: [main]
+    paths: ["fetch/search.py", ".github/workflows/search.yml"]
+permissions:
+  contents: write
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install yfinance requests
+      - run: python fetch/search.py
+        env:
+          QUERY: ${{ inputs.query }}
+          SEARCH_ID: ${{ inputs.id }}
+      - name: Commit result
+        run: |
+          git config user.name "market-dashboard-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/search
+          git diff --cached --quiet && exit 0
+          git commit -m "search result"
+          for i in 1 2 3; do git pull --rebase --autostash && git push && break; sleep 3; done

@@ -77,12 +77,15 @@ select,input{background:var(--panel);color:var(--fg);border:1px solid var(--line
         <input id="addsym" placeholder="Yahoo symbol, e.g. ABBN.SW" size="22" aria-label="Symbol">
         <input id="addname" placeholder="Display name" size="18" aria-label="Display name">
         <button class="btn" id="addbtn">Add to list</button>
+        <input id="findq" placeholder="or find by name, e.g. Roche" size="24" aria-label="Find a security by name">
+        <button class="btn" id="findbtn">Search</button>
         <button class="btn" id="newlist">New list</button>
         <button class="btn" id="dellist">Delete list</button>
         <button class="btn primary" id="savebtn" disabled>Save changes</button>
       </span>
       <span id="wlmsg" class="mut"></span>
     </div>
+    <div class="card" id="findbox" hidden style="margin-bottom:12px"><h2>Search results <small id="findnote"></small></h2><div class="scroll" id="findres"></div></div>
     <div class="card"><div class="scroll" id="wl"></div></div>
     <details class="card" id="ghbox" style="margin-top:12px"><summary>Editing from this page: GitHub connection</summary>
       <p class="note">To add or remove securities and lists here, and to make "Refresh now" a single click, this browser needs a GitHub token for the repository. Create a fine-grained personal access token at
@@ -90,7 +93,7 @@ select,input{background:var(--panel);color:var(--fg);border:1px solid var(--line
         repository access "Only select repositories" → market-dashboard; permissions Contents: Read and write, Actions: Read and write. Paste it below. It is stored only in this browser and sent only to api.github.com.</p>
       <p><input id="ghtok" type="password" placeholder="github_pat_…" size="40" autocomplete="off" aria-label="GitHub token">
         <button class="btn" id="ghsave">Connect</button> <button class="btn" id="ghforget">Forget token</button> <span id="ghstate" class="mut"></span></p>
-      <p class="note">Symbols are Yahoo Finance symbols (search the name on <a href="https://finance.yahoo.com/lookup" target="_blank" rel="noopener">finance.yahoo.com</a>): US none, Xetra .DE, Paris .PA, Swiss .SW, London .L, Milan .MI, Amsterdam .AS, Tokyo .T, Korea .KS, Hong Kong .HK.</p>
+      <p class="note">Use "find by name" above to look up a symbol (it runs on GitHub and takes about a minute), or type it directly. Symbols are Yahoo Finance symbols (also searchable on <a href="https://finance.yahoo.com/lookup" target="_blank" rel="noopener">finance.yahoo.com</a>): US none, Xetra .DE, Paris .PA, Swiss .SW, London .L, Milan .MI, Amsterdam .AS, Tokyo .T, Korea .KS, Hong Kong .HK.</p>
     </details>
   </section>
   <section id="news" hidden><div class="grid">
@@ -203,6 +206,18 @@ $('savebtn').onclick = async () => { $('savebtn').disabled = true; wlmsg('Saving
     if (r.status === 409 || r.status === 422) { await loadCfg(); renderWatch(LASTD); throw new Error('the file changed on GitHub meanwhile; reloaded it, redo your edit'); } if (!r.ok) throw new Error('GitHub ' + r.status);
     CFG_SHA = (await r.json()).content.sha; DIRTY = false; wlmsg('Saved. Prices for new names arrive after the refresh, in about 2 minutes.', 'ok'); setTimeout(load, 150000); setTimeout(load, 240000); }
   catch (e) { $('savebtn').disabled = !DIRTY; wlmsg('Not saved: ' + e.message, 'fail'); } };
+// name search: runs on GitHub (browsers are not allowed to call the quote services directly), so it takes about a minute
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+$('findbtn').onclick = async () => { const q = $('findq').value.trim(), box = $('findbox'), note = $('findnote'); if (q.length < 2) return; const id = 's' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+  box.hidden = false; $('findres').replaceChildren(); $('findbtn').disabled = true; note.textContent = 'searching "' + q + '"… usually 40 to 70 seconds';
+  try { const r = await fetch(GH + '/actions/workflows/search.yml/dispatches', {method:'POST', headers: Object.assign({'Content-Type':'application/json'}, ghHeaders()), body: JSON.stringify({ref:'main', inputs:{query:q, id}})}); if (r.status !== 204 && !r.ok) throw new Error('GitHub ' + r.status);
+    let res = null; for (let i = 0; i < 36 && !res; i++) { await sleep(i < 4 ? 8000 : 4000); const f = await fetch(GH + '/contents/data/search/' + id + '.json?ref=main&ts=' + Date.now(), {headers: ghHeaders(), cache:'no-store'}); if (f.ok) res = JSON.parse(b64d((await f.json()).content)); note.textContent = 'searching "' + q + '"… ' + Math.round((i + 1) * 4.5) + 's'; }
+    if (!res) throw new Error('no answer after 2.5 minutes; check the Actions tab on GitHub');
+    note.textContent = '"' + res.query + '" · ' + (res.results.length ? res.results.length + ' matches from ' + res.source : 'no match') + (res.errors.length && !res.results.length ? ' · ' + res.errors.join('; ') : '');
+    if (res.results.length) put('findres', table(['Symbol', 'Name', 'Exchange', 'Type', ''], res.results.map(x => { const b = h('button', {class:'btn'}, 'Add to list'); b.onclick = () => { const l = curList(); if (!l) return wlmsg('Pick or create a list first', 'fail'); if (l.tickers[x.symbol]) return wlmsg(x.symbol + ' is already in this list', 'fail'); l.tickers[x.symbol] = x.name; b.disabled = true; b.textContent = 'Added'; setDirty(); };
+      return h('tr', null, h('td', null, x.symbol), h('td', {class:'l'}, x.name), h('td', {class:'l mut'}, x.exchange), h('td', {class:'l mut'}, x.type), h('td', null, b)); })));
+  } catch (e) { note.textContent = 'search failed: ' + e.message; } finally { $('findbtn').disabled = false; } };
+$('findq').onkeydown = e => { if (e.key === 'Enter') $('findbtn').click(); };
 $('ghsave').onclick = () => { const v = $('ghtok').value.trim(); if (!v) return; try { localStorage.setItem('gh_token', v); } catch (e) {} $('ghtok').value = ''; connect(); };
 $('ghforget').onclick = () => { try { localStorage.removeItem('gh_token'); } catch (e) {} CFG = null; connect(); if (LASTD) renderWatch(LASTD); };
 window.addEventListener('beforeunload', e => { if (DIRTY) { e.preventDefault(); e.returnValue = ''; } });
