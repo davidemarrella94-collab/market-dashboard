@@ -126,13 +126,18 @@ def cnbc_yields() -> list[dict]:
     return rows
 
 
-def cnbc_history(sym: str, days: int = 21) -> list[tuple[str, float]]:
-    a = (NOW - dt.timedelta(days=days)).strftime("%Y%m%d000000")
-    b = NOW.strftime("%Y%m%d235959")
-    j = get(f"https://ts.cnbc.com/harmony/app/bars/{sym}/1D/{a}/{b}/adjusted/EST5EDT.json").json()
-    bars = j["barData"]["priceBars"]
-    return [(dt.datetime.fromtimestamp(int(x["tradeTimeinMills"]) / 1000, dt.timezone.utc).strftime("%Y-%m-%d"), float(x["close"]))
-            for x in bars]
+STOOQ = {"USD": "us", "EUR": "de", "GBP": "uk"}
+
+
+def stooq_history(ccy: str, tenor: str, days: int = 21) -> list[tuple[str, float]]:
+    """Daily closes from Stooq, used only to seed week-ago levels until our own history is a week old."""
+    sym = f"{tenor.lower()}{STOOQ[ccy]}y.b"
+    txt = get(f"https://stooq.com/q/d/l/?s={sym}&i=d").text
+    rows = list(csv.DictReader(txt.splitlines()))
+    if not rows or "Close" not in rows[0]:
+        raise RuntimeError(f"{sym}: {txt[:80]!r}")
+    lo = (TODAY - dt.timedelta(days=days)).isoformat()
+    return [(r["Date"], float(r["Close"])) for r in rows if r["Date"] >= lo and r["Date"] < TODAY.isoformat()]
 
 
 def rates_with_history(rows: list[dict]) -> list[dict]:
@@ -142,14 +147,17 @@ def rates_with_history(rows: list[dict]) -> list[dict]:
     if path.exists():
         for r in csv.DictReader(path.open()):
             hist[(r["date"], r["ccy"], r["tenor"])] = float(r["yield"])
-    if len({d for d, _, _ in hist}) < 6:  # bootstrap from CNBC daily bars
-        for ccy, m in YIELD_SYMS.items():
-            for tenor, sym in m.items():
+    if len({d for d, _, _ in hist}) < 6:  # seed from Stooq daily closes
+        errs, n = [], 0
+        for ccy in YIELD_SYMS:
+            for tenor in TENORS:
                 try:
-                    for d, v in cnbc_history(sym):
+                    for d, v in stooq_history(ccy, tenor):
                         hist.setdefault((d, ccy, tenor), v)
+                        n += 1
                 except Exception as e:  # noqa: BLE001
-                    LOG.append({"source": f"rates history {sym}", "ok": False, "n": 0, "ms": 0, "error": str(e)[:200]})
+                    errs.append(f"{ccy}{tenor}: {str(e)[:70]}")
+        LOG.append({"source": "Rates history seed (Stooq)", "ok": not errs, "n": n, "ms": 0, "error": " | ".join(errs)[:500]})
     for r in rows:
         hist[(TODAY.isoformat(), r["ccy"], r["tenor"])] = r["yield"]
     cutoff = (TODAY - dt.timedelta(days=400)).isoformat()
@@ -209,6 +217,68 @@ def quarterly_contracts(n=9):
     return out
 
 
+ALL_MONTHS = {c: i + 1 for i, c in enumerate("FGHJKMNQUVXZ")}
+BARCHART_ROOTS = {"SOFR": "SQ", "EURIBOR": "IM", "SONIA": "J8"}
+_bc = {}
+
+
+def barchart_session():
+    if "s" not in _bc:
+        s = requests.Session()
+        s.headers.update(UA)
+        r = s.get("https://www.barchart.com/futures/quotes/IMH27/futures-prices", timeout=25)
+        r.raise_for_status()
+        tok = s.cookies.get("XSRF-TOKEN")
+        if not tok:
+            raise RuntimeError(f"barchart: no XSRF cookie (status {r.status_code}, cookies {list(s.cookies.keys())})")
+        _bc["s"], _bc["tok"] = s, requests.utils.unquote(tok)
+    return _bc["s"], _bc["tok"]
+
+
+def barchart_strip(curve: str) -> list[dict]:
+    """Delayed futures quotes from Barchart for one contract root."""
+    root = BARCHART_ROOTS[curve]
+    s, tok = barchart_session()
+    r = s.get("https://www.barchart.com/proxies/core-api/v1/quotes/get",
+              params={"fields": "symbol,contractName,lastPrice,priceChange,tradeTime", "list": "futures.contractInRoot", "root": root, "raw": "1"},
+              headers={"x-xsrf-token": tok, "accept": "application/json", "referer": f"https://www.barchart.com/futures/quotes/{root}*0/futures-prices"}, timeout=25)
+    r.raise_for_status()
+    data = r.json().get("data") or []
+    rows, names = [], set()
+    for x in data:
+        raw = x.get("raw") or x
+        sym = str(raw.get("symbol", ""))
+        mm = re.match(rf"{root}([FGHJKMNQUVXZ])(\d{{2}})$", sym)
+        px = raw.get("lastPrice")
+        if not mm or not isinstance(px, (int, float)) or not 90 < px < 101:
+            continue
+        mon, yr = ALL_MONTHS[mm.group(1)], 2000 + int(mm.group(2))
+        if mon not in MONTH_CODES:
+            continue
+        names.add(str(x.get("contractName") or raw.get("contractName") or "")[:40])
+        ch = raw.get("priceChange")
+        rows.append({"curve": curve, "contract": f"{dt.date(yr, mon, 1):%b %y}", "sort": yr * 100 + mon, "price": rnd(px, 4),
+                     "implied": rnd(100 - px, 3), "d_bp": rnd(-float(ch) * 100, 1) if isinstance(ch, (int, float)) else None,
+                     "asof": str(x.get("tradeTime") or ""), "src": f"Barchart {sym}"})
+    if len(rows) < 4:
+        raise RuntimeError(f"barchart {root}: {len(rows)} usable of {len(data)}; sample {json.dumps(data[:1])[:300]}")
+    LOG.append({"source": f"  {curve} contract check", "ok": True, "n": len(rows), "ms": 0, "error": "names: " + "; ".join(sorted(names))[:200]})
+    return sorted(rows, key=lambda r: r["sort"])[:9]
+
+
+def strip(curve: str) -> list[dict]:
+    errs = []
+    for name, fn in (("barchart", lambda: barchart_strip(curve)), ("alt", lambda: sofr_strip() if curve == "SOFR" else ice_strip(curve))):
+        try:
+            rows = fn()
+            if rows:
+                return rows
+            errs.append(f"{name}: empty")
+        except Exception as e:  # noqa: BLE001
+            errs.append(f"{name}: {type(e).__name__}: {str(e)[:350]}")
+    raise RuntimeError(" || ".join(errs))
+
+
 def sofr_strip() -> list[dict]:
     """3M SOFR futures (CME) from Yahoo. Contract month = start of the reference quarter."""
     cons = quarterly_contracts(10)
@@ -226,7 +296,7 @@ def sofr_strip() -> list[dict]:
 ICE_PRODUCTS = {
     # curve: (product page, known (productId, hubId) guesses tried first)
     "EURIBOR": ("https://www.ice.com/products/38527986/Three-Month-Euribor-Futures/data", [(15275, 17455)]),
-    "SONIA": ("https://www.ice.com/products/72270612/Three-Month-SONIA-Index-Futures/data", [(20343, 23428), (20484, 23619)]),
+    "SONIA": ("https://www.ice.com/products/68361266/Three-Month-SONIA-Index-Futures/data", [(20343, 23428), (20484, 23619)]),
 }
 
 
@@ -247,7 +317,7 @@ def ice_strip(curve: str) -> list[dict]:
         tried.append((pid, hid))
         try:
             j = get(f"https://www.ice.com/marketdata/DelayedMarkets.shtml?getContractsAsJson=&productId={pid}&hubId={hid}",
-                    headers={"Referer": page}).json()
+                    headers={"Referer": page, "X-Requested-With": "XMLHttpRequest", "Accept": "application/json, text/javascript, */*; q=0.01"}).json()
         except Exception as e:  # noqa: BLE001
             notes.append(f"{pid}/{hid} {type(e).__name__}: {str(e)[:80]}")
             continue
@@ -324,16 +394,26 @@ def gtopic(topic: str, limit=12):
 
 
 def ticker_news(tickers: dict[str, str]) -> dict[str, list[dict]]:
-    out = {}
-    for t in tickers:
+    """Latest headlines per watchlist name (Google News search), refreshed at most once an hour."""
+    path = DATA / "ticker_news.json"
+    cache = json.loads(path.read_text()) if path.exists() else {}
+    fresh = cache.get("at") and (NOW - dt.datetime.fromisoformat(cache["at"])).total_seconds() < 3300
+    if fresh and set(tickers) <= set(cache.get("news", {})):
+        return {t: v for t, v in cache["news"].items() if t in tickers and v}
+    out, errs = {}, 0
+    for t, name in tickers.items():
         try:
-            items = rss(f"https://feeds.finance.yahoo.com/rss/2.0/headline?s={requests.utils.quote(t)}&region=US&lang=en-US", 4, 96)
-            if items:
-                out[t] = items
+            out[t] = gnews(f'"{name}" stock OR shares OR earnings', 4, "3d")
         except Exception:  # noqa: BLE001
-            pass
-        time.sleep(0.15)
-    return out
+            out[t] = (cache.get("news") or {}).get(t, [])
+            errs += 1
+            if errs > 8:
+                break
+        time.sleep(0.25)
+    got = {t: v for t, v in out.items() if v}
+    if got:
+        path.write_text(json.dumps({"at": NOW.isoformat(), "news": {t: out.get(t, []) for t in tickers}}))
+    return got
 
 
 # ---------------------------------------------------------------- corporate events (cached daily)
@@ -408,9 +488,8 @@ def main():
     rates = step("Rates history / week-ago", lambda: rates_with_history(rates), rates) if rates else rates
 
     strips = []
-    strips += step("SOFR strip (Yahoo, CME 3M SOFR)", sofr_strip, [])
-    strips += step("Euribor strip (ICE delayed)", lambda: ice_strip("EURIBOR"), [])
-    strips += step("SONIA strip (ICE delayed)", lambda: ice_strip("SONIA"), [])
+    for curve in ("SOFR", "EURIBOR", "SONIA"):
+        strips += step(f"{curve} 3M futures strip", lambda curve=curve: strip(curve), [])
 
     cal = step("Calendar (ForexFactory feed)", lambda: ff_calendar(uni["calendar_currencies"]), [])
 
