@@ -28,7 +28,7 @@ jobs:
         run: |
           git config user.name "market-dashboard-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add docs/data.json data
+          git add docs/data.json docs/brief.txt data
           git diff --cached --quiet && exit 0
           git commit -m "data: $(date -u +%Y-%m-%dT%H:%MZ)"
           git pull --rebase --autostash

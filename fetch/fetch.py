@@ -541,6 +541,61 @@ def central_banks(cfg: dict, cal: list[dict], strips: list[dict]) -> list[dict]:
     return out
 
 
+# ---------------------------------------------------------------- compact digest for the written briefs
+def write_digest(out: dict):
+    """Plain-text digest of everything above, small enough to read in one go. The scheduled briefs are written from this file."""
+    def f(v, d=2, suf=""):
+        return "n/a" if v is None else f"{v:+.{d}f}{suf}"
+
+    def px(v):
+        return "n/a" if v is None else (f"{v:,.0f}" if abs(v) >= 1000 else f"{v:,.2f}" if abs(v) >= 20 else f"{v:.4f}")
+
+    L = [f"MARKET DIGEST generated {out['generated_at']} (UTC). Delayed public quotes. d1/w1/m1/ytd are % changes; yields in %, changes in bp.", ""]
+    for title, key in (("EQUITY INDICES", "indices"), ("FX", "fx"), ("COMMODITIES", "commodities")):
+        L.append(f"## {title}")
+        for r in out[key]:
+            L.append(f"{r['name']}{' [' + r['region'] + ']' if r.get('region') else ''}: {px(r['last'])} d1 {f(r['d1'], 2, '%')} w1 {f(r['w1'], 2, '%')} m1 {f(r['m1'], 2, '%')} ytd {f(r['ytd'], 2, '%')} (as of {r['asof']})")
+        L.append("")
+    L.append("## GOVERNMENT YIELDS (USD=UST, EUR=Bund, GBP=Gilt)")
+    for r in out["rates"]:
+        L.append(f"{r['ccy']} {r['tenor']}: {r['yield']:.3f} d {f(r['d_bp'], 1, 'bp')} w {f(r['w_bp'], 1, 'bp')}")
+    L += ["", "## SPREADS (bp)"] + [f"{x['name']}: {x['bp']:.1f} d {f(x['d_bp'], 1)} w {f(x['w_bp'], 1)}" for x in out["spreads"]]
+    L += ["", "## 3M FUTURES STRIPS (implied rate %, d and w in bp of implied rate)"]
+    for x in out["strips"]:
+        L.append(f"{x['curve']} {x['contract']}: {x['implied']:.3f} d {f(x.get('d_bp'), 1)} w {f(x.get('w_bp'), 1)}")
+    L += ["", "## CENTRAL BANKS (static fields checked " + str((out['cbanks'] or [{}])[0].get('config_as_of')) + "; calendar fields only in decision week)"]
+    for b in out["cbanks"]:
+        L.append(f"{b['name']}: rate {b.get('rate') or 'n/a'}; last move {b.get('last_move') or 'n/a'}; next meeting {b.get('cal_when') or b.get('next_meeting') or 'n/a'}; "
+                 f"consensus {b.get('cal_forecast') or 'n/a'}; going in {b.get('cal_previous') or 'n/a'}; front implied {b.get('implied_first', 'n/a')} ({b.get('implied_first_contract', '')}); "
+                 f"peak implied {b.get('implied_peak', 'n/a')} ({b.get('implied_peak_contract', '')})")
+    lo, hi = (NOW - dt.timedelta(hours=14)).isoformat(), (NOW + dt.timedelta(hours=40)).isoformat()
+    L += ["", "## CALENDAR (previous 14h to next 40h; times as given by the feed with UTC offset; the feed has NO actual values)"]
+    for e in out["calendar"]:
+        try:
+            when = dt.datetime.fromisoformat(e["when"]).astimezone(dt.timezone.utc).isoformat()
+        except Exception:  # noqa: BLE001
+            continue
+        if lo <= when <= hi:
+            L.append(f"{e['when']} {e['ccy']} [{e['impact']}] {e['event']}: consensus {e['forecast'] or 'n/a'}, previous {e['previous'] or 'n/a'}")
+    for key, title in (("fed", "FED OFFICIALS"), ("ecb", "ECB OFFICIALS"), ("boe", "BOE OFFICIALS"), ("geopolitics", "GEOPOLITICS"), ("world", "WORLD"), ("business", "BUSINESS")):
+        L += ["", f"## HEADLINES: {title}"] + [f"- {n['title']} ({n['source']}, {n['when'][:16]}) {n['url']}" for n in (out["news"].get(key) or [])[:9]]
+    rows = [dict(r, list=l["name"]) for l in out["watchlists"] for r in l["rows"] if r.get("d1") is not None]
+    rows.sort(key=lambda r: r["d1"])
+    movers = rows[:8] + rows[-8:][::-1] if len(rows) > 16 else rows
+    L += ["", "## WATCHLIST MOVERS (largest daily moves, with the latest headline)"]
+    for r in movers:
+        hl = (r.get("news") or [{}])[0].get("title", "")
+        L.append(f"{r['name']} ({r['ticker']}, {r['list']}): {px(r['last'])} d1 {f(r['d1'], 2, '%')} w1 {f(r['w1'], 2, '%')}" + (f" | {hl}" if hl else ""))
+    soon = (TODAY + dt.timedelta(days=8)).isoformat()
+    ev = [f"{r['name']} ({r['ticker']}): earnings {r['earnings']}" for l in out["watchlists"] for r in l["rows"] if TODAY.isoformat() <= (r.get("earnings") or "")[:10] <= soon]
+    ev += [f"{r['name']} ({r['ticker']}): ex-dividend {r['ex_div']}" for l in out["watchlists"] for r in l["rows"] if TODAY.isoformat() <= (r.get("ex_div") or "")[:10] <= soon]
+    L += ["", "## WATCHLIST EVENTS NEXT 8 DAYS"] + (ev or ["none"])
+    bad = [l["source"].strip() + ": " + l["error"][:80] for l in out["log"] if not l["ok"]]
+    L += ["", "## DATA GAPS IN THIS RUN"] + (bad or ["none"])
+    (ROOT / "docs" / "brief.txt").write_text("\n".join(L) + "\n")
+    return len("\n".join(L))
+
+
 # ---------------------------------------------------------------- main
 def main():
     uni, wl = load("universe.json"), load("watchlists.json")
@@ -624,6 +679,11 @@ def main():
         "calendar": cal, "news": news, "watchlists": lists, "log": LOG,
     }
     OUT.parent.mkdir(exist_ok=True)
+    try:
+        n = write_digest(out)
+        LOG.append({"source": "Brief digest (docs/brief.txt)", "ok": True, "n": n, "ms": 0, "error": ""})
+    except Exception as e:  # noqa: BLE001
+        LOG.append({"source": "Brief digest (docs/brief.txt)", "ok": False, "n": 0, "ms": 0, "error": f"{type(e).__name__}: {e}"[:300]})
     OUT.write_text(json.dumps(out, separators=(",", ":"), default=str))
     ok = sum(1 for l in LOG if l["ok"])
     print(f"wrote {OUT} — {ok}/{len(LOG)} sources ok")
