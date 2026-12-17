@@ -541,9 +541,35 @@ def central_banks(cfg: dict, cal: list[dict], strips: list[dict]) -> list[dict]:
     return out
 
 
+def cors_probe():
+    o = "https://davidemarrella94-collab.github.io"
+    tests = {
+        "yahoo_q2": "https://query2.finance.yahoo.com/v1/finance/search?q=roche&quotesCount=6&newsCount=0",
+        "yahoo_q1": "https://query1.finance.yahoo.com/v1/finance/search?q=roche&quotesCount=6&newsCount=0",
+        "yahoo_autoc": "https://autoc.finance.yahoo.com/autoc?query=roche&region=1&lang=en",
+        "tv_search": "https://symbol-search.tradingview.com/symbol_search/v3/?text=roche&search_type=stocks&lang=en",
+        "tv_search_old": "https://symbol-search.tradingview.com/symbol_search/?text=roche&type=stock",
+    }
+    out = []
+    for k, u in tests.items():
+        try:
+            r = requests.get(u, headers={**UA, "Origin": o, "Referer": o + "/"}, timeout=15)
+            out.append(f"{k}: {r.status_code} acao={r.headers.get('access-control-allow-origin')} len={len(r.text)} body={r.text[:140]!r}")
+        except Exception as e:  # noqa: BLE001
+            out.append(f"{k}: ERR {str(e)[:80]}")
+    try:
+        r = requests.post("https://api.openfigi.com/v3/search", json={"query": "roche", "securityType2": "Common Stock"}, headers={**UA, "Origin": o}, timeout=15)
+        out.append(f"openfigi: {r.status_code} acao={r.headers.get('access-control-allow-origin')} body={r.text[:200]!r}")
+    except Exception as e:  # noqa: BLE001
+        out.append(f"openfigi: ERR {str(e)[:80]}")
+    (DATA / "cors_probe.txt").write_text("\n".join(out))
+    return out
+
+
 # ---------------------------------------------------------------- main
 def main():
     uni, wl = load("universe.json"), load("watchlists.json")
+    step("  probe", cors_probe, [])
     wl_tickers = {t: n for l in wl["lists"] for t, n in l["tickers"].items()}
     macro_tickers = list(uni["fx"]) + list(uni["commodities"]) + list(uni["indices"])
 
