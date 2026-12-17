@@ -136,7 +136,7 @@ function lineChart(labels, series, aria){ const W = 420, H = 190, m = {l:38, r:1
   const x = i => m.l + (labels.length < 2 ? 0 : i * (W - m.l - m.r) / (labels.length - 1)), y = v => m.t + (mx - v) / (mx - mn) * (H - m.t - m.b);
   const svg = S('svg', {viewBox:`0 0 ${W} ${H}`, width:'100%', role:'img', 'aria-label':aria, style:'max-width:560px'});
   for (let i = 0; i <= 4; i++) { const v = mn + (mx - mn) * i / 4; svg.append(S('line', {x1:m.l, x2:W - m.r, y1:y(v), y2:y(v), stroke:'#222a33'}), S('text', {x:m.l - 4, y:y(v) + 3, 'text-anchor':'end'}, v.toFixed(2))); }
-  labels.forEach((l, i) => svg.append(S('text', {x:x(i), y:H - 6, 'text-anchor': i === 0 ? 'start' : i === labels.length - 1 ? 'end' : 'middle'}, l)));
+  labels.forEach((l, i) => { if (labels.length > 6 && i % 2) return; svg.append(S('text', {x:x(i), y:H - 6, 'text-anchor': i === 0 ? 'start' : i === labels.length - 1 ? 'end' : 'middle'}, l)); });
   for (const s of series) { const pts = s.pts.map((v, i) => v == null ? null : [x(i), y(v)]).filter(Boolean); svg.append(S('polyline', {points: pts.map(p => p.map(n => n.toFixed(1)).join(',')).join(' '), fill:'none', stroke:s.col, 'stroke-width':1.6}));
     s.pts.forEach((v, i) => { if (v != null) svg.append(S('circle', {cx:x(i), cy:y(v), r:2.6, fill:s.col}, S('title', null, `${s.n} ${labels[i]}: ${v.toFixed(3)}%`))); }); }
   return svg; }
