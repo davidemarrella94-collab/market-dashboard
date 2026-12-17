@@ -126,20 +126,6 @@ def cnbc_yields() -> list[dict]:
     return rows
 
 
-STOOQ = {"USD": "us", "EUR": "de", "GBP": "uk"}
-
-
-def stooq_history(ccy: str, tenor: str, days: int = 21) -> list[tuple[str, float]]:
-    """Daily closes from Stooq, used only to seed week-ago levels until our own history is a week old."""
-    sym = f"{tenor.lower()}{STOOQ[ccy]}y.b"
-    txt = get(f"https://stooq.com/q/d/l/?s={sym}&i=d").text
-    rows = list(csv.DictReader(txt.splitlines()))
-    if not rows or "Close" not in rows[0]:
-        raise RuntimeError(f"{sym}: {txt[:80]!r}")
-    lo = (TODAY - dt.timedelta(days=days)).isoformat()
-    return [(r["Date"], float(r["Close"])) for r in rows if r["Date"] >= lo and r["Date"] < TODAY.isoformat()]
-
-
 def rates_with_history(rows: list[dict]) -> list[dict]:
     """Keep our own daily history so week-ago levels come from the same source."""
     path = DATA / "rates_history.csv"
@@ -147,17 +133,6 @@ def rates_with_history(rows: list[dict]) -> list[dict]:
     if path.exists():
         for r in csv.DictReader(path.open()):
             hist[(r["date"], r["ccy"], r["tenor"])] = float(r["yield"])
-    if len({d for d, _, _ in hist}) < 6:  # seed from Stooq daily closes
-        errs, n = [], 0
-        for ccy in YIELD_SYMS:
-            for tenor in TENORS:
-                try:
-                    for d, v in stooq_history(ccy, tenor):
-                        hist.setdefault((d, ccy, tenor), v)
-                        n += 1
-                except Exception as e:  # noqa: BLE001
-                    errs.append(f"{ccy}{tenor}: {str(e)[:70]}")
-        LOG.append({"source": "Rates history seed (Stooq)", "ok": not errs, "n": n, "ms": 0, "error": " | ".join(errs)[:500]})
     for r in rows:
         hist[(TODAY.isoformat(), r["ccy"], r["tenor"])] = r["yield"]
     cutoff = (TODAY - dt.timedelta(days=400)).isoformat()
@@ -176,6 +151,17 @@ def rates_with_history(rows: list[dict]) -> list[dict]:
             r["w_bp"] = rnd((r["yield"] - r["wk_ago"]) * 100, 1)
         else:
             r["wk_ago"] = r["wk_ago_date"] = r["w_bp"] = None
+    if any(r["w_bp"] is None for r in rows):
+        try:
+            seed = tv_week_seed()
+            for r in rows:
+                if r["w_bp"] is None and (r["ccy"], r["tenor"]) in seed:
+                    r["w_bp"] = seed[(r["ccy"], r["tenor"])]
+                    r["wk_ago"] = rnd(r["yield"] - r["w_bp"] / 100, 3)
+                    r["wk_ago_date"] = "TradingView weekly change"
+            LOG.append({"source": "  Week-ago yields seed (TradingView)", "ok": True, "n": len(seed), "ms": 0, "error": "used until own history is a week old"})
+        except Exception as e:  # noqa: BLE001
+            LOG.append({"source": "  Week-ago yields seed (TradingView)", "ok": False, "n": 0, "ms": 0, "error": str(e)[:300]})
     return rows
 
 
@@ -198,6 +184,61 @@ def spreads(rows: list[dict]) -> list[dict]:
     for t in TENORS:
         out += [sp(f"UST-Bund {t}", ("USD", t), ("EUR", t)), sp(f"Gilt-Bund {t}", ("GBP", t), ("EUR", t)), sp(f"UST-Gilt {t}", ("USD", t), ("GBP", t))]
     return [s for s in out if s]
+
+
+# ---------------------------------------------------------------- TradingView scanner (delayed)
+def tv_scan(tickers: list[str], columns: list[str]) -> dict[str, dict]:
+    r = requests.post("https://scanner.tradingview.com/global/scan", json={"symbols": {"tickers": tickers}, "columns": columns},
+                      headers={**UA, "Origin": "https://www.tradingview.com", "Referer": "https://www.tradingview.com/"}, timeout=25)
+    r.raise_for_status()
+    return {x["s"]: dict(zip(columns, x["d"])) for x in r.json().get("data", [])}
+
+
+def tv_search(text: str) -> str:
+    try:
+        r = requests.get("https://symbol-search.tradingview.com/symbol_search/v3/", params={"text": text, "search_type": "futures", "lang": "en"},
+                         headers={**UA, "Origin": "https://www.tradingview.com", "Referer": "https://www.tradingview.com/"}, timeout=20)
+        return "; ".join(f"{x.get('prefix') or x.get('exchange')}:{x.get('symbol')} [{x.get('description')}]" for x in r.json().get("symbols", [])[:8])[:500]
+    except Exception as e:  # noqa: BLE001
+        return f"search failed: {e}"[:120]
+
+
+TV_ROOTS = {"SOFR": ["CME:SR3"], "EURIBOR": ["ICEEUR:I", "ICEEU:I", "EUREX:FEU3"], "SONIA": ["ICEEUR:SO3", "ICEEU:SO3", "ICEEUR:SOA"]}
+TV_YIELDS = {"USD": "US", "EUR": "DE", "GBP": "GB"}
+
+
+def tv_strip(curve: str) -> list[dict]:
+    cons = quarterly_contracts(10)
+    want = {f"{root}{MONTH_CODES[m]}{y}": (root, y, m) for root in TV_ROOTS[curve] for y, m in cons}
+    got = tv_scan(list(want), ["close", "change_abs", "description", "update_mode"])
+    by_root: dict[str, list[dict]] = {}
+    for sym, d in got.items():
+        root, y, m = want[sym]
+        px = d.get("close")
+        if not isinstance(px, (int, float)) or not 90 < px < 101:
+            continue
+        ch = d.get("change_abs")
+        by_root.setdefault(root, []).append({"curve": curve, "contract": f"{dt.date(y, m, 1):%b %y}", "sort": y * 100 + m, "price": rnd(px, 4),
+                                             "implied": rnd(100 - px, 3), "d_bp": rnd(-float(ch) * 100, 1) if isinstance(ch, (int, float)) else None,
+                                             "asof": str(d.get("update_mode") or ""), "src": f"TradingView {sym} ({d.get('description')})"})
+    best = max(by_root.values(), key=len, default=[])
+    if len(best) < 4:
+        raise RuntimeError(f"tradingview {curve}: got {list(got)[:6]}; search: {tv_search({'SOFR': 'SR3', 'EURIBOR': 'Euribor', 'SONIA': 'SONIA'}[curve])}")
+    return sorted(best, key=lambda r: r["sort"])[:9]
+
+
+def tv_week_seed() -> dict[tuple[str, str], float]:
+    """Week-ago yield change in bp from TradingView, used until our own history is a week old."""
+    want = {f"TVC:{cc}{t[:-1].zfill(2)}Y": (ccy, t) for ccy, cc in TV_YIELDS.items() for t in TENORS}
+    got = tv_scan(list(want), ["close", "Perf.W"])
+    out = {}
+    for sym, d in got.items():
+        c, pw = d.get("close"), d.get("Perf.W")
+        if isinstance(c, (int, float)) and isinstance(pw, (int, float)) and pw > -99:
+            out[want[sym]] = round((c - c / (1 + pw / 100)) * 100, 1)
+    if not out:
+        raise RuntimeError(f"no weekly data; got {list(got)[:4]}")
+    return out
 
 
 # ---------------------------------------------------------------- STIR strips
@@ -268,7 +309,7 @@ def barchart_strip(curve: str) -> list[dict]:
 
 def strip(curve: str) -> list[dict]:
     errs = []
-    for name, fn in (("barchart", lambda: barchart_strip(curve)), ("alt", lambda: sofr_strip() if curve == "SOFR" else ice_strip(curve))):
+    for name, fn in (("tradingview", lambda: tv_strip(curve)), ("barchart", lambda: barchart_strip(curve)), ("alt", lambda: sofr_strip() if curve == "SOFR" else ice_strip(curve))):
         try:
             rows = fn()
             if rows:
@@ -452,7 +493,7 @@ def central_banks(cfg: dict, cal: list[dict], strips: list[dict]) -> list[dict]:
         row["config_as_of"] = cfg.get("as_of")
         # this week's decision from the calendar feed (forecast = consensus, previous = rate going in)
         for e in cal:
-            if e["ccy"] == b["ccy"] and b["calendar_key"].lower() in (e["event"] or "").lower():
+            if e["ccy"] == b["ccy"] and (e["event"] or "").strip().lower() == b["calendar_key"].lower():
                 row["cal_when"], row["cal_forecast"], row["cal_previous"], row["cal_actual"] = e["when"], e["forecast"], e["previous"], e["actual"]
                 break
         rows = front.get(curve_of.get(b["ccy"], ""))
@@ -475,6 +516,9 @@ def main():
 
     q = step("Yahoo prices: FX, commodities, indices", lambda: yahoo_quotes(macro_tickers), {})
     qw = step("Yahoo prices: watchlists", lambda: yahoo_quotes(list(wl_tickers)), {})
+    missing = [t for t in macro_tickers if t not in q] + [t for t in wl_tickers if t not in qw]
+    if missing:
+        LOG.append({"source": "  Tickers without a price", "ok": False, "n": len(missing), "ms": 0, "error": ", ".join(missing)[:300]})
 
     def rows(m, extra=None):
         out = []

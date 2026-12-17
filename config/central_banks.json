@@ -3,7 +3,7 @@
   "as_of": "2026-12-17",
   "banks": [
     {"id": "fed", "name": "Fed", "ccy": "USD", "rate": "4.00-4.25", "rate_mid": 4.125, "last_move": "+25bp on 2026-12-09", "next_meeting": null, "calendar_key": "Federal Funds Rate"},
-    {"id": "ecb", "name": "ECB (deposit)", "ccy": "EUR", "rate": null, "rate_mid": null, "last_move": null, "next_meeting": "2026-12-17", "calendar_key": "Main Refinancing Rate"},
+    {"id": "ecb", "name": "ECB (main refi)", "ccy": "EUR", "rate": null, "rate_mid": null, "last_move": null, "next_meeting": "2026-12-17", "calendar_key": "Main Refinancing Rate"},
     {"id": "boe", "name": "BoE", "ccy": "GBP", "rate": null, "rate_mid": null, "last_move": null, "next_meeting": "2026-12-17", "calendar_key": "Official Bank Rate"},
     {"id": "boj", "name": "BoJ", "ccy": "JPY", "rate": null, "rate_mid": null, "last_move": null, "next_meeting": "2026-12-18", "calendar_key": "BOJ Policy Rate"},
     {"id": "snb", "name": "SNB", "ccy": "CHF", "rate": "0.00", "rate_mid": 0.0, "last_move": "hold on 2026-12-10", "next_meeting": "2027-03-18", "calendar_key": "SNB Policy Rate"}
