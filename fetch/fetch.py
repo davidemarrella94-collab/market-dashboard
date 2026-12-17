@@ -522,11 +522,22 @@ def central_banks(cfg: dict, cal: list[dict], strips: list[dict]) -> list[dict]:
     out = []
     for b in cfg["banks"]:
         row = dict(b)
-        row["config_as_of"] = cfg.get("as_of")
-        # this week's decision from the calendar feed (forecast = consensus, previous = rate going in)
+        row["config_as_of"] = b.get("as_of")
+        today = TODAY.isoformat()
+        meetings = sorted(b.get("meetings") or [])
+        row["next_meeting"] = next((m for m in meetings if m >= today), None)
+        # a meeting has taken place since the rate was last checked by hand: flag it instead of showing a stale rate silently
+        passed = [m for m in meetings if (b.get("as_of") or "") < m < today]
+        row["stale_since"] = passed[-1] if passed else None
+        # consensus for an upcoming decision in the calendar feed (forecast = consensus, previous = rate going in)
         for e in cal:
             if e["ccy"] == b["ccy"] and (e["event"] or "").strip().lower() == b["calendar_key"].lower():
-                row["cal_when"], row["cal_forecast"], row["cal_previous"], row["cal_actual"] = e["when"], e["forecast"], e["previous"], e["actual"]
+                try:
+                    upcoming = dt.datetime.fromisoformat(e["when"]) > NOW
+                except Exception:  # noqa: BLE001
+                    upcoming = False
+                if upcoming:
+                    row["cal_when"], row["cal_forecast"], row["cal_previous"] = e["when"], e["forecast"], e["previous"]
                 break
         rows = front.get(curve_of.get(b["ccy"], ""))
         if rows:
@@ -563,9 +574,9 @@ def write_digest(out: dict):
     L += ["", "## 3M FUTURES STRIPS (implied rate %, d and w in bp of implied rate)"]
     for x in out["strips"]:
         L.append(f"{x['curve']} {x['contract']}: {x['implied']:.3f} d {f(x.get('d_bp'), 1)} w {f(x.get('w_bp'), 1)}")
-    L += ["", "## CENTRAL BANKS (static fields checked " + str((out['cbanks'] or [{}])[0].get('config_as_of')) + "; calendar fields only in decision week)"]
+    L += ["", "## CENTRAL BANKS (policy rate and last move are entered by hand, date checked shown per bank; consensus only when a decision is upcoming this week)"]
     for b in out["cbanks"]:
-        L.append(f"{b['name']}: rate {b.get('rate') or 'n/a'}; last move {b.get('last_move') or 'n/a'}; next meeting {b.get('cal_when') or b.get('next_meeting') or 'n/a'}; "
+        L.append(f"{b['name']}: rate {b.get('rate') or 'n/a'} (checked {b.get('config_as_of')}{'; MEETING ON ' + b['stale_since'] + ' NOT YET REFLECTED, verify' if b.get('stale_since') else ''}); last move {b.get('last_move') or 'n/a'}; next meeting {b.get('cal_when') or b.get('next_meeting') or 'n/a'}; "
                  f"consensus {b.get('cal_forecast') or 'n/a'}; going in {b.get('cal_previous') or 'n/a'}; front implied {b.get('implied_first', 'n/a')} ({b.get('implied_first_contract', '')}); "
                  f"peak implied {b.get('implied_peak', 'n/a')} ({b.get('implied_peak_contract', '')})")
     lo, hi = (NOW - dt.timedelta(hours=14)).isoformat(), (NOW + dt.timedelta(hours=40)).isoformat()

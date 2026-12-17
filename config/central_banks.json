@@ -1,11 +1,15 @@
 {
-  "_comment": "Static facts the fetcher cannot derive. Edit when a bank moves. null = not verified yet. The fetcher overlays this week's decisions from the calendar feed.",
-  "as_of": "2026-12-17",
+  "_comment": "Policy rates are entered by hand after each decision (as_of = date last checked per bank). meetings = announcement dates; the fetcher picks the next one and flags a bank whose meeting has passed since as_of.",
   "banks": [
-    {"id": "fed", "name": "Fed", "ccy": "USD", "rate": "4.00-4.25", "rate_mid": 4.125, "last_move": "+25bp on 2026-12-09", "next_meeting": null, "calendar_key": "Federal Funds Rate"},
-    {"id": "ecb", "name": "ECB (main refi)", "ccy": "EUR", "rate": null, "rate_mid": null, "last_move": null, "next_meeting": "2026-12-17", "calendar_key": "Main Refinancing Rate"},
-    {"id": "boe", "name": "BoE", "ccy": "GBP", "rate": null, "rate_mid": null, "last_move": null, "next_meeting": "2026-12-17", "calendar_key": "Official Bank Rate"},
-    {"id": "boj", "name": "BoJ", "ccy": "JPY", "rate": null, "rate_mid": null, "last_move": null, "next_meeting": "2026-12-18", "calendar_key": "BOJ Policy Rate"},
-    {"id": "snb", "name": "SNB", "ccy": "CHF", "rate": "0.00", "rate_mid": 0.0, "last_move": "hold on 2026-12-10", "next_meeting": "2027-03-18", "calendar_key": "SNB Policy Rate"}
+    {"id": "fed", "name": "Fed", "ccy": "USD", "rate": "4.00-4.25", "last_move": "+25bp on 2026-12-09", "as_of": "2026-12-17", "calendar_key": "Federal Funds Rate",
+     "meetings": ["2027-01-27", "2027-03-17", "2027-04-28", "2027-06-09", "2027-07-28", "2027-09-15"]},
+    {"id": "ecb", "name": "ECB (deposit; refi 2.90)", "ccy": "EUR", "rate": "2.75", "last_move": "+25bp on 2026-12-17 (effective 23 Dec)", "as_of": "2026-12-17", "calendar_key": "Main Refinancing Rate",
+     "meetings": ["2027-02-04", "2027-03-18", "2027-04-29", "2027-06-10", "2027-07-22", "2027-09-09"]},
+    {"id": "boe", "name": "BoE", "ccy": "GBP", "rate": "4.00", "last_move": "hold 5-4 on 2026-12-17 (4 for +25bp)", "as_of": "2026-12-17", "calendar_key": "Official Bank Rate",
+     "meetings": ["2027-02-04"]},
+    {"id": "boj", "name": "BoJ", "ccy": "JPY", "rate": "1.25", "last_move": "hold on 2026-10-30", "as_of": "2026-12-17", "calendar_key": "BOJ Policy Rate",
+     "meetings": ["2026-12-18", "2027-01-22", "2027-03-18", "2027-04-28", "2027-06-11"]},
+    {"id": "snb", "name": "SNB", "ccy": "CHF", "rate": "0.00", "last_move": "hold on 2026-12-10", "as_of": "2026-12-17", "calendar_key": "SNB Policy Rate",
+     "meetings": ["2027-03-18"]}
   ]
 }
