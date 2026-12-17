@@ -174,6 +174,7 @@ const GH = 'https://api.github.com/repos/' + REPO, CFG_PATH = 'config/watchlists
 const tok = () => { try { return localStorage.getItem('gh_token') || ''; } catch (e) { return ''; } };
 const ghHeaders = () => Object.assign({'Accept':'application/vnd.github+json', 'X-GitHub-Api-Version':'2022-11-28'}, tok() ? {'Authorization':'Bearer ' + tok()} : {});
 const b64d = s => decodeURIComponent(escape(atob(s.replace(/\s/g, '')))), b64e = s => btoa(unescape(encodeURIComponent(s)));
+async function ghErr(r, perm){ let m = ''; try { m = (await r.json()).message || ''; } catch (e) {} return 'GitHub ' + r.status + (m ? ' (' + m + ')' : '') + (r.status === 403 || r.status === 404 ? '. The token is missing the "' + perm + ': Read and write" permission for this repository: edit the token on GitHub and add it.' : r.status === 401 ? '. The token was rejected: it may be expired or deleted.' : ''); }
 let CFG = null, CFG_SHA = null, DIRTY = false, LASTD = null;
 const wlmsg = (m, cls) => { const e = $('wlmsg'); e.textContent = m || ''; e.className = cls || 'mut'; };
 async function loadCfg(){ const r = await fetch(GH + '/contents/' + CFG_PATH + '?ref=main&ts=' + Date.now(), {headers: ghHeaders(), cache:'no-store'}); if (!r.ok) throw new Error('GitHub ' + r.status); const j = await r.json(); CFG = JSON.parse(b64d(j.content)); CFG_SHA = j.sha; DIRTY = false; }
@@ -203,14 +204,14 @@ $('newlist').onclick = () => { const name = (prompt('Name of the new watchlist')
 $('dellist').onclick = () => { const l = curList(); if (!l || !confirm('Delete the list "' + l.name + '" (' + Object.keys(l.tickers).length + ' securities)? It only takes effect when you press Save changes.')) return; CFG.lists = CFG.lists.filter(x => x !== l); $('wlsel').value = ''; setDirty(); };
 $('savebtn').onclick = async () => { $('savebtn').disabled = true; wlmsg('Saving…');
   try { const r = await fetch(GH + '/contents/' + CFG_PATH, {method:'PUT', headers: Object.assign({'Content-Type':'application/json'}, ghHeaders()), body: JSON.stringify({message:'watchlists: edit from dashboard', content: b64e(JSON.stringify(CFG, null, 2) + '\n'), sha: CFG_SHA, branch:'main'})});
-    if (r.status === 409 || r.status === 422) { await loadCfg(); renderWatch(LASTD); throw new Error('the file changed on GitHub meanwhile; reloaded it, redo your edit'); } if (!r.ok) throw new Error('GitHub ' + r.status);
+    if (r.status === 409 || r.status === 422) { await loadCfg(); renderWatch(LASTD); throw new Error('the file changed on GitHub meanwhile; reloaded it, redo your edit'); } if (!r.ok) throw new Error(await ghErr(r, 'Contents'));
     CFG_SHA = (await r.json()).content.sha; DIRTY = false; wlmsg('Saved. Prices for new names arrive after the refresh, in about 2 minutes.', 'ok'); setTimeout(load, 150000); setTimeout(load, 240000); }
   catch (e) { $('savebtn').disabled = !DIRTY; wlmsg('Not saved: ' + e.message, 'fail'); } };
 // name search: runs on GitHub (browsers are not allowed to call the quote services directly), so it takes about a minute
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 $('findbtn').onclick = async () => { const q = $('findq').value.trim(), box = $('findbox'), note = $('findnote'); if (q.length < 2) return; const id = 's' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
   box.hidden = false; $('findres').replaceChildren(); $('findbtn').disabled = true; note.textContent = 'searching "' + q + '"… usually 40 to 70 seconds';
-  try { const r = await fetch(GH + '/actions/workflows/search.yml/dispatches', {method:'POST', headers: Object.assign({'Content-Type':'application/json'}, ghHeaders()), body: JSON.stringify({ref:'main', inputs:{query:q, id}})}); if (r.status !== 204 && !r.ok) throw new Error('GitHub ' + r.status);
+  try { const r = await fetch(GH + '/actions/workflows/search.yml/dispatches', {method:'POST', headers: Object.assign({'Content-Type':'application/json'}, ghHeaders()), body: JSON.stringify({ref:'main', inputs:{query:q, id}})}); if (r.status !== 204 && !r.ok) throw new Error(await ghErr(r, 'Actions'));
     let res = null; for (let i = 0; i < 36 && !res; i++) { await sleep(i < 4 ? 8000 : 4000); const f = await fetch(GH + '/contents/data/search/' + id + '.json?ref=main&ts=' + Date.now(), {headers: ghHeaders(), cache:'no-store'}); if (f.ok) res = JSON.parse(b64d((await f.json()).content)); note.textContent = 'searching "' + q + '"… ' + Math.round((i + 1) * 4.5) + 's'; }
     if (!res) throw new Error('no answer after 2.5 minutes; check the Actions tab on GitHub');
     note.textContent = '"' + res.query + '" · ' + (res.results.length ? res.results.length + ' matches from ' + res.source : 'no match') + (res.errors.length && !res.results.length ? ' · ' + res.errors.join('; ') : '');
@@ -222,7 +223,7 @@ $('ghsave').onclick = () => { const v = $('ghtok').value.trim(); if (!v) return;
 $('ghforget').onclick = () => { try { localStorage.removeItem('gh_token'); } catch (e) {} CFG = null; connect(); if (LASTD) renderWatch(LASTD); };
 window.addEventListener('beforeunload', e => { if (DIRTY) { e.preventDefault(); e.returnValue = ''; } });
 $('refresh').addEventListener('click', async e => { if (!tok()) return; e.preventDefault(); const st = $('stamp'); st.textContent = 'starting refresh…';
-  try { const r = await fetch(GH + '/actions/workflows/refresh.yml/dispatches', {method:'POST', headers: Object.assign({'Content-Type':'application/json'}, ghHeaders()), body: JSON.stringify({ref:'main'})}); if (r.status !== 204 && !r.ok) throw new Error('GitHub ' + r.status);
+  try { const r = await fetch(GH + '/actions/workflows/refresh.yml/dispatches', {method:'POST', headers: Object.assign({'Content-Type':'application/json'}, ghHeaders()), body: JSON.stringify({ref:'main'})}); if (r.status !== 204 && !r.ok) throw new Error(await ghErr(r, 'Actions'));
     st.textContent = 'refresh started, new data in about 2 minutes'; st.className = ''; setTimeout(load, 120000); setTimeout(load, 200000); } catch (err) { st.textContent = 'refresh not started: ' + err.message; st.className = 'stale'; } });
 
 function newsItem(n){ return h('li', null, h('a', {href:n.url, target:'_blank', rel:'noopener noreferrer'}, n.title), ' ', h('span', {class:'meta'}, [n.source, n.when ? ago(n.when) : ''].filter(Boolean).join(' · '))); }
