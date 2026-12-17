@@ -500,7 +500,8 @@ def central_banks(cfg: dict, cal: list[dict], strips: list[dict]) -> list[dict]:
         if rows:
             row["implied_first"] = rows[0]["implied"]
             row["implied_first_contract"] = rows[0]["contract"]
-            row["implied_peak"] = max(r["implied"] for r in rows)
+            pk = max(rows, key=lambda r: r["implied"])
+            row["implied_peak"], row["implied_peak_contract"] = pk["implied"], pk["contract"]
             row["implied_last"] = rows[-1]["implied"]
             row["implied_last_contract"] = rows[-1]["contract"]
             row["path_bp"] = rnd((rows[-1]["implied"] - rows[0]["implied"]) * 100, 0)

@@ -1,6 +1,6 @@
 {
   "fx": {"EURUSD=X": "EUR/USD", "USDJPY=X": "USD/JPY", "GBPUSD=X": "GBP/USD", "USDCHF=X": "USD/CHF", "EURGBP=X": "EUR/GBP",
-         "EURJPY=X": "EUR/JPY", "EURCHF=X": "EUR/CHF", "GBPJPY=X": "GBP/JPY", "GBPCHF=X": "GBP/CHF", "CHFJPY=X": "CHF/JPY", "DX-Y.NYB": "Dollar index"},
+         "EURJPY=X": "EUR/JPY", "EURCHF=X": "EUR/CHF", "GBPJPY=X": "GBP/JPY", "GBPCHF=X": "GBP/CHF", "CHFJPY=X": "CHF/JPY", "DX=F": "Dollar index (fut)"},
   "commodities": {"GC=F": "Gold", "CL=F": "WTI crude", "BZ=F": "Brent crude", "NG=F": "US nat gas", "SI=F": "Silver", "HG=F": "Copper"},
   "indices": {
     "^GSPC": ["S&P 500", "US"], "^NDX": ["Nasdaq 100", "US"], "^DJI": ["Dow Jones", "US"], "^RUT": ["Russell 2000", "US"], "^VIX": ["VIX", "US"],

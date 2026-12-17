@@ -20,7 +20,7 @@ nav button.on{color:var(--bg);background:var(--acc);border-color:var(--acc)}
 .sp{flex:1}
 main{padding:12px 14px 40px;max-width:1500px;margin:0 auto}
 section[hidden]{display:none}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(470px,1fr));gap:12px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:10px 12px;min-width:0}
 .card.wide{grid-column:1/-1}
 h2{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin:0 0 8px;font-weight:600}
@@ -104,14 +104,15 @@ function quoteTable(id, rows, first){ if (!rows || !rows.length) return put(id, 
   put(id, table([first, 'Last', '1d', '1w', '1m', 'YTD', '30d', 'As of'], rows.map(r => h('tr', null, h('td', {title:r.ticker}, r.name), h('td', null, num(r.last, dp(r.last))), chg(r.d1), chg(r.w1), chg(r.m1), chg(r.ytd), h('td', null, spark(r.spark)), h('td', {class:'mut'}, r.asof || ''))))); }
 
 function renderCB(D){ const rows = D.cbanks || []; if (!rows.length) return put('cb', empty());
-  put('cb', table(['Bank', 'Policy rate', 'Last move', 'Next decision', 'Consensus', 'Going in', 'Result', 'Front 3M implied', 'Furthest implied', 'Strip path'], rows.map(b => {
+  put('cb', table(['Bank', 'Policy rate', 'Last move', 'Next decision', 'Consensus', 'Going in', 'Result', 'Front 3M implied', 'Peak implied', 'Furthest implied', 'Front to furthest'], rows.map(b => {
     const next = b.cal_when ? zurich(b.cal_when, {weekday:'short', day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit'}) : (b.next_meeting || '—');
     return h('tr', null, h('td', null, b.name), h('td', null, b.rate != null ? b.rate + '%' : (b.cal_previous || '—')), h('td', {class:'l mut'}, b.last_move || '—'), h('td', {class:'l'}, next),
       h('td', null, b.cal_forecast || '—'), h('td', null, b.cal_previous || '—'), h('td', null, b.cal_actual || '—'),
       h('td', null, b.implied_first != null ? num(b.implied_first, 3) + '% ' + b.implied_first_contract : '—'),
+      h('td', null, b.implied_peak != null ? num(b.implied_peak, 3) + '% ' + (b.implied_peak_contract || '') : '—'),
       h('td', null, b.implied_last != null ? num(b.implied_last, 3) + '% ' + b.implied_last_contract : '—'),
       b.path_bp != null ? chg(b.path_bp, 0, 'bp') : h('td', {class:'mut'}, '—')); })));
-  $('cb').append(h('p', {class:'note'}, 'Consensus, going-in rate and result come from the calendar feed in the week of a decision. Strip path = implied rate of the furthest listed contract minus the front one (USD SOFR, EUR Euribor, GBP SONIA). Static fields were last checked ' + (rows[0].config_as_of || '') + '.')); }
+  $('cb').append(h('p', {class:'note'}, 'Consensus and going-in rate come from the calendar feed in the week of a decision; the feed carries no results, so that column stays empty until the config is updated. Implied rates are 100 minus the 3M futures price (USD SOFR, EUR Euribor, GBP SONIA). Static fields were last checked ' + (rows[0].config_as_of || '') + '.')); }
 
 function renderRates(D){ const R = D.rates || [], ten = ['2Y','5Y','10Y','30Y'], ccy = [['USD','UST'],['EUR','Bund'],['GBP','Gilt']];
   if (!R.length) { put('ylds', empty()); put('sprd', empty()); put('curves', empty()); } else {
