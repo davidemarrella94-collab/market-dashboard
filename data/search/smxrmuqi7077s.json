@@ -1,0 +1,38 @@
+{
+ "query": "ubs",
+ "at": "2026-12-17T14:07:03+00:00",
+ "source": "Yahoo Finance",
+ "results": [
+  {
+   "symbol": "UBS",
+   "name": "UBS Group AG",
+   "exchange": "NYSE",
+   "type": "Equity"
+  },
+  {
+   "symbol": "LVE=F",
+   "name": "S&P UBS USD Liquid Leveraged Lo",
+   "exchange": "Chicago Board of Trade",
+   "type": "Futures"
+  },
+  {
+   "symbol": "UBSG.SW",
+   "name": "UBS Group AG",
+   "exchange": "Swiss",
+   "type": "Equity"
+  },
+  {
+   "symbol": "USOI",
+   "name": "UBS ETRACS Crude Oil Shares Covered Call ETN",
+   "exchange": "NASDAQ",
+   "type": "Etf"
+  },
+  {
+   "symbol": "SLVO",
+   "name": "UBS ETRACS Silver Shares Covered Call ETN",
+   "exchange": "NASDAQ",
+   "type": "Etf"
+  }
+ ],
+ "errors": []
+}
