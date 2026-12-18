@@ -1,4 +1,4 @@
-MARKET DIGEST generated 2026-12-18T22:19:34+00:00 (UTC). Delayed public quotes. d1/w1/m1/ytd are % changes; yields in %, changes in bp.
+MARKET DIGEST generated 2026-12-18T22:24:57+00:00 (UTC). Delayed public quotes. d1/w1/m1/ytd are % changes; yields in %, changes in bp.
 
 ## EQUITY INDICES
 S&P 500 [US]: 7,301 d1 +1.46% w1 +3.33% m1 -0.30% ytd +6.66% (as of 2026-12-18)
@@ -12,6 +12,7 @@ DAX [Europe]: 25,465 d1 +1.15% w1 +0.59% m1 +0.00% ytd +3.98% (as of 2026-12-18)
 CAC 40 [Europe]: 8,154 d1 +0.99% w1 -0.92% m1 +0.91% ytd +0.06% (as of 2026-12-18)
 FTSE 100 [Europe]: 10,685 d1 +0.84% w1 -0.98% m1 +2.22% ytd +7.59% (as of 2026-12-18)
 FTSE MIB [Europe]: 49,774 d1 +1.08% w1 +1.09% m1 -0.33% ytd +10.74% (as of 2026-12-18)
+SMI [Europe]: 14,810 d1 +0.97% w1 -0.39% m1 +0.60% ytd +11.63% (as of 2026-12-18)
 IBEX 35 [Europe]: 19,004 d1 +0.88% w1 -0.20% m1 -0.95% ytd +9.80% (as of 2026-12-18)
 Nikkei 225 [Asia]: 59,766 d1 +2.99% w1 -0.08% m1 +1.54% ytd +18.73% (as of 2026-12-17)
 KOSPI [Asia]: 5,154 d1 +2.26% w1 -3.69% m1 +1.70% ytd +22.29% (as of 2026-12-17)
@@ -137,6 +138,7 @@ SNB: rate 0.00 (checked 2026-12-18); last move hold on 2026-12-10; next meeting 
 - Report on Fed's Lisa Cook will be ready for Trump soon, NEC's Hassett says (TradingView, 2026-12-18T15:47) https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVFd4YjQ0S1NtcFFHR3VkM2I4YW1haXlrbXMxWkM2Skdsa3BVTHlRYUE3VDZQMl9TSHNick9lMlRycG5lLXhIXzdvcnBRb1VYelVtMzd1UnpmN0F1bkN5Q3g4b2FtNmNreG5NUFp1VUM1cXVsakZUVURXU2FOX0IzdDN6ZlF3RkhWVF84VlR0TmF0b1l4eXNXV012V0NCclozNEJQQmtBTFgxS2p5aktpTHZTQThUTy0wTDc3V2stdXVOTUJ0RjBYMndkdFE1M3lrdVE?oc=5
 
 ## HEADLINES: ECB OFFICIALS
+- Euro keeps its gain from the ECB rate rise for a single day (FXStreet, 2026-12-18T22:19) https://news.google.com/rss/articles/CBMipAFBVV95cUxPeFBUbURVUFNZVWNUd3J0UmFadHBNS2Z0TExwWHNtRm9qNHNSR1FLbFFKeHV4bDdMRm53Z25WMGJhcTluV1VlZnhBSUQ5bjhCUGlSbXNTMk1XSVRyYWY3dHpRaWxFemRHUkhVS2YxdGlZanpRMWdxUFJpaGkzV1Y0bVo0eFd3X3ZZUVlFallIdGhJdkZ4dU9BaUJLV1JCVEV0Qklfag?oc=5
 - Will the ECB Raise Interest Rates Again in 2027? (Morningstar, 2026-12-18T17:31) https://news.google.com/rss/articles/CBMijgFBVV95cUxNLUdaVmtPdk1XeWpKTjg5UmNUV2xETHFYRWNrUHI4bU9nYzRXalYwczBsalFPZzRqUzlOemV2ak9udUYzWjVIemg5bHUtdGJ0c0M2RnhPR0o4aUFTWXhudVpLSXVmQXVMSmZORFU2MnhhLWw3QUh0SjFBdEM3NzlJenlnQ1ctTDZ4X0ZqTEVR?oc=5
 - ECB's Moulin doesn't see inflation spiral, but must be vigilant (Newsquawk, 2026-12-18T17:14) https://news.google.com/rss/articles/CBMingFBVV95cUxOOHVNeVMyYk1Ed2hrNmJjejhyNHZBNFBZT3dyTERacDJ0T1lwcTNNSGQ0OXpIcU1yRlJwdDI5Q1FtcUVhUExoVzNQXzNmUlFIWkdxVVF5Mi1jaUQwblVlUHV4WmYya2FfeUo3aVVueldSZWdfWXBrM2c5c1VwYnhSaE0wSGdRc1p6YS12OU5UdVFXdzJySGtGRXhrbUJqZw?oc=5
 - ECB’s Wunsch Says More Tightening May Be Needed to Hit 2% Target (Bloomberg.com, 2026-12-18T17:09) https://news.google.com/rss/articles/CBMitAFBVV95cUxQWGdTUUJQLTV3cmNUSjJqbmxiOFN2d3p0bTR1TVBsRGQxYWVIVmEtUHhLQm4tSlNsLU9LYl9jdEgxX21vWk5UNTlQV3d0TnZ1a18yYVd2T0hHa2NaaG0zT2FER1FNcGhseGxGaVVTNnBEUDdWeHdLNXR6WjlfcWhVZnlyT0l3cGtMU0d4Mk04UW1rNW00WndqeGNMejlKVEpQN1FObVNvYTRBV0hfQ2pBNDVDVWs?oc=5
@@ -145,7 +147,6 @@ SNB: rate 0.00 (checked 2026-12-18); last move hold on 2026-12-10; next meeting 
 - Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates) (18.12.2026) (Zprávy Kurzy.cz, 2026-12-18T14:00) https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSzVuRkdTOGVRQWQtQ3BhaEJ0Y3I4VnVEZndhV0JtQTZ0VUFpeEVHb0t5a2I4bk15T2VpZ1lmZFJSVXliTU1WSGJiUU1ldzJ6Ynl4c3pleVpHX2RkSE56N0J3M3RMeVB3c2VlcVg0VUlTclAwd0NBNFF2ZDBZNVBxckl1eU5QLWRBZHNSVFd2VDBibXJSOE8zWUZkcjg0SzAyeWEzS0laTGNhTkZ5WGg3WHZYVmd3WUt2c0FsSkhCMkJ6c0E?oc=5
 - ECB’s Wunsch says more tightening may be needed to hit 2% target (The Edge Malaysia, 2026-12-18T12:58) https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Ta1RBeWNOcDNuemNIUUxoU1hPcTdWMUtXME1MT3lZM1hlR0lObURlZFZqZ0c0UlFJMk5qMWdaNUxxZWF1YUlOcnd4alMyV0dF?oc=5
 - ECB's Next Rate Hike Hinges on New Year Wage Talks as Central Bank Chiefs Urge Caution (BigGo Finance, 2026-12-18T12:35) https://news.google.com/rss/articles/CBMidkFVX3lxTE9Qc2I0T3pMR0lNd1N3VlFVOU5OY01LdTAtTjhWaU1qVkxVcTVQaFV5a2FmaU1Lbzl0VHZqTjZuMGdUMlRBRjVPRnZsbFFxTWhTZjZ1bnJkMzVmRlJvdzhFcDdqLTRQN29jNlRyQ05GSEZRNzk2dFE?oc=5
-- European Council Appoints Hernández de Cos to Lead ECB (The Defiant, 2026-12-18T12:29) https://news.google.com/rss/articles/CBMinAFBVV95cUxPeGJVWjAwbE8zX2JZVHBDdDl0WU5SY2JhQ0FmdTZfcjlYWWpaZmlCNGx1N3VNRlFlVHFsRHBWNEoyeV9ReFJybzNHYjdzYXVGRTRwNzJQaEZRLW5obktnOVdHWmJETDdabGdFYktWMmROdFJIdl9DdmFIOUdDeXlKMF9YQnZ3NUUwbER0UG1ERi0weDVUVVRyYmJtR2o?oc=5
 
 ## HEADLINES: BOE OFFICIALS
 - ‘Close decision’ for BoE as interest rates remain unchanged (PressReader, 2026-12-18T17:48) https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVHF5WTJ1amZtbS1oVU44b3p6RzdHUmNjZkF0OTJBN3l0QVRZX1FCSWNtVkt0ODRveldzTkdWc0tXekU0anBfMFNITU1ZQTlNbEpSWUxuQ3FzWXRENDJHZjhsdVFXUTJQUE9xVVdwQVNiNjU4cTJr?oc=5
@@ -185,11 +186,11 @@ SNB: rate 0.00 (checked 2026-12-18); last move hold on 2026-12-10; next meeting 
 - Perella Weinberg shares plunge as rainmakers set to depart for rival (Financial Times, 2026-12-18T21:19) https://news.google.com/rss/articles/CBMihAFBVV95cUxNY2c2RlNfUUJFZElNdmNPaTg3aFl2WF84TnZmS2pndmozby1TcVlkS01EZnpDTEtYbnZwODZWdEdrRDVGVVNWR25DWnlHbzlQR0UzaVpUWTVuRVFXOWV3cjZWejI0NnE1UlZlNTVSNElRTkFxaG16WkIyTTdEaWFIeDl3ZnI?oc=5
 - Huge sinkhole opens up in Brooklyn after water main break; 4 buildings evacuated (NBC News, 2026-12-18T21:18) https://news.google.com/rss/articles/CBMitgFBVV95cUxOS18xZHBSLV84dDgzXzltS1Axc3ZUMUY0cWZrN3FKR0NTVTRXb1F0SnJ4ZWpBZFYzc3czdDlrZndCbmJKa0swSUI4V1lseXhIMEJ2RmVqTmhHbFdoT3RSWEowS3IyZzM4RXZHb0ptUk5Qc3VrUGxjUjE1aUVuTnlpOXhTUDFVa2lhcUIyX2VfbVVLM3V6THpwdFhCc0tQREU4LVo0djRCbEEtRlZfVXpqVWJKZ2lwZw?oc=5
 - Theranos founder Elizabeth Holmes files motion to vacate conviction (The Washington Post, 2026-12-18T21:05) https://news.google.com/rss/articles/CBMitAFBVV95cUxPbDNKV0lweVhQWHdvbzdWSG1EN1JrUk1JOWxVWGQxdnRabFNVelZIWk80UWpZLVFJb2xKUENfeFpmdndUS2FuNllRUEc4b1pfTGtHandWV1VGZGw5MnQzMDBfZVpQWHZJNE9FREgxRzg3ZW1JNXp6bVdieU12UWkzWWxxMFhHeHl1YlhCU01QVXpaYWxUbnVUNDljUHhJZVFKSzR6M1E4aTFUYnVSLXJfV1BVa1o?oc=5
-- Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back (The New York Times, 2026-12-18T20:11) https://news.google.com/rss/articles/CBMilwFBVV95cUxQV25fVnVib3kwRXpDYmFKSXlsNVJ6UklxdE56aXpWdDFrU1dRWS1PRVZmQmlQaklpaUppWEU3Yk8xMVhQM0R6VGw0dGtXdTVxMjJYdFlxLTNYeWM1X3NCNGxhMUU3QWhkWEludUtjRU05S0FGc0ZJUkI2R3JOMkE1d2V5TlBGTzVPTlV1LTB2VnotX2swVXhj?oc=5
 - Commerce Department adds dozens of foreign companies to blacklist (Axios, 2026-12-18T19:39) https://news.google.com/rss/articles/CBMijwFBVV95cUxPTHlVY1NWSDFzelBjd3RtTmFJLWZkakdRUDJodXVxM2hpZlJDTi1DN0ZNaHlLRUdWZWN4dFhBUThydFJ6VmI0YTNBOUhBLVlaYnkyQk9XU2dBd2NnZ3RmT21uNmE2bnBwdmZmM0ZQN2tSeU1TWmhaVXFjd3hjaGVmaGNTRndFakRVSHJ0ajktbw?oc=5
 - Here's How Much Nvidia Stock Could Be Worth by the End of 2027, According to Wall Street Analysts (The Motley Fool, 2026-12-18T19:05) https://news.google.com/rss/articles/CBMipgFBVV95cUxNU0JqN2steU1ITkVzci1EXzVGT0dFdjQ3bVlXN2g2WGlSZm85Qm5YMXEzTmtSdGIwUXJUQ1IwWjlzb0RpYVRnSmlYQjV1OGVHdW9fb3VuS3hRYUpIS0E1U2xxV1lsbVRLcGZFN3I2ZmhQQTZFOF9hWDUtS2N4VDRJSkFlOHlYXzFLWXFrQWtBdkdsbmM1M05JOU5UU2wtS2xibmFuR0ZB?oc=5
-- Banks at DEFCON 1 Crisis as Crushing Wave of AI Cyberattacks Intensify (Futurism, 2026-12-18T18:48) https://news.google.com/rss/articles/CBMifkFVX3lxTE13ZE9LTXA0dGhvUzJobThaZjJ3WWF6TVptUU8zbVAwRnd3WDJSLWNQWHNvdXlHVk9fczhwZzdLR3R6RkVuVkdXMHkzb1hPNGJQMkFseUhsd19FNUFja2l6NGpSd3VFcW5GWU5jb2s5eXVtb2pJMTdNMWZHVEIyZw?oc=5
+- Banks at DEFCON 1 Crisis as Crushing Wave of AI Cyberattacks Intensifies (Futurism, 2026-12-18T18:48) https://news.google.com/rss/articles/CBMifkFVX3lxTE13ZE9LTXA0dGhvUzJobThaZjJ3WWF6TVptUU8zbVAwRnd3WDJSLWNQWHNvdXlHVk9fczhwZzdLR3R6RkVuVkdXMHkzb1hPNGJQMkFseUhsd19FNUFja2l6NGpSd3VFcW5GWU5jb2s5eXVtb2pJMTdNMWZHVEIyZw?oc=5
 - Here are Skydance's plans for raises, bonuses, and layoffs in the new year (Business Insider, 2026-12-18T18:37) https://news.google.com/rss/articles/CBMisAFBVV95cUxQMTV1Mk5tVUx1X0hKS1NFTEhUVDVJRGQ1SG1XdUtWNVpQMEVJM1FrUzZRd29SZGxXcE1tRWJJOWxFazVuSXM4V2prRGJyQXBGNWtDdlhzTUpLQW9jV0dzZkZFU0E1NkE5OFlJN3k0M0Q5ak9DVExXQ1hTajVTVVRhV0dfUGE5UVZaeEIzU3NKYk5KT2FRMmFlTVg4MlBSbzdEMHhIU3E4YVJIT2d2NjBqVA?oc=5
+- DEA Judge Rejects Trump Administration Proposal To Reschedule Non-Medical Marijuana, Saying It Should Stay In Schedule I (Marijuana Moment, 2026-12-18T18:30) https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWFdFSmUybnhOZlY4OGR4bFVDRzl5bklTVy1FNlFMMnFoYW9CUEFiQVItV1dzdGM0b3RRMUZIZlc3TWliZzhPSzU5VUhJS0xya2kxRHJQMGxtNjU0bXVJM2ZVdnZaZVJPNXQxbmRaZnRYamZ5UXZhZ2Q1RUdEcUlhVy1SeHRtWGtSSGs0MkxHUTViblVpWm5pdFR0Y2l2VjhJUUg0SndKN19hT2JGLVkyUXRBdUpLU2tnellFbFVCZ3NBNkRsQkwwbERmejBGZ3k0dU1FNG14RHdVNWZUYmJUaDB5YkdjRmM?oc=5
 
 ## WATCHLIST MOVERS (largest daily moves, with the latest headline)
 Novo Nordisk (NOVO-B.CO, Europe largest): 272.95 d1 -2.24% w1 -4.75% | Form 6-K NOVO NORDISK A S For: Dec 17
@@ -213,4 +214,4 @@ SAP (SAP.DE, Europe largest): 187.20 d1 +2.11% w1 +2.23% | SAP Gains Ground Desp
 Broadcom (AVGO): ex-dividend 2026-12-21
 
 ## DATA GAPS IN THIS RUN
-Tickers without a price: ^SSMI
+none
