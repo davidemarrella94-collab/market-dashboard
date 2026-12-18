@@ -32,7 +32,7 @@ jobs:
         run: |
           git config user.name "market-dashboard-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add docs/briefs/*.html 2>/dev/null || true
+          git add docs/briefs/*.html docs/briefs/*.json 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -m "brief: rendered"
           for i in 1 2 3; do git pull --rebase --autostash && git push && break; sleep 4; done

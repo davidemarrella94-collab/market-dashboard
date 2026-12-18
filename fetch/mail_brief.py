@@ -5,6 +5,7 @@ Mail settings come from repository secrets: MAIL_USERNAME, MAIL_PASSWORD, MAIL_T
 """
 import datetime as dt
 import html
+import json
 import os
 import re
 import smtplib
@@ -59,10 +60,14 @@ def main(paths):
             print(p.name, "is not today's brief, not mailed")
             continue
         try:
-            print(p.name, send(subject, text, page))
+            result = send(subject, text, page)
         except Exception as e:  # noqa: BLE001  never print credentials
             failed = True
-            print(p.name, "MAIL FAILED:", type(e).__name__, str(e)[:200])
+            result = f"MAIL FAILED: {type(e).__name__}: {str(e)[:200]}"
+        print(p.name, result)
+        # visible result of the last send, shown on the dashboard's Status tab
+        (p.parent / f"mail-status-{edition}.json").write_text(json.dumps(
+            {"edition": edition, "file": p.name, "at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "result": result}))
     sys.exit(1 if failed else 0)
 
 
