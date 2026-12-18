@@ -1,21 +1,23 @@
 name: Refresh market data
 on:
   schedule:
-    - cron: "*/30 5-22 * * 1-5"
-    - cron: "0 8,20 * * 0,6"
+    # GitHub starts scheduled runs late or skips them, so this is only the restart trigger; the "chain" job below keeps the loop going
+    - cron: "7,37 5-22 * * 1-5"
+    - cron: "11 8,20 * * 0,6"
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["fetch/**", "config/**", "requirements.txt", ".github/workflows/refresh.yml"]
+    paths: ["fetch/fetch.py", "config/**", "requirements.txt", ".github/workflows/refresh.yml"]
 permissions:
   contents: write
-concurrency:
-  group: refresh
-  cancel-in-progress: false
+  actions: write
 jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 12
+    concurrency:
+      group: refresh
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -31,5 +33,22 @@ jobs:
           git add docs/data.json docs/brief.txt data
           git diff --cached --quiet && exit 0
           git commit -m "data: $(date -u +%Y-%m-%dT%H:%MZ)"
-          git pull --rebase --autostash
-          git push
+          for i in 1 2 3; do git pull --rebase --autostash && git push && break; sleep 4; done
+  chain:
+    # Starts the next refresh about 13 minutes later on weekdays 05:00-23:00 UTC, so data stays fresh without relying on the scheduler
+    needs: refresh
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Wait, then start the next refresh unless another run is already under way
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          H=$((10#$(date -u +%H))); D=$(date -u +%u)
+          if [ "$D" -gt 5 ] || [ "$H" -lt 5 ] || [ "$H" -gt 22 ]; then echo "outside market hours, loop stops until the scheduler restarts it"; exit 0; fi
+          sleep 780
+          active=$(gh run list -R "$REPO" --workflow refresh.yml --limit 20 --json status --jq '[.[] | select(.status != "completed")] | length')
+          echo "active runs: $active"
+          if [ "$active" -le 1 ]; then gh workflow run refresh.yml -R "$REPO" --ref main; else echo "another run is active, not starting a second loop"; fi
