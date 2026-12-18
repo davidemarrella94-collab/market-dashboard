@@ -1,4 +1,4 @@
-MARKET DIGEST generated 2026-12-18T22:52:36+00:00 (UTC). Delayed public quotes. d1/w1/m1/ytd are % changes; yields in %, changes in bp.
+MARKET DIGEST generated 2026-12-18T23:06:32+00:00 (UTC). Delayed public quotes. d1/w1/m1/ytd are % changes; yields in %, changes in bp.
 
 ## EQUITY INDICES
 S&P 500 [US]: 7,301 d1 +1.46% w1 +3.33% m1 -0.30% ytd +6.66% (as of 2026-12-18)
@@ -6,14 +6,14 @@ Nasdaq 100 [US]: 27,827 d1 +1.53% w1 +5.75% m1 +2.62% ytd +10.21% (as of 2026-12
 Dow Jones [US]: 49,575 d1 +1.23% w1 +1.19% m1 -1.24% ytd +3.14% (as of 2026-12-18)
 Russell 2000 [US]: 2,687 d1 +0.72% w1 +1.55% m1 -1.00% ytd +8.27% (as of 2026-12-18)
 VIX [US]: 17.3900 d1 -14.67% w1 -25.20% m1 -38.85% ytd +16.32% (as of 2026-12-18)
-Euro Stoxx 50 [Europe]: 6,121 d1 +1.15% w1 +0.74% m1 +0.11% ytd +5.60% (as of 2026-12-18)
-STOXX 600 [Europe]: 643.73 d1 +1.13% w1 +0.01% m1 +0.83% ytd +8.60% (as of 2026-12-18)
-DAX [Europe]: 25,465 d1 +1.15% w1 +0.59% m1 +0.00% ytd +3.98% (as of 2026-12-18)
-CAC 40 [Europe]: 8,154 d1 +0.99% w1 -0.92% m1 +0.91% ytd +0.06% (as of 2026-12-18)
+Euro Stoxx 50 [Europe]: 6,051 d1 +1.72% w1 -1.14% m1 -1.68% ytd +4.40% (as of 2026-12-17)
+STOXX 600 [Europe]: 636.55 d1 +1.20% w1 -1.74% m1 -1.16% ytd +7.38% (as of 2026-12-17)
+DAX [Europe]: 25,176 d1 +1.42% w1 -1.68% m1 -2.18% ytd +2.80% (as of 2026-12-17)
+CAC 40 [Europe]: 8,074 d1 +0.77% w1 -2.26% m1 -0.89% ytd -0.92% (as of 2026-12-17)
 FTSE 100 [Europe]: 10,685 d1 +0.84% w1 -0.98% m1 +2.22% ytd +7.59% (as of 2026-12-18)
-FTSE MIB [Europe]: 49,774 d1 +1.08% w1 +1.09% m1 -0.33% ytd +10.74% (as of 2026-12-18)
-SMI [Europe]: 14,810 d1 +0.97% w1 -0.39% m1 +0.60% ytd +11.63% (as of 2026-12-18)
-IBEX 35 [Europe]: 19,004 d1 +0.88% w1 -0.20% m1 -0.95% ytd +9.80% (as of 2026-12-18)
+FTSE MIB [Europe]: 49,244 d1 +2.04% w1 -1.09% m1 -1.85% ytd +9.57% (as of 2026-12-17)
+SMI [Europe]: 14,668 d1 +0.17% w1 -1.68% m1 -1.47% ytd +10.56% (as of 2026-12-17)
+IBEX 35 [Europe]: 18,838 d1 +1.04% w1 -2.10% m1 -2.76% ytd +8.84% (as of 2026-12-17)
 Nikkei 225 [Asia]: 59,766 d1 +2.99% w1 -0.08% m1 +1.54% ytd +18.73% (as of 2026-12-17)
 KOSPI [Asia]: 5,154 d1 +2.26% w1 -3.69% m1 +1.70% ytd +22.29% (as of 2026-12-17)
 Hang Seng [Asia]: 21,873 d1 -0.38% w1 -2.46% m1 -6.10% ytd -14.66% (as of 2026-12-17)
@@ -193,22 +193,22 @@ SNB: rate 0.00 (checked 2026-12-18); last move hold on 2026-12-10; next meeting 
 - Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back (The New York Times, 2026-12-18T20:11) https://news.google.com/rss/articles/CBMilwFBVV95cUxQV25fVnVib3kwRXpDYmFKSXlsNVJ6UklxdE56aXpWdDFrU1dRWS1PRVZmQmlQaklpaUppWEU3Yk8xMVhQM0R6VGw0dGtXdTVxMjJYdFlxLTNYeWM1X3NCNGxhMUU3QWhkWEludUtjRU05S0FGc0ZJUkI2R3JOMkE1d2V5TlBGTzVPTlV1LTB2VnotX2swVXhj?oc=5
 
 ## WATCHLIST MOVERS (largest daily moves, with the latest headline)
-Novo Nordisk (NOVO-B.CO, Europe largest): 272.95 d1 -2.24% w1 -4.75% | Form 6-K NOVO NORDISK A S For: Dec 17
+Nestle (NESN.SW, Europe largest): 84.50 d1 -2.13% w1 -2.17% | Beyond regular dividends: Nestle, ABB, TCS among 6 firms that announced special payouts in 2026 - Who paid the highest?
 Samsung Biologics (207940.KS, Korea largest): 1,377,000 d1 -1.99% w1 -4.84% | KOSPI closes slightly lower as semiconductors take a breather…Non-Counterpoint Semiconductor Rotation
 LG Energy Solution (373220.KS, Korea largest): 352,500 d1 -1.67% w1 +6.82% | [This Week in the Stock Market?] South Korean Stocks Rebound, but Foreign Investors Sell 11 Trillion Won
+L'Oreal (OR.PA, Europe largest): 447.20 d1 -1.57% w1 -2.30% | L’Oréal, P&G Expand Their Beauty Offerings With Latest Acquisitions
 Hanwha Aerospace (012450.KS, Korea largest): 627,000 d1 -1.10% w1 -10.43% | Kumho Tire stock enters defense market with Hanwha airless-tire deal
 Meituan (3690.HK, Hong Kong largest): 67.35 d1 -1.03% w1 -6.33% | Meituan stock faces NIFA scrutiny over credit displays
 Eli Lilly (LLY, US largest): 1,315 d1 -0.75% w1 -4.35% | Novo Snatches An Obesity Win. So Why Is The Stock Losing?
 Alibaba (9988.HK, Hong Kong largest): 81.45 d1 -0.67% w1 -3.50% | Can Alibaba's Cloud Unit Offset E-Commerce Softness for Its Stock Now?
-BYD (1211.HK, Hong Kong largest): 54.95 d1 -0.63% w1 -2.14% | BYD's Ti7 Dispute Reaches Australian Court as Goldman Sets HK$91 Target
+ASML (ASML.AS, Europe largest): 1,299 d1 +5.95% w1 +9.62% | ASML Holding Tokenized Stock (Backpack Securities): Funding, Investors, Team and Key Events
+Siemens Energy AG (ENR.DE, Europe largest): 130.80 d1 +5.65% w1 +4.36% | Siemens Energy AG (ENR.DE) Stock Price, News, Quote & History
 Nintendo (7974.T, Japan largest): 9,000 d1 +5.15% w1 +2.70% | Stardust: Wish of Witch launch trailer – pixel SRPG lands on Nintendo Switch 2
 Tesla (TSLA, US largest): 393.33 d1 +4.60% w1 +12.65% | Tesla Rises 3% as Seaport Lifts Target to $483, Sees “Legitimate Multitrillion-Dollar Opportunity”
+Siemens (SIE.DE, Europe largest): 254.65 d1 +3.71% w1 -4.19% | Siemens Energy Wins €2.7 Billion Egyptian Servicing Mandate as Buyback Passes 13.6 Million Shares
 Microsoft (MSFT, US largest): 452.15 d1 +2.95% w1 +2.78% | Opinion: Consumers “Are the Winners of AI,” Not Shareholders, per Scott Galloway. So Where Does That Leave Microsoft and Alphabet?
 Hyundai Motor (005380.KS, Korea largest): 272,500 d1 +2.83% w1 +0.37% | Hyundai Motor North America CEO appointed head of global sales
 Apple (AAPL, US largest): 337.76 d1 +2.75% w1 -0.26% | If Apple and Nvidia Traded at the Same P/E Valuation, This Is How Much Nvidia's Stock Would Be Worth
-Nvidia (NVDA, US largest): 141.22 d1 +2.50% w1 +10.73% | Nvidia shares some details and faces more questions on Jensen Huang’s reinstatement as CEO
-Shell (SHEL.L, Europe largest): 3,665 d1 +2.23% w1 +2.05% | Shell (LSE:SHEL) Could Be 15% Below Fair Value As Buybacks Continue
-SAP (SAP.DE, Europe largest): 187.20 d1 +2.11% w1 +2.23% | SAP Gains Ground Despite Sector Jitters as Security Warnings Hit Record High
 
 ## WATCHLIST EVENTS NEXT 8 DAYS
 Broadcom (AVGO): ex-dividend 2026-12-21
