@@ -3,7 +3,8 @@ on:
   schedule:
     # GitHub starts scheduled runs late or skips them, so this is only the restart trigger; the "chain" job below keeps the loop going
     - cron: "7,37 5-22 * * 1-5"
-    - cron: "11 8,20 * * 0,6"
+    - cron: "17,37,57 6-8 * * 0,6"
+    - cron: "11 20 * * 0,6"
   workflow_dispatch:
   push:
     branches: [main]
@@ -42,7 +43,8 @@ jobs:
           git commit -m "data: $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do git pull --rebase --autostash && git push && break; sleep 4; done
   chain:
-    # Starts the next refresh about 13 minutes later on weekdays 05:00-23:00 UTC, so data stays fresh without relying on the scheduler
+    # Starts the next refresh about 13 minutes later on weekdays 05:00-23:00 UTC, and on weekends 06:00-10:00 UTC
+    # (fresh digest for the 08:15 CET brief, then its pickup), so nothing relies on the scheduler alone
     needs: refresh
     if: always()
     runs-on: ubuntu-latest
@@ -54,7 +56,8 @@ jobs:
           REPO: ${{ github.repository }}
         run: |
           H=$((10#$(date -u +%H))); D=$(date -u +%u)
-          if [ "$D" -gt 5 ] || [ "$H" -lt 5 ] || [ "$H" -gt 22 ]; then echo "outside market hours, loop stops until the scheduler restarts it"; exit 0; fi
+          if [ "$D" -gt 5 ]; then LO=6; HI=9; else LO=5; HI=22; fi
+          if [ "$H" -lt "$LO" ] || [ "$H" -gt "$HI" ]; then echo "outside market hours, loop stops until the scheduler restarts it"; exit 0; fi
           sleep 780
           active=$(gh run list -R "$REPO" --workflow refresh.yml --limit 20 --json status --jq '[.[] | select(.status != "completed")] | length')
           echo "active runs: $active"
