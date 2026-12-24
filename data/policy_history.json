@@ -3,30 +3,30 @@
   "sym": "ECONOMICS:USINTR",
   "rate": 4.25,
   "last_move": "+25bp on 2026-12-09",
-  "seen": "2026-12-23"
+  "seen": "2026-12-24"
  },
  "ecb": {
   "sym": "ECONOMICS:EUDIR",
-  "rate": 2.5,
-  "last_move": "-25bp, seen 2026-12-23",
-  "seen": "2026-12-23"
+  "rate": 2.75,
+  "last_move": "+25bp, seen 2026-12-24",
+  "seen": "2026-12-24"
  },
  "boe": {
   "sym": "ECONOMICS:GBINTR",
   "rate": 4.0,
   "last_move": "hold 5-4 on 2026-12-17 (4 for +25bp)",
-  "seen": "2026-12-23"
+  "seen": "2026-12-24"
  },
  "boj": {
   "sym": "ECONOMICS:JPINTR",
   "rate": 1.5,
   "last_move": "+25bp, seen 2026-12-18",
-  "seen": "2026-12-23"
+  "seen": "2026-12-24"
  },
  "snb": {
   "sym": "ECONOMICS:CHINTR",
   "rate": 0.0,
   "last_move": "hold on 2026-12-10",
-  "seen": "2026-12-23"
+  "seen": "2026-12-24"
  }
 }
