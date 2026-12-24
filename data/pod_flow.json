@@ -5,58 +5,67 @@
    "S&P 500": {
     "date": "2026-12-21",
     "funds": {
-     "net_pct_oi": -20.1,
-     "chg4w": -8.2,
-     "pctile3y": 21
+     "contracts": -376183,
+     "net_pct_oi": -18.6,
+     "chg4w": -6.9,
+     "pctile3y": 32
     },
     "managers": {
-     "net_pct_oi": 48.0,
-     "chg4w": 3.5,
-     "pctile3y": 77
+     "contracts": 899685,
+     "net_pct_oi": 44.6,
+     "chg4w": -1.5,
+     "pctile3y": 34
     }
    },
    "Nasdaq 100": {
     "date": "2026-12-21",
     "funds": {
-     "net_pct_oi": -3.8,
-     "chg4w": 2.0,
+     "contracts": -9957,
+     "net_pct_oi": -3.4,
+     "chg4w": -0.3,
      "pctile3y": 83
     },
     "managers": {
-     "net_pct_oi": 28.1,
-     "chg4w": 1.6,
-     "pctile3y": 63
+     "contracts": 72801,
+     "net_pct_oi": 24.9,
+     "chg4w": -5.1,
+     "pctile3y": 30
     }
    },
    "Russell 2000": {
     "date": "2026-12-21",
     "funds": {
-     "net_pct_oi": -6.7,
-     "chg4w": 0.2,
-     "pctile3y": 83
+     "contracts": -26229,
+     "net_pct_oi": -5.8,
+     "chg4w": -3.9,
+     "pctile3y": 85
     },
     "managers": {
-     "net_pct_oi": 3.7,
-     "chg4w": 0.3,
-     "pctile3y": 21
+     "contracts": 14553,
+     "net_pct_oi": 3.2,
+     "chg4w": -1.3,
+     "pctile3y": 16
     }
    },
    "Dow": {
     "date": "2026-12-21",
     "funds": {
-     "net_pct_oi": 10.1,
-     "chg4w": 8.7,
-     "pctile3y": 88
+     "contracts": 7672,
+     "net_pct_oi": 8.6,
+     "chg4w": 3.8,
+     "pctile3y": 84
     },
     "managers": {
-     "net_pct_oi": -2.7,
-     "chg4w": -5.3,
+     "contracts": -2040,
+     "net_pct_oi": -2.3,
+     "chg4w": -1.0,
      "pctile3y": 5
     }
    }
   },
   "ok_on": "2026-12-24",
-  "error": ""
+  "error": "",
+  "v": 2
  },
  "gamma": {
   "tried": "2026-12-24T15",
@@ -66,6 +75,7 @@
    "negative": false
   },
   "ok_on": "2026-12-24",
-  "error": ""
+  "error": "",
+  "v": 2
  }
 }
