@@ -1,4 +1,4 @@
-MARKET DIGEST generated 2026-12-24T19:41:19+00:00 (UTC). Delayed public quotes. d1/w1/m1/ytd are % changes; yields in %, changes in bp.
+MARKET DIGEST generated 2026-12-24T19:55:04+00:00 (UTC). Delayed public quotes. d1/w1/m1/ytd are % changes; yields in %, changes in bp.
 
 ## EQUITY INDICES
 S&P 500 [US]: 7,431 d1 +0.71% w1 +3.26% m1 +3.19% ytd +8.55% (as of 2026-12-24)
@@ -29,14 +29,14 @@ Russell 2000 fut [Futures]: 2,720 d1 +0.38% w1 +1.83% m1 +1.12% ytd +8.87% (as o
 
 ## FX
 EUR/USD: 1.0709 d1 +0.06% w1 +0.35% m1 -2.31% ytd -8.84% (as of 2026-12-24)
-USD/JPY: 161.92 d1 +0.19% w1 -0.14% m1 +1.67% ytd +3.52% (as of 2026-12-24)
-GBP/USD: 1.2794 d1 -0.03% w1 +0.26% m1 -2.43% ytd -5.00% (as of 2026-12-24)
-USD/CHF: 0.8624 d1 -0.28% w1 -1.17% m1 +3.19% ytd +8.93% (as of 2026-12-24)
-EUR/GBP: 0.8368 d1 +0.06% w1 +0.06% m1 +0.09% ytd -4.06% (as of 2026-12-24)
-EUR/JPY: 173.34 d1 +0.23% w1 +0.18% m1 -0.71% ytd -5.65% (as of 2026-12-24)
-EUR/CHF: 0.9233 d1 -0.25% w1 -0.85% m1 +0.78% ytd -0.73% (as of 2026-12-24)
-GBP/JPY: 207.10 d1 +0.15% w1 +0.10% m1 -0.82% ytd -1.67% (as of 2026-12-24)
-GBP/CHF: 1.1030 d1 -0.31% w1 -0.93% m1 +0.69% ytd +3.45% (as of 2026-12-24)
+USD/JPY: 161.93 d1 +0.20% w1 -0.13% m1 +1.68% ytd +3.53% (as of 2026-12-24)
+GBP/USD: 1.2795 d1 -0.02% w1 +0.27% m1 -2.41% ytd -4.99% (as of 2026-12-24)
+USD/CHF: 0.8625 d1 -0.27% w1 -1.16% m1 +3.19% ytd +8.94% (as of 2026-12-24)
+EUR/GBP: 0.8366 d1 +0.04% w1 +0.04% m1 +0.07% ytd -4.08% (as of 2026-12-24)
+EUR/JPY: 173.36 d1 +0.24% w1 +0.19% m1 -0.70% ytd -5.64% (as of 2026-12-24)
+EUR/CHF: 0.9233 d1 -0.24% w1 -0.84% m1 +0.79% ytd -0.72% (as of 2026-12-24)
+GBP/JPY: 207.15 d1 +0.40% w1 +0.21% m1 +0.02% ytd -1.79% (as of 2026-12-24 (TradingView))
+GBP/CHF: 1.1034 d1 -0.28% w1 -0.90% m1 +0.72% ytd +3.49% (as of 2026-12-24)
 CHF/JPY: 187.71 d1 +0.47% w1 +1.03% m1 -1.48% ytd -4.97% (as of 2026-12-24)
 Dollar index: 106.06 d1 -0.29% w1 +0.01% m1 +2.17% ytd +7.92% (as of 2026-12-24)
 
@@ -60,7 +60,7 @@ EUR 30Y: 3.728 d +0.0bp w +8.7bp
 GBP 2Y: 4.649 d -0.7bp w -4.6bp
 GBP 5Y: 4.681 d +0.0bp w -2.0bp
 GBP 10Y: 5.036 d +0.0bp w -0.4bp
-GBP 30Y: 5.556 d -1.1bp w -1.5bp
+GBP 30Y: 5.555 d -1.2bp w -1.6bp
 
 ## SPREADS (bp)
 UST 2s10s: 17.3 d +1.0 w -0.1
@@ -70,8 +70,8 @@ Bund 2s10s: 15.5 d +0.0 w +5.7
 Bund 5s30s: 65.4 d +0.0 w +3.2
 Bund 2s30s: 62.6 d +0.0 w +6.4
 Gilt 2s10s: 38.7 d +0.7 w +4.2
-Gilt 5s30s: 87.5 d -1.1 w +0.5
-Gilt 2s30s: 90.7 d -0.4 w +3.1
+Gilt 5s30s: 87.4 d -1.2 w +0.4
+Gilt 2s30s: 90.6 d -0.5 w +3.0
 UST-Bund 2Y: 175.3 d -1.0 w +1.7
 Gilt-Bund 2Y: 154.7 d -0.7 w -6.9
 UST-Gilt 2Y: 20.6 d -0.3 w +8.6
@@ -82,8 +82,8 @@ UST-Bund 10Y: 177.1 d +0.0 w -4.1
 Gilt-Bund 10Y: 177.9 d +0.0 w -8.4
 UST-Gilt 10Y: -0.8 d +0.0 w +4.3
 UST-Bund 30Y: 170.4 d +0.5 w -3.0
-Gilt-Bund 30Y: 182.8 d -1.1 w -10.2
-UST-Gilt 30Y: -12.4 d +1.6 w +7.2
+Gilt-Bund 30Y: 182.7 d -1.2 w -10.3
+UST-Gilt 30Y: -12.3 d +1.7 w +7.3
 
 ## 3M FUTURES STRIPS (implied rate %, d and w in bp of implied rate)
 SOFR Dec 26: 4.317 d -0.2 w +0.2
@@ -142,14 +142,15 @@ SNB: rate 0.00 (checked 2026-12-24); last move hold on 2026-12-10; next meeting 
 - ECB's Stournaras says a February pause in rate hikes is very likely (MLQ.ai, 2026-12-24T11:29) https://news.google.com/rss/articles/CBMikAFBVV95cUxOWUN0SDJIaF95cUJtUWlrdnRZQzV1d2FJSFpRT0otZFRaOUJYZ2NjandrYTR2THVSTWVDdnRNWEZmemloekZrZ1g4bkdSTXpQSlY3T2hocXJvTHJvbnQ5RHI3UF9nT3JNcUlzNW9BN2t1MTVMSnpoUFBwSXVwQWhsTEwzZFlqb3RubjBDbW5XN0c?oc=5
 - HIGHLIGHTS-Reuters interview with ECB policymaker Stournaras (Idaho Statesman, 2026-12-24T10:50) https://news.google.com/rss/articles/CBMihgFBVV95cUxPeVBWdUh1dXhhYk1ROTZkcTFRVzhpd2pqYWg4TVBOUmdZdHc5QjE3cGpNQ0Z3bk51bGZJMW1vWEZDYmJkVFFUNXoxZi0yQWwtUHNVUHZ0VnlHR3BLNVZaZmxNb0pfN0dmQ1IzWERxS3dGQ2NVcmctbHlMS2taN0NTcjV1aGJNdw?oc=5
 - ECB’s Schnabel: Services Prices, Wage Agreements Key to March Rate Decision (Forex Factory, 2026-12-24T10:47) https://news.google.com/rss/articles/CBMimgFBVV95cUxPTUE5YWFJcG9aak10dTBVcTlpbWhLd0h5QkpYaGJYanBYSjctVEdzWFA4U3FOOXRvVG1IR2lGbGtfd1luTzg4cVNOZkRzemdKR0hjN1hpVjUzTElIWDIwdm1HYXotVk9nY09hLW1zSE44U1dQQ2RSekJRTFJRMG5BNTlKVVl5OUZsdGgxckJvaWZncjg5bnFMYlFn0gGfAUFVX3lxTE9oZVhrNFJ5QlFwcHFfYnlEUDJEVm1STUVhX3B0Vnk0X25nZFphVXlPSEZUTG5PakY4V051VzdLU0UwdUF4SGxfQUFlSldJUlVYZEJ5cHpuZGNWdEE0RkNXMUxIbWoxVXR0d1JGQlZFd0NHSldsdzhRT1hlcm11T0JVR3VYa1lTbGQxbmNETzIwa0tCc05LX0tSQVRKdC0zMA?oc=5
-- Will the ECB pause rate hikes at its next meeting? Stournaras says it is likely (www.tmgm.com, 2026-12-24T10:12) https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRTN1b1I3V0otNWFQVkRUTTlVaHpnYjdsSkFzUU9tVV8xWVBaanV6RDk0NGZ6al9lYjItYWpSbDNOLU1XdzJHRlZVRlRvQnVNQy1rQUxSLTd1bjQ3Nk5CRjl2d1ZMLTkwQ0NzZnotM3ZncUJpM0hKc25CMGtNM2ZJcnNhUkpBZ0s2SVMxUk1fQ0xoN2JRclRScklTb2JEZEdzZmc0U2xHRXBFTThZUkhveGdNS1BxWWFYYm9uNG1kcjhjT1NWYm9QUHN2dXF3TUkz?oc=5
+- ECB’s Stournaras: Next meeting likely to bring a pause in rate hikes (www.tmgm.com, 2026-12-24T10:14) https://news.google.com/rss/articles/CBMizgFBVV95cUxQTUs0ZXZ3VjVmbWw3b0M3bUgyeHkxVjJMZGtEZmR2aU9mdkdmTmVzd3k4WldNd1hONWZSdVZUSTVoQTB0VHJvV2p4REYxVEFaYkU1V2hxR0JKZ3YzSHZfQzd6SnBkOExuODhXdk9PRmZIT1pES0h0bFdySDZLRVNqWnFMeUlrcFl4MmNBYUJQRHNJZTdPS1FHZmVJcWRueUNqNUFfMGlxb0FDb0Z0SXhROFRyUjQwbXB3c2RSd084RTRBekR0NEtGcFF1T2FrZw?oc=5
+- ECB’s Stournaras: ECB likely to pause rate hikes at its next meeting (www.tmgm.com, 2026-12-24T10:12) https://news.google.com/rss/articles/CBMi0AFBVV95cUxNanZwbjNTbmd0dk9TNlgyTFNEYnljWWhDRU0tUVlOZVZpWllRT3BGR3NibVBkODM1eS1mZHNPOHMyZkE1RFBWRXdnZElicXdsd3JNeUFWcS1SWmFqbFQzTUhmZzlkRnlNZ2JzZjZyU25PMjNWdzgzbXZSSlAzSXl3LXhBbzJNRmdrS0xXQ0xYTHdaUjd2MmdqcXE5aWpRMzlURmw2S0xzSWZMV0ptSU95Mi1kV3g1VFZVVHVRZjcyRjNzMl9zRlJhMlJUYlV6OG03?oc=5
 - ECB’s Stournaras: ECB likely to pause rate hikes at its next meeting (FXStreet, 2026-12-24T10:09) https://news.google.com/rss/articles/CBMirgFBVV95cUxNNkwwdDBhb0lPWGhLNHh0YUhOY1NLWjRCZUIzY0I3UkYxaEJUNUg0UV9mc29lM2k2dk5hOS0xTUplc1o4ZUtwN3VuVU1pVmd3Y0hRbDJuLXJrdEdVUUtpc1BteERPOUdMazBGVUtERFRZSU9Lak55TUtLNkl3dlo2MHRUUk14a0lXOE5ybk5Jczhfc21qRy1uMC1iUFBheENVMk5uYThnY2tzR0pYY1E?oc=5
-- ECB Signals Hold at Start of Year as Greece Central Bank Chief Says "Forceful Action Ruled Out" (BigGo Finance, 2026-12-24T10:05) https://news.google.com/rss/articles/CBMidkFVX3lxTFAzTVNzR181ZDhyZnE4ZU1weGJjbnFOSkdLRmlDZFBrOEdtcmRvSjc2UGVwQ1hramZfZnpIdlg0NVJwaVRYR1lDbjdBeTFvWnBJMzFFTWhqWERrWThSaGhMdnpDRG1fVFZXUnU4SHN0aEJ0UUhBUXc?oc=5
 
 ## HEADLINES: BOE OFFICIALS
 - Hawkish vs Dovish: How Markets React (IG, 2026-12-24T10:46) https://news.google.com/rss/articles/CBMiY0FVX3lxTE80VDVqMlhBMGRQV1UxTFViOGpDWlN2bFliYWFFWHp5ZkU1SHlaT3BYZjhoY0xkVFY1YnUwdWQ1VHp0S2ZGelVIejQxNHVXU21nTnJta0l0b0p6QlFaYVQzVXh5dw?oc=5
 
 ## HEADLINES: GEOPOLITICS
+- Summit County ski resorts see wind chills dip below minus 50 (SummitDaily.com, 2026-12-24T19:48) https://news.google.com/rss/articles/CBMimgFBVV95cUxQRVFTalh2b0VVMmlvWm9OX3ZrS3VfS0ctcUdfNmxVN3Z4RXdmTVBRVHNrQk9kQkRVZHFXQ3R4eG1iUFdsQXl4LUtmM0h3dlZSUVl3UHgxV2FKaVNhYnlwSVF1R1p0c21zYXUzN2h3TGxoWmhXY1hBdkZXMGFwOEJhVS1rRXpQdXB6RGNpSl9Qejg0blUwemZzV3RR?oc=5
 - Russia and Ukraine accuse each other of violating Christmas ceasefire (WKRC, 2026-12-24T19:17) https://news.google.com/rss/articles/CBMijAJBVV95cUxQalBIcGQ5M1MyRFFmZUdyb1oxa3ZQaUExbUw5M2FXS0JsZ3NSWVAwVmg2MnZnN05JUWlkcTE2LW9pMEdFd2RURWxmX0FnS3puTGhsRkNBNE1QRy00N3ZMd0dOUU5LYjZKVTBOaDlOM25xbXdwRmdNczNHQm0tYTBzLXZWaUw4eTRJTHZTcmtUQW52bzE2MVpoNFRWemZmV0FfQ3QyeU96Rk9lMmhVUW5ROG04ci10NHZ6TF9ZS3FjZ2h2WUZTRHVQbGNZWXNvYUUzNmVGQ1VJaXlaU2IwOVcya3NMeHplTnRFUXg2X1EwV1FrNHI3T041RDRNc25QVlRZSFRDQ3k5ajRUSVQw?oc=5
 - No reports of major strikes amid holiday ceasefire (CNN, 2026-12-24T19:12) https://news.google.com/rss/articles/CBMi0gFBVV95cUxORllzNDNQYjRMbTV3cl9YR2dGdFRfQjYybVdvRjBDazZGbVFfNGp4cEI5dHQ3clJ5QlZXVkJHRHhKanhGVXNGc1VQaGJoLURQaGNhSUQ0UXcteGhIcGZqX0NmOVBiRDFmVEpnOVpmY1BicmpadVJpSWF6SHZuUHRjZ3d5N2pabjE4azFvQl95dkQwSFBCczBBbWtPS05TcXYwSUFFTkNPYVU3d3JzZ2w5V3dWTkJoV3lrSWpyYVl5U29GN1g4RnRWRUFlMWlYQm00dGc?oc=5
 - Ukraine proposes extension of Christmas ceasefire (DW.com, 2026-12-24T18:56) https://news.google.com/rss/articles/CBMijwFBVV95cUxONGs5WWExSkNfVmhxWEhzeEFmNjZnZWx6N0RLN2F3TW9XejV1dmVlV1VKTXBCWDV5c0JCRWJpMTM4M2ZTNG9wNkpkYjhJYXN0em01d3hzWng4bDIzSlVBQzlUVG9tTlk4SG1BZWZDYl9DUzJHdE96bGxNSEhRS2R2SE5OT3Z0cGtPVk5ZX1ltUQ?oc=5
@@ -157,8 +158,7 @@ SNB: rate 0.00 (checked 2026-12-24); last move hold on 2026-12-10; next meeting 
 - Coral Springs man threatened ICE officers on Facebook during G20 summit, authorities say (Sun Sentinel, 2026-12-24T18:45) https://news.google.com/rss/articles/CBMixwFBVV95cUxOU1d6bVJ6cUFNYUpfemJpTEFEY055bDZJQmRocE96aXM4LXowN2JhTXMwZXFmT0p2eDU0bGpXaVRqYzZvUnloc0ctbXVqVlNrY0J6SUY0SWk3cFVPOG5WSFlBdzRRbjM4UFZ1UnlWZG1mN3RsSnp2djBMamtMZmVjZFpPQ01ra0dOLXFaZEpjSHdPemZwbENWZG1mOV9mRDNSV013M2liSmVPamowWS1tQkhLNmJQYXoyZktLZkJVX3Q3YjRLU1VJ?oc=5
 - Russia and Ukraine begin Christmas ceasefire after deadly wave of Russian strikes (WPDE, 2026-12-24T18:36) https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVmcyUGhoUmk1T2NZVUx2WnljbnNPRkJYMHhSLV85dTRJSHExRkJDVTJpeEpIRFdtTVpBRXdGMXlSM0lXdGE4VEVfSnVvRjhfdVk2YzN4SDBmelRRMWpDQmhiMERERm45YXlzRmhhQlFmb1FnREdxRE9MVno3eXhpeGJMY2U0TThfTG4tTktieTk2b0VzNURJUFJTcS1GQXc2c29ZSnNZTUtrNmlnT1pUZi1SNl9kQmVHMGRWam9tM3luc00xelZzMnppa0p1N3NON0Z2TzZ4TUM3YWFueUhaSi1ncG1aY3dKMS1EU2xIYlRLVFVjbDljTzR1ZjZ6ekEwaUhia2ctX2Q?oc=5
 - Ukraine, Russia accuse each other of violating ceasefire (The Iola Register, 2026-12-24T18:34) https://news.google.com/rss/articles/CBMiogFBVV95cUxQOUtiTFZGQXZkWHVTQWdOQVpNdGdldGtSTjJiSUJzODlpSlp1RThxUndMQTlXOC1QRWQwTFQ5ZXNPQkd3WEhaTGpMVlhXa3ZaMFA3MHlRR1RaWVpwR3owLU5HakhDRlJMNjhkSzg5aGI4MHJsdW1OdlZXNWQ5N09ZRE1hLTF6bk9KWlVTSGQtNG51NGJ6dXY1bnNZUk95WXVjZlE?oc=5
-- UPDATE: Summit Police Reveal Details of Edgewood Road Attempted Burglary (TAPinto, 2026-12-24T18:30) https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc3dNQ2ZCU0tDS1drTlVWcTluak95bXF3TGVNZmxWMGJzeU1FeHpFRUxkMXdYejAwM1AxbUFmcVAyS19VaGptVE1RREpHc1F5RXJTVE5TNTRlTlZfY0JFNmdFU1RJandFTVZLd18zMmsxekY4Yk0tV3R4OEMzRFZXdFRmZ0dCWDl6QnNISW00Z1FUbVN5aklTUnVjMVR2YXJXOTVabUZrWXJMaDk4RnBPRDY3NzVWX3k1?oc=5
-- Watch Ukraine Ceasefire Offers No Sign of Lasting Peace: Matviichuk (Bloomberg.com, 2026-12-24T18:28) https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLThyN2t4ZmRlTTUxLW0wOGxVU1RJUnBfZnhYUEQ3b19PSFF0blo3VDliNDdpa1FDakxLLS02TS1FZTBzQmtOQy11Z2VsSzZQVmdmc20tUkEzRXBnRW1QZHNfdVdobUN0R3NhOHIwd2MwNnk5ZGJBMG9UXzhCSzVUWHIzcVlueWxJamNmZU1VR0E4T25VeHN1XzJnNk5sZG5TMFphSEhEckhjanM?oc=5
+- Russia and Ukraine accuse each other of violating Christmas ceasefire (WACH.com, 2026-12-24T18:31) https://news.google.com/rss/articles/CBMiiAJBVV95cUxQMkhEVnlHaHI2RFZScWt3VzdrYjZnUk1aeFhrOGpCVkZiNER3Y0tSbXJFNHEteFVHZFAtVGNIOTB6WHp6ek5wMWhwUWZlbk9mZDdONVF1bDdLeWJwbVpUMXY5c3piV3ducDZyYmFRbUdoalM1WEhGaVB0T3NOdlRaaHVVMlB1ZUY1TXRmQnBVd19mQUh4U0pVOWd2dkl0bTUtaWJ5aks4T2Vodkl1X0pNM3ZJYlNfMUJyblNXajg5MEJ6bFYwdFFweXBtdDBVNi1PcDRlaUpoaFA2RWhwcGRPRGdzS2dHMEhBd19EQ2pCVzcxTXZEM1RQdVdaT0JETkJhME53NWE3TVI?oc=5
 
 ## HEADLINES: WORLD
 - Three killed, seven injured in car explosion in Syria’s Damascus (Al Jazeera, 2026-12-24T18:19) https://news.google.com/rss/articles/CBMingFBVV95cUxQSHBUOGNaUDRCZXdmX0JsbkRzQTBLeEU5TDV5U0VqdXUtd3U2SUhFaXVSTllVU3NubE15S24zM0EyalhvR0lmUWtyVXVqYmVoY3FIbll4dUcwMFIyaVdqNlRvWjJsdmtOMUtFT1ZRUjlzOXhjczVOMTA5RmNGOUhFSUx2RWlPbXgtWTBhenZ4QVVXRUNadVVSbmVQR3RfZ9IBowFBVV95cUxNOHBJTkFFcHluZXpNejl5NE1sYUNLbXR0a3N1UGpvOVQxWkdvQWhjUHk2SFpfTVZ5TXIwT2xFRldWbkZqZVkzMmlQeHI1M0Q5MkpxV2xxZ3BreEZhb3N6b044N2FpR3oyYTZCOU92aUpEQkozYlNJWEpfNXBUYnZfa0ozWVl1b011N2llcnBxTmNKa2NLaUFrdy12ZnRzelNMN2Jr?oc=5
@@ -172,15 +172,15 @@ SNB: rate 0.00 (checked 2026-12-24); last move hold on 2026-12-10; next meeting 
 - U.S. deportees say they're stranded in dangerous African capital: "We feel hopeless" (CBS News, 2026-12-24T15:25) https://news.google.com/rss/articles/CBMiekFVX3lxTE1qMG5Nd242Zy1wR2IyUy12M3hYQjZ0MjFnU0RwaVMwbHdOWG9XT2pFY1RVRU1QS1pHQUNKMG8zeEtNcFdac3FwUmhMT2RKSDhOZDlvcncyMVpzQ0xXcjhSaXZ6YTBiMU5ob1huZUxabEg4ME5ONVZaMkhB?oc=5
 
 ## HEADLINES: BUSINESS
+- Flights resume at NYC and NJ airports as holiday travelers slog through storm (Gothamist, 2026-12-24T19:18) https://news.google.com/rss/articles/CBMisgFBVV95cUxNUEpFRGw1RlFqZzV0Wi1HZzZHMHFVZVRtY0ZWbDJzSzFWTlAtT3JSOE5uMk5MbFZ5Smlfb0VSRy1BUnVLM1NLc0RDVHhYWDA2Zk5JZTlvREwyQzQyS0pKQTVXZFlCTGxtMlFVZWZEVENQR1YxdDZoUzVhNUw1SnpUeXF0VzJkU1R1V2UydjFlQnV1aThuOS0wVTFIVVV0Q0FyZHdlaFF4WTI2dFVXY0g2cEhn?oc=5
 - Delta plane goes off runway at MSP amid snowy conditions, FAA notes delays (5 EYEWITNESS NEWS, 2026-12-24T19:18) https://news.google.com/rss/articles/CBMimAFBVV95cUxOcm5JTXpvcERkT1pVbXJDRXZ6NHRidEZjY3gyNWMyc3lhMzFNRE5KczMzLXoyS21YQjgzYmtaUzVjWW1TbVFmcngtdno1UHM0T0VBWDJBZUs3NzVnWDhCOUZKNFlLZk9qWjhVSUlYOG82TGttbnk2anR5NkJPQjJ1SEtieUdoTE5tTVVnUDJ4NnptUzdaZkVWSg?oc=5
 - Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end (CNBC, 2026-12-24T18:39) https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv0gF8QVVfeXFMTWhwN2hsQUZIR3BGeHJib3A2dWcwak0yV2pRM0hNMUpuc3ZIekE0LXhhTWJ6LVY1R0VCSlhKVXNGYkJrYmlLX2hUZTFOZzVmdlA5TGQyTUh1M2lhbTdaaGljN1hZM0FHYk9nX3hMZ29rZWRWQUFPdm5icFozeQ?oc=5
-- JFK, LaGuardia and Newark airports hit with ground stops as Christmas Eve storm sparks NYC travel chaos (New York Post, 2026-12-24T18:30) https://news.google.com/rss/articles/CBMivAFBVV95cUxNamNNeG9kRWlBUDZheDhkXzBFRVhnRFBMZFlXemc0bXQtaC1jdlFLNWZpR1RYZllPYk5FRGZlUldjdG5qZU9sZFpYUFBVX0VQc1pNYVUtcklTTTMyN0VUOUNZYzhjcEN0azM2emhOXzN5RmZRLWZDZmFoNWZ4RHJTa2trZU1iVThoQ2JWUDYwOFh3QmhMc05McFM0N2J2T0FXWW5QNUpIa25FN3VEbTN2cEF4dmMyeWZQeDFmQQ?oc=5
 - Trump will sign sweeping export controls bill despite reservations (NBC News, 2026-12-24T18:19) https://news.google.com/rss/articles/CBMinAFBVV95cUxOWVNvNXVaRWdEbF9tTmh1b1lCZm9GbC0zMklnbkR4eUZhcEpwa0JMckItSE9SQ19YSUxFRTBEVlFSZjlUWU4wRFl6YXV0M0ZiVG1qOFNrTUFEQVFSQWczRVpid2x5Yi1QSnRfamNiSEQ2NEM3M25RUlpCRFlGM1NWVXZ4NFFHZU9IaS1LeFlBVm9jMVFsQkJYVXBDOTY?oc=5
 - OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight (AP News, 2026-12-24T17:18) https://news.google.com/rss/articles/CBMinAFBVV95cUxOV1BLM09sNGI0NHVQaktWMGFlMXpjM1FWQnNZeDZud0tkZFZEWnh2WGlMR1piY0tEcVAwN0tpcUk5X0JjbjZJbHkzdUhPSHJsTmNNdTVSNndTOHlyYVpfajJ2VUJHODIyZmpsQk9jTUFPRkI1dF9nRWd5Y0xQbllsdkhqUkhhMHo4RWJ5RGNYQ19CdThWT2lLamdPMFE?oc=5
 - Megaspeed is facing criminal charges in Singapore (NBC News, 2026-12-24T16:42) https://news.google.com/rss/articles/CBMiogFBVV95cUxOOEM0aUVPeFlYMTV1eFVST2kyNEd0QzlDUjluRk5HWmdVT2VFSW1RRVpaUTAtQV9FdEplMV9aZjkwQ0lBdEtrMzNXeTlHVXpiazBOYzRDMkNyWW9yMnpOc1FQQzZ1eGhCeWRnc3l3SXd0YW1zWWpGTUNabkZfZGRCc3lmQkJMa3VBblp5b3ptanBiUVNUUktRS1JsRXFmQ1ZsYWc?oc=5
+- Amazon Dropped ‘Artificial’ After CEO Andy Jassy Watched It (The Hollywood Reporter, 2026-12-24T16:30) https://news.google.com/rss/articles/CBMiwgFBVV95cUxObDg2U1FpX2R0STB6OGhaVkJiVkRlTi1ORlFYdzJyajZRX1YtRFlpd1hrbTExdEY2cUlJRy04SVhyRWpVT0pPaFBPdnNheDhUQWw3a3NkV1FYWVRpVUNYRjdwRDNjU2pfNkluMkJmYkw1c21EWnRYZjZTVXRCYTBTdmxzcHBwUUlsbW95ejVkdHhackxneDQ4dTloU19VVmtEbmJHTGtHVVRRWXBhNmFYc1J0ejVQWGNYNTlZU1JwaUhGUQ?oc=5
 - America's best soft-serve ice cream named, from 200-calorie cones to cherry-topped sundaes (Fox News, 2026-12-24T16:15) https://news.google.com/rss/articles/CBMivAFBVV95cUxQOWt0SV9ZeC1JUVRiOU84MG05ZUh2R08xeU1HUUJybHROc2ZlRkIzS3hIREU1SWNlZzZCaWtLSG16MnZMUmxGLXl6NV9CcUl1V3dmTi10bnBLcFBFWG0ydXQ0Z0phbldEU0pjNHZ2RWJxVmlZZDZjVE1GQjV3N1gtc29wLVl5UmE1b2o5WC1zbkdnVDdmUjd0Ymx4bDZUMTIyOGlwdnBEMHB0NmUxZnN6TXZQYVgwTHhPYU1yOdIBwgFBVV95cUxPdldzb2tJYVBEMkxDWkJWbGtkd1lETXN5MnNGWFdQaUViUWx3NWYwOGxaTXVQbEpGalMzb21sNld3QUZhMTFWRWRlNXVhMWFfS0pnWnpDYlE2SDYtZ2hyclA5dnZidVowMkhrZ0FoWXVJbjJXYWdaUnprUWxDbzhtN0djZ2NpSUFXdUVNYm1TNW02MnlnTmdISmlXN2hsMng4ZU92UE16N1kxYUFPNWUxeUlmXzloUV8wbEFVTUI3X1RSdw?oc=5
 - Cancer patients to be injected with bleach in new FDA-approved study: ‘Profoundly unethical’ (Syracuse.com, 2026-12-24T15:58) https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMzRHOU95SDFRMWkzY1VYTEVpOXphRUpFRDgwR25kTmtzMTY1a29rRTN2VGRrZEtGZXl6eG9vWllQRnJ5Z0U1QS14RGtuLTVrellvNUFKUUpzSmUyM2d0Zlg3blh6ZGdlVFJoSHdpOHJJbWpXMk5ERVVCUXp4X3RkZVBxUldRMHZscGYzZUhkOFlhcmxrMlV1RjY1Rjl5N1hkQmlTTnFaYUZ4U1UtSUZzZ2M2dkowSlAwTVlKaDFLREVwYUJveWtraWpUZXpFZzkt?oc=5
-- Bradley Tusk wants Jensen Huang out, and Mohamed El-Erian says the Nvidia CEO should stop talking (Yahoo Finance, 2026-12-24T15:48) https://news.google.com/rss/articles/CBMi8gFBVV95cUxQN1B2LWRMWUVab3piMEY2Q0Fwd3lsZFJTOEZVbXpaTHF2R2htX1FwdHBmcWxkUDNPUmNpUWtNQlAxMFJrMmQyNllDdTgyZ09yOUlyQVV5OXdTb2x6MHFYZzRPM1pjbmtNVlNTMmpFTExCS3QzcHJLYlZ2VWpuUzkzSC1MUmItS0NzeW1Ed3RkeTNBRnVUUTF2RXdaWTdkSU1SRWxsMGtqM2pEOGJhVzZsbDBnalVpQ1BOZ3BiVjN3T29HSHowd2l0c1diZHZLLTdtWXpia3lkYzZDUkh1S2xSNG01U2NOMi1hR3dRZWdESHNfZw?oc=5
 
 ## WATCHLIST MOVERS (largest daily moves, with the latest headline)
 Tokyo Electron (8035.T, Japan largest): 8,061 d1 -2.53% w1 -0.68% | Tokyo Electron stock: TEL and KEK sign FEL research MOU
