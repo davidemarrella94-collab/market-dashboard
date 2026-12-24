@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["fetch/fetch.py", "fetch/pull_brief.py", "config/**", "requirements.txt", ".github/workflows/refresh.yml"]
+    paths: ["fetch/fetch.py", "fetch/pull_brief.py", "fetch/pod_flow.py", "config/**", "requirements.txt", ".github/workflows/refresh.yml"]
 permissions:
   contents: write
   actions: write
@@ -27,6 +27,10 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - run: python fetch/fetch.py
+      - name: Positioning and gamma for the index desk
+        continue-on-error: true
+        timeout-minutes: 2
+        run: python fetch/pod_flow.py
       - name: Pick up and email a new brief
         continue-on-error: true
         env:
@@ -43,12 +47,12 @@ jobs:
           git commit -m "data: $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do git pull --rebase --autostash && git push && break; sleep 4; done
   chain:
-    # Starts the next refresh about 13 minutes later on weekdays 05:00-23:00 UTC, and on weekends 06:00-10:00 UTC
-    # (fresh digest for the 08:15 CET brief, then its pickup), so nothing relies on the scheduler alone
+    # Starts the next refresh about 13 minutes later on weekdays 05:00-23:00 UTC and weekends 06:00-10:00 UTC, and about
+    # 55 minutes later at all other times, so the loop never stops and the morning does not wait for GitHub's scheduler
     needs: refresh
     if: always()
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 70
     steps:
       - name: Wait, then start the next refresh unless another run is already under way
         env:
@@ -57,8 +61,10 @@ jobs:
         run: |
           H=$((10#$(date -u +%H))); D=$(date -u +%u)
           if [ "$D" -gt 5 ]; then LO=6; HI=9; else LO=5; HI=22; fi
-          if [ "$H" -lt "$LO" ] || [ "$H" -gt "$HI" ]; then echo "outside market hours, loop stops until the scheduler restarts it"; exit 0; fi
-          sleep 780
+          if [ "$H" -lt "$LO" ] || [ "$H" -gt "$HI" ]; then WAIT=3300; else WAIT=780; fi
+          LEFT=$(( ( (LO - H + 24) % 24 ) * 3600 - $((10#$(date -u +%M))) * 60 ))
+          if [ "$WAIT" -eq 3300 ] && [ "$LEFT" -gt 0 ] && [ "$LEFT" -lt "$WAIT" ]; then WAIT=$LEFT; fi
+          echo "next refresh in $WAIT seconds"; sleep "$WAIT"
           active=$(gh run list -R "$REPO" --workflow refresh.yml --limit 20 --json status --jq '[.[] | select(.status != "completed")] | length')
           echo "active runs: $active"
           if [ "$active" -le 1 ]; then gh workflow run refresh.yml -R "$REPO" --ref main; else echo "another run is active, not starting a second loop"; fi
