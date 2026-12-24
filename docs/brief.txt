@@ -1,4 +1,4 @@
-MARKET DIGEST generated 2026-12-24T19:12:09+00:00 (UTC). Delayed public quotes. d1/w1/m1/ytd are % changes; yields in %, changes in bp.
+MARKET DIGEST generated 2026-12-24T19:13:20+00:00 (UTC). Delayed public quotes. d1/w1/m1/ytd are % changes; yields in %, changes in bp.
 
 ## EQUITY INDICES
 S&P 500 [US]: 7,431 d1 +0.71% w1 +3.26% m1 +3.19% ytd +8.55% (as of 2026-12-24)
@@ -23,21 +23,21 @@ ASX 200 [Asia]: 9,027 d1 +0.65% w1 +3.47% m1 +3.85% ytd +3.59% (as of 2026-12-24
 TSX [Americas]: 35,460 d1 +0.53% w1 +2.69% m1 +3.75% ytd +11.82% (as of 2026-12-24)
 Bovespa [Americas]: 166,987 d1 +0.63% w1 +2.06% m1 +1.77% ytd +3.64% (as of 2026-12-23)
 S&P 500 fut [Futures]: 7,494 d1 +0.71% w1 +4.14% m1 +3.83% ytd +8.73% (as of 2026-12-24)
-Nasdaq 100 fut [Futures]: 28,272 d1 +0.46% w1 +3.24% m1 +7.60% ytd +11.06% (as of 2026-12-24)
+Nasdaq 100 fut [Futures]: 28,272 d1 +0.46% w1 +6.33% m1 +5.15% ytd +10.97% (as of 2026-12-24 (TradingView))
 Dow fut [Futures]: 50,880 d1 +0.78% w1 +3.90% m1 +1.64% ytd +5.26% (as of 2026-12-24)
 Russell 2000 fut [Futures]: 2,720 d1 +0.38% w1 +1.83% m1 +1.12% ytd +8.87% (as of 2026-12-24)
 
 ## FX
-EUR/USD: 1.0711 d1 +0.08% w1 +0.37% m1 -2.29% ytd -8.82% (as of 2026-12-24)
-USD/JPY: 161.89 d1 +0.18% w1 -0.16% m1 +1.65% ytd +3.50% (as of 2026-12-24)
-GBP/USD: 1.2798 d1 +0.00% w1 +0.29% m1 -2.39% ytd -4.97% (as of 2026-12-24)
+EUR/USD: 1.0712 d1 +0.09% w1 +0.38% m1 -2.28% ytd -8.81% (as of 2026-12-24)
+USD/JPY: 161.89 d1 +0.17% w1 -0.16% m1 +1.65% ytd +3.50% (as of 2026-12-24)
+GBP/USD: 1.2797 d1 -0.00% w1 +0.29% m1 -2.40% ytd -4.97% (as of 2026-12-24)
 USD/CHF: 0.8620 d1 -0.33% w1 -1.22% m1 +3.14% ytd +8.88% (as of 2026-12-24)
 EUR/GBP: 0.8367 d1 +0.05% w1 +0.05% m1 +0.08% ytd -4.07% (as of 2026-12-24)
 EUR/JPY: 173.34 d1 +0.23% w1 +0.18% m1 -0.71% ytd -5.65% (as of 2026-12-24)
-EUR/CHF: 0.9231 d1 -0.27% w1 -0.87% m1 +0.76% ytd -0.75% (as of 2026-12-24)
-GBP/JPY: 207.13 d1 +0.17% w1 +0.11% m1 -0.80% ytd -1.65% (as of 2026-12-24)
-GBP/CHF: 1.1029 d1 -0.32% w1 -0.94% m1 +0.68% ytd +3.44% (as of 2026-12-24)
-CHF/JPY: 187.76 d1 +0.50% w1 +1.06% m1 -1.45% ytd -4.94% (as of 2026-12-24)
+EUR/CHF: 0.9231 d1 -0.26% w1 -0.87% m1 +0.76% ytd -0.75% (as of 2026-12-24)
+GBP/JPY: 207.13 d1 +0.17% w1 +0.12% m1 -0.80% ytd -1.65% (as of 2026-12-24)
+GBP/CHF: 1.1029 d1 -0.33% w1 -0.94% m1 +0.67% ytd +3.44% (as of 2026-12-24)
+CHF/JPY: 187.78 d1 +0.51% w1 +1.07% m1 -1.44% ytd -4.93% (as of 2026-12-24)
 Dollar index: 106.06 d1 -0.29% w1 +0.01% m1 +2.17% ytd +7.92% (as of 2026-12-24)
 
 ## COMMODITIES
@@ -176,11 +176,11 @@ SNB: rate 0.00 (checked 2026-12-24); last move hold on 2026-12-10; next meeting 
 - Trump will sign sweeping export controls bill despite reservations (NBC News, 2026-12-24T18:19) https://news.google.com/rss/articles/CBMinAFBVV95cUxOWVNvNXVaRWdEbF9tTmh1b1lCZm9GbC0zMklnbkR4eUZhcEpwa0JMckItSE9SQ19YSUxFRTBEVlFSZjlUWU4wRFl6YXV0M0ZiVG1qOFNrTUFEQVFSQWczRVpid2x5Yi1QSnRfamNiSEQ2NEM3M25RUlpCRFlGM1NWVXZ4NFFHZU9IaS1LeFlBVm9jMVFsQkJYVXBDOTY?oc=5
 - OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight (AP News, 2026-12-24T17:18) https://news.google.com/rss/articles/CBMinAFBVV95cUxOV1BLM09sNGI0NHVQaktWMGFlMXpjM1FWQnNZeDZud0tkZFZEWnh2WGlMR1piY0tEcVAwN0tpcUk5X0JjbjZJbHkzdUhPSHJsTmNNdTVSNndTOHlyYVpfajJ2VUJHODIyZmpsQk9jTUFPRkI1dF9nRWd5Y0xQbllsdkhqUkhhMHo4RWJ5RGNYQ19CdThWT2lLamdPMFE?oc=5
 - Megaspeed is facing criminal charges in Singapore (NBC News, 2026-12-24T16:42) https://news.google.com/rss/articles/CBMiogFBVV95cUxOOEM0aUVPeFlYMTV1eFVST2kyNEd0QzlDUjluRk5HWmdVT2VFSW1RRVpaUTAtQV9FdEplMV9aZjkwQ0lBdEtrMzNXeTlHVXpiazBOYzRDMkNyWW9yMnpOc1FQQzZ1eGhCeWRnc3l3SXd0YW1zWWpGTUNabkZfZGRCc3lmQkJMa3VBblp5b3ptanBiUVNUUktRS1JsRXFmQ1ZsYWc?oc=5
-- Amazon Made One of the Year’s Buzziest Movies—Then Refused to Release It (WSJ, 2026-12-24T16:20) https://news.google.com/rss/articles/CBMimwFBVV95cUxQTWVHb1NrSDZZd1NMa3hBVEFrYW80MmkycXAxeXJqSDhjUnpSWU1hdkVQczlCSzRCcFdBWmJMczU3amRSTkZ5ZnZUTTV3TGR5eVhzZmo0OFd2R0ZUWDNSbkI0WC1MUEMwMWJkajd6azBMUk5XcGNoLXNtSVEwQmJKanlodTVjNzB4Y3VVSUtDQnlDMWpnWVhac2xSOA?oc=5
 - America's best soft-serve ice cream named, from 200-calorie cones to cherry-topped sundaes (Fox News, 2026-12-24T16:15) https://news.google.com/rss/articles/CBMivAFBVV95cUxQOWt0SV9ZeC1JUVRiOU84MG05ZUh2R08xeU1HUUJybHROc2ZlRkIzS3hIREU1SWNlZzZCaWtLSG16MnZMUmxGLXl6NV9CcUl1V3dmTi10bnBLcFBFWG0ydXQ0Z0phbldEU0pjNHZ2RWJxVmlZZDZjVE1GQjV3N1gtc29wLVl5UmE1b2o5WC1zbkdnVDdmUjd0Ymx4bDZUMTIyOGlwdnBEMHB0NmUxZnN6TXZQYVgwTHhPYU1yOdIBwgFBVV95cUxPdldzb2tJYVBEMkxDWkJWbGtkd1lETXN5MnNGWFdQaUViUWx3NWYwOGxaTXVQbEpGalMzb21sNld3QUZhMTFWRWRlNXVhMWFfS0pnWnpDYlE2SDYtZ2hyclA5dnZidVowMkhrZ0FoWXVJbjJXYWdaUnprUWxDbzhtN0djZ2NpSUFXdUVNYm1TNW02MnlnTmdISmlXN2hsMng4ZU92UE16N1kxYUFPNWUxeUlmXzloUV8wbEFVTUI3X1RSdw?oc=5
 - Cancer patients to be injected with bleach in new FDA-approved study: ‘Profoundly unethical’ (Syracuse.com, 2026-12-24T15:58) https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMzRHOU95SDFRMWkzY1VYTEVpOXphRUpFRDgwR25kTmtzMTY1a29rRTN2VGRrZEtGZXl6eG9vWllQRnJ5Z0U1QS14RGtuLTVrellvNUFKUUpzSmUyM2d0Zlg3blh6ZGdlVFJoSHdpOHJJbWpXMk5ERVVCUXp4X3RkZVBxUldRMHZscGYzZUhkOFlhcmxrMlV1RjY1Rjl5N1hkQmlTTnFaYUZ4U1UtSUZzZ2M2dkowSlAwTVlKaDFLREVwYUJveWtraWpUZXpFZzkt?oc=5
 - Bradley Tusk wants Jensen Huang out, and Mohamed El-Erian says the Nvidia CEO should stop talking (Yahoo Finance, 2026-12-24T15:48) https://news.google.com/rss/articles/CBMi8gFBVV95cUxQN1B2LWRMWUVab3piMEY2Q0Fwd3lsZFJTOEZVbXpaTHF2R2htX1FwdHBmcWxkUDNPUmNpUWtNQlAxMFJrMmQyNllDdTgyZ09yOUlyQVV5OXdTb2x6MHFYZzRPM1pjbmtNVlNTMmpFTExCS3QzcHJLYlZ2VWpuUzkzSC1MUmItS0NzeW1Ed3RkeTNBRnVUUTF2RXdaWTdkSU1SRWxsMGtqM2pEOGJhVzZsbDBnalVpQ1BOZ3BiVjN3T29HSHowd2l0c1diZHZLLTdtWXpia3lkYzZDUkh1S2xSNG01U2NOMi1hR3dRZWdESHNfZw?oc=5
 - UAE official ditches stake in Trump family crypto company: Report (The Hill, 2026-12-24T15:30) https://news.google.com/rss/articles/CBMiiwFBVV95cUxORmY5UXk0MDFGYVdtVm9MMXl6MHhDTlF2YjV3QnZQSWNrV1BEUXpYeU9zNFJQbWljRERIOE1ER0lNbjhGbGVXQTZiYk5uaXk0enpOZldFZk1BNWNKbUNPbVRwZDB6Zm54WmJxNFNBQS1aNExtREpLanFXQnFHTnFaekhoQ2ROc2kwblZF0gGQAUFVX3lxTFBTRlZ1U1VZOFU1YUNBY1p0NXczWG9IN1NXUmt2M3RTYUlKdi15VFhqY0dYRmZIc0FIclk4eW5fYzRsMEtMaWU3bjZhUERDTGNoZzhmVTRyZDVIUUMyQUo1VGhLRmFGZV9abmw0V1BpYk5GUWV0UW4zNXJqcHN1ZnBOYVJZd244a2g5T0EzRTZOMQ?oc=5
+- Is the stock market open on Christmas Eve and Christmas? (Yahoo Finance, 2026-12-24T14:58) https://news.google.com/rss/articles/CBMiywFBVV95cUxPdk5SVmtEb2tfVTNvNUVwc2pKdF9RWC0yVENrcDlxTTRpdXdaZGNaLWN4b2F1WjdTemU0WENwbVJYZjA4cXJMR2t6TlNRZkYwQjcza0Q4YjJvcUR4ZUNYVmhjNWxwX3dQc0tmcUZuemp0dFlFY3g3cUloUjFsOTZabUhjMkFwcUxqbTRtVExFd2QtVU1JTDA5dGlBcGFKNl9PYlBKMThSS0RkZkpNY1Q0NEFZbGZGX2hHeUtkdDNCZkpfSncxbEF5VWRhWQ?oc=5
 
 ## WATCHLIST MOVERS (largest daily moves, with the latest headline)
 Tokyo Electron (8035.T, Japan largest): 8,061 d1 -2.53% w1 -0.68% | Tokyo Electron stock: TEL and KEK sign FEL research MOU
