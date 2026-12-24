@@ -1,0 +1,71 @@
+{
+ "cftc": {
+  "tried": "2026-12-24T15",
+  "data": {
+   "S&P 500": {
+    "date": "2026-12-21",
+    "funds": {
+     "net_pct_oi": -20.1,
+     "chg4w": -8.2,
+     "pctile3y": 21
+    },
+    "managers": {
+     "net_pct_oi": 48.0,
+     "chg4w": 3.5,
+     "pctile3y": 77
+    }
+   },
+   "Nasdaq 100": {
+    "date": "2026-12-21",
+    "funds": {
+     "net_pct_oi": -3.8,
+     "chg4w": 2.0,
+     "pctile3y": 83
+    },
+    "managers": {
+     "net_pct_oi": 28.1,
+     "chg4w": 1.6,
+     "pctile3y": 63
+    }
+   },
+   "Russell 2000": {
+    "date": "2026-12-21",
+    "funds": {
+     "net_pct_oi": -6.7,
+     "chg4w": 0.2,
+     "pctile3y": 83
+    },
+    "managers": {
+     "net_pct_oi": 3.7,
+     "chg4w": 0.3,
+     "pctile3y": 21
+    }
+   },
+   "Dow": {
+    "date": "2026-12-21",
+    "funds": {
+     "net_pct_oi": 10.1,
+     "chg4w": 8.7,
+     "pctile3y": 88
+    },
+    "managers": {
+     "net_pct_oi": -2.7,
+     "chg4w": -5.3,
+     "pctile3y": 5
+    }
+   }
+  },
+  "ok_on": "2026-12-24",
+  "error": ""
+ },
+ "gamma": {
+  "tried": "2026-12-24T15",
+  "data": {
+   "date": "2026-12-23",
+   "pctile1y": 67,
+   "negative": false
+  },
+  "ok_on": "2026-12-24",
+  "error": ""
+ }
+}
