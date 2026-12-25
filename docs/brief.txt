@@ -1,4 +1,4 @@
-MARKET DIGEST generated 2026-12-25T08:01:42+00:00 (UTC). Delayed public quotes. d1/w1/m1/ytd are % changes; yields in %, changes in bp.
+MARKET DIGEST generated 2026-12-25T08:15:44+00:00 (UTC). Delayed public quotes. d1/w1/m1/ytd are % changes; yields in %, changes in bp.
 
 ## EQUITY INDICES
 S&P 500 [US]: 7,431 d1 +0.71% w1 +3.26% m1 +3.19% ytd +8.55% (as of 2026-12-24)
@@ -33,11 +33,11 @@ USD/JPY: 161.75 d1 -0.04% w1 +0.16% m1 +1.59% ytd +3.41% (as of 2026-12-25)
 GBP/USD: 1.2779 d1 +0.23% w1 -0.10% m1 -2.54% ytd -5.11% (as of 2026-12-25)
 USD/CHF: 0.8611 d1 -0.50% w1 -0.66% m1 +3.60% ytd +8.77% (as of 2026-12-25)
 EUR/GBP: 0.8370 d1 -0.01% w1 -0.22% m1 +0.04% ytd -4.04% (as of 2026-12-25)
-EUR/JPY: 172.84 d1 +0.09% w1 -0.26% m1 -1.04% ytd -5.92% (as of 2026-12-25)
+EUR/JPY: 172.80 d1 +0.07% w1 -0.28% m1 -1.06% ytd -5.94% (as of 2026-12-25)
 EUR/CHF: 0.9227 d1 -0.10% w1 -0.79% m1 +1.20% ytd -0.79% (as of 2026-12-25)
 GBP/JPY: 206.62 d1 +0.17% w1 +0.02% m1 -1.02% ytd -1.89% (as of 2026-12-25)
-GBP/CHF: 1.1036 d1 +0.03% w1 -0.46% m1 +1.27% ytd +3.51% (as of 2026-12-25)
-CHF/JPY: 187.72 d1 +0.42% w1 +0.76% m1 -1.99% ytd -4.96% (as of 2026-12-25)
+GBP/CHF: 1.1025 d1 -0.06% w1 -0.55% m1 +1.17% ytd +3.40% (as of 2026-12-25)
+CHF/JPY: 187.69 d1 +0.41% w1 +0.75% m1 -2.00% ytd -4.97% (as of 2026-12-25)
 Dollar index: 106.06 d1 -0.29% w1 +0.01% m1 +2.17% ytd +7.92% (as of 2026-12-24)
 
 ## COMMODITIES
@@ -116,7 +116,7 @@ SONIA Dec 28: 4.400 d -2.0 w +0.0
 
 ## CENTRAL BANKS (policy rates read automatically, date checked shown per bank; consensus only when a decision is upcoming this week)
 Fed: rate 4.00-4.25 (checked 2026-12-25); last move +25bp on 2026-12-09; next meeting 2027-01-27; consensus n/a; going in n/a; front implied 4.317 (Dec 26); peak implied 4.815 (Sep 27)
-ECB (deposit): rate 2.50 (checked 2026-12-25); last move -25bp, seen 2026-12-25; next meeting 2027-02-04; consensus n/a; going in n/a; front implied 3.105 (Mar 27); peak implied 3.245 (Sep 27)
+ECB (deposit): rate 2.75 (checked 2026-12-25); last move +25bp, seen 2026-12-25; next meeting 2027-02-04; consensus n/a; going in n/a; front implied 3.105 (Mar 27); peak implied 3.245 (Sep 27)
 BoE: rate 4.00 (checked 2026-12-25); last move hold 5-4 on 2026-12-17 (4 for +25bp); next meeting 2027-02-04; consensus n/a; going in n/a; front implied 4.1 (Dec 26); peak implied 4.585 (Sep 27)
 BoJ: rate 1.50 (checked 2026-12-25); last move +25bp, seen 2026-12-18; next meeting 2027-01-22; consensus n/a; going in n/a; front implied n/a (); peak implied n/a ()
 SNB: rate 0.00 (checked 2026-12-25); last move hold on 2026-12-10; next meeting 2027-03-18; consensus n/a; going in n/a; front implied n/a (); peak implied n/a ()
@@ -144,21 +144,21 @@ SNB: rate 0.00 (checked 2026-12-25); last move hold on 2026-12-10; next meeting 
 - Europe’s Inflation Dilemma: ECB Signals Possible Pause as Energy Costs Threaten Growth (EU Today, 2026-12-24T11:40) https://news.google.com/rss/articles/CBMickFVX3lxTE9XOFZKVHBNWXJ3c2JiYXZ4SjNPOFg5SWZYNC1xNmJna0pLd25ST3huTGRJazcwWDU3WFI4SGpSdHJSLVk1eUlxc0R3cnUwN0RuOXRUNW5qOUpFZWtIeUNEc3EzNFY4OUpub1pybXFiVFBlQQ?oc=5
 - ECB's Stournaras says a February pause in rate hikes is very likely (MLQ.ai, 2026-12-24T11:29) https://news.google.com/rss/articles/CBMikAFBVV95cUxOWUN0SDJIaF95cUJtUWlrdnRZQzV1d2FJSFpRT0otZFRaOUJYZ2NjandrYTR2THVSTWVDdnRNWEZmemloekZrZ1g4bkdSTXpQSlY3T2hocXJvTHJvbnQ5RHI3UF9nT3JNcUlzNW9BN2t1MTVMSnpoUFBwSXVwQWhsTEwzZFlqb3RubjBDbW5XN0c?oc=5
 - HIGHLIGHTS-Reuters interview with ECB policymaker Stournaras (Idaho Statesman, 2026-12-24T10:50) https://news.google.com/rss/articles/CBMihgFBVV95cUxPeVBWdUh1dXhhYk1ROTZkcTFRVzhpd2pqYWg4TVBOUmdZdHc5QjE3cGpNQ0Z3bk51bGZJMW1vWEZDYmJkVFFUNXoxZi0yQWwtUHNVUHZ0VnlHR3BLNVZaZmxNb0pfN0dmQ1IzWERxS3dGQ2NVcmctbHlMS2taN0NTcjV1aGJNdw?oc=5
-- ECB’s Schnabel: Services Prices, Wage Agreements Key to March Rate Decision (Forex Factory, 2026-12-24T10:47) https://news.google.com/rss/articles/CBMimgFBVV95cUxPTUE5YWFJcG9aak10dTBVcTlpbWhLd0h5QkpYaGJYanBYSjctVEdzWFA4U3FOOXRvVG1IR2lGbGtfd1luTzg4cVNOZkRzemdKR0hjN1hpVjUzTElIWDIwdm1HYXotVk9nY09hLW1zSE44U1dQQ2RSekJRTFJRMG5BNTlKVVl5OUZsdGgxckJvaWZncjg5bnFMYlFn0gGfAUFVX3lxTE9oZVhrNFJ5QlFwcHFfYnlEUDJEVm1STUVhX3B0Vnk0X25nZFphVXlPSEZUTG5PakY4V051VzdLU0UwdUF4SGxfQUFlSldJUlVYZEJ5cHpuZGNWdEE0RkNXMUxIbWoxVXR0d1JGQlZFd0NHSldsdzhRT1hlcm11T0JVR3VYa1lTbGQxbmNETzIwa0tCc05LX0tSQVRKdC0zMA?oc=5
+- Will the ECB pause rate hikes at its next meeting? Stournaras says it is likely (www.tmgm.com, 2026-12-24T10:12) https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRTN1b1I3V0otNWFQVkRUTTlVaHpnYjdsSkFzUU9tVV8xWVBaanV6RDk0NGZ6al9lYjItYWpSbDNOLU1XdzJHRlZVRlRvQnVNQy1rQUxSLTd1bjQ3Nk5CRjl2d1ZMLTkwQ0NzZnotM3ZncUJpM0hKc25CMGtNM2ZJcnNhUkpBZ0s2SVMxUk1fQ0xoN2JRclRScklTb2JEZEdzZmc0U2xHRXBFTThZUkhveGdNS1BxWWFYYm9uNG1kcjhjT1NWYm9QUHN2dXF3TUkz?oc=5
 
 ## HEADLINES: BOE OFFICIALS
 - Hawkish vs Dovish: How Markets React (IG, 2026-12-24T10:46) https://news.google.com/rss/articles/CBMiY0FVX3lxTE80VDVqMlhBMGRQV1UxTFViOGpDWlN2bFliYWFFWHp5ZkU1SHlaT3BYZjhoY0xkVFY1YnUwdWQ1VHp0S2ZGelVIejQxNHVXU21nTnJta0l0b0p6QlFaYVQzVXh5dw?oc=5
 
 ## HEADLINES: GEOPOLITICS
+- Miramar To Host Beyond Ai Summit 2027, Bringing Technology And Business Innovation To South Florida (Caribbean National Weekly, 2026-12-25T08:12) https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbVdpTFZOOEJKcnBFWVE0alFDSEFyVktsaVdWSG1HcXJpU3NnNERDeUl6ZjRsTzVZb0NTdW00VXIxR3NfNTNnSjJUVTFwWXZLWjZUTl9JS1JsejBVZVBIbktqcE9nXzl2X2xVXzJVVnM3bjBIWVFwamVjdlJ3SUFib2JHNDFGQXhQUHZPRXRWcG84MnJCeDJremRJdFVRdEFwSFMzdUlTdGZ0cWh0SXJ2QW8zVFFWNC0zU0lwckQtTXgyMk90cUg5V0F3bGR4NUNnT2tXYV9NWWhzaXJ0?oc=5
+- ‘Ruined by Baboons’: Ethiopians Grapple with Human-Wildlife Conflict (ASHARQ AL-AWSAT English, 2026-12-25T08:08) https://news.google.com/rss/articles/CBMivAFBVV95cUxNaTV5SWQzd0F0Z2wtdjVtNVk5UmxMSGh5SGxUb0xrSlZoeUludG5faFR3NThtNmpVaThxdUxQZDhYR0tZSXhoUlpnZzhuQnRCUnlTX2RDUTYxcWFpNENnZ2ZOd0lKNE1lbVNfWWZYYVNGTVlTeUtaaW82Z0l0cTdlMU1zd3B6R3NKX2MtR1NpZTlmVHlmcmtDRThqX2VNWmpubzVTMXdkR29OMldxWVJOTDlQVEMzUEdLZUVEcw?oc=5
+- EA on Pakistan TV: No, Russia Does Not Want A Ceasefire In Ukraine (EA WorldView, 2026-12-25T08:02) https://news.google.com/rss/articles/CBMie0FVX3lxTE9RMi1kMFhFd2oyVEpKc0FWVUZ2QzhKYjJEeldmSjMzcG1vX212dWJaanJ2WmJJME1pcGthcFhLeTFIWGZteFUwSkVJX3FnUlRnVGtuOVZFd3hJdGg0NmlxaWd5VHpCUnpZWFFfbk5qYkNUNG9LSGE1TUZUSQ?oc=5
 - Putin says Christmas ceasefire with Ukraine generally observed (Yeni Safak English, 2026-12-25T07:56) https://news.google.com/rss/articles/CBMiowFBVV95cUxPN2JYWllHVW5fUE0yWDRzQ0VoU1p0RXp2cDhaTVdrMTJtWnZoX2plNy04bHdrUXdRQnlrMHJQVUZTclZzek9XUFNyVTJpTUJzeWtJcFgtWjhwT0VoZU5Cb1VYalpTQ2VKZXVkajhHSC04ZWRINWJLdWFaVlB5U01zd1AyVTRheXYyRVNILUxQcmVPQnM3OHNKTjVfRXRubzVUT2xj?oc=5
 - Four injured in strikes on Ukraine's Zaporizhzhia despite ceasefire (TVP World, 2026-12-25T07:41) https://news.google.com/rss/articles/CBMingFBVV95cUxNXzlzWEVtR0d3MVhhbTNvVk9hRFhiYlNWTnR6SEVmWHdHVkJaNktpekRtZUhnVUc2RDVMUWxOc2l1SEtlRVZKcUZ0cHFiUDlsblQxRUI4YndDRldkY19STFE3M3RMSlhaVGZfOEUxMlFON1RuSmxUVnI5OFM0cFlGS0RQX3BrVDhLY1JQSm0zS0stZ21hM2hYeTdpck5ZZw?oc=5
 - Ukrainians from frontline Donetsk region seize the opportunity of ceasefire to evacuate (EUalive, 2026-12-25T07:34) https://news.google.com/rss/articles/CBMirAFBVV95cUxPMktuLXI1SmozNFpEbmItOTJJbDBDOUZzSUFFR2xwM0tkd2phOC1PeU1zTC1lMWUyTnJVakNoS3hOUGltREUwT1FicmRSSFpmdGJNb191RWxRb2g1bU5nMFJSakJtWHBoX21lYjJiMU4wSURpY0xoTEJKSHRiYnhianNad0t4LTZSSXJoejVic3VNNm5ZNzZMRjJselVXMldjTUNJZXR1TnFBeVdQ?oc=5
 - Russia launches blitz on Ukraine before ceasefire, insists it is winning (Al Jazeera, 2026-12-25T07:30) https://news.google.com/rss/articles/CBMiswFBVV95cUxPUF9iSGFNLWNNR1Yxei14QV9BOURORkU1VEVNczNldFBlUUk0aS1iZC05d2U1UkFfMlNTTzE0NTRLeUlTbWFFaWRkNV9CUzJWY1d4bEZWM05fTnVhcE83UERKMXdCR1ZaVlhrT3lkeHkxbUtRczBxQ2t4NHdZRUpmeVI2R3ZnRll3RGdvZEpxa0JZcmhHOW9FUzNRMmljUTdqQ2xSNWhTelgxUG1zQjBwYVRyUdIBuAFBVV95cUxPUmROUzhmRjBHd0pSa3lid2xHd29jb3kyRTlQcE9tSTVMdVR5cXl2QjJiWTZBTXQxdGNJWm02YV9OdXhqanQxZHN2RVM5cGRFaFlpWXJfcXRNdjF0OHZVcUdELVczekZ6S1gwNEwtclpFbVh0QjdvV08zOWItWFU3VjhRc0syMVBZLTM0YkJqREJWRnlIUXZxMlppUUpCMXhoZ1VrZTNZRmNKQWhqR0wwUU5YZkZ4aUtz?oc=5
+- FL: TRUMP UKRAINE RUSSIA CEASEFIRE (Houston Style Magazine, 2026-12-25T07:19) https://news.google.com/rss/articles/CBMigwFBVV95cUxNbG1VaUFYeFNYeHQzVnR5b0l1Z05LZE9xQWwzQ2VZSklNZHdEcldNZjNZYlhweklNaFZ5TEc5Yk1FdjNCTnRXUnZlaVRvSUdORkhpaXV0dHBmQVZmQVBrNk5RUHpGSXVqd0c0SEVkQ0tkTUZtbzAtdnZrQVI5Q3cxWXFZSQ?oc=5
 - Ukraine War, Day 1,765: Zelensky — Ceasefire Largely Holds But Some Russian Violations (EA WorldView, 2026-12-25T07:17) https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZdGFuMWhlZUZuSGtlQXFoS3JRNWo1TV9ad09zTHU1UFRFS1pITnZCclJXazhXSGJlNkVCamJFLTJFWjRRVXdUV1dhREh4YnlEdm1ZWncwOFNUTEFSQmhEbXUzellZWmpQZmR4NFVzN1NFSkFNLVcxXzBn?oc=5
-- Russia expands entry ban list in response to EU sanctions (chinadailyhk, 2026-12-25T07:13) https://news.google.com/rss/articles/CBMiWEFVX3lxTE54b19leXU4a1RGaUItbl9jVENjck42LVRzcFJ3dHBTNFlWT2FGdHNuc21PbXAxaHdMZTNJaVQxY2RWQm5qNUloXzg4NVlPQ1pLQjlXUER1VGc?oc=5
-- Pope Leo speaks with Zelensky and expresses hope for a lasting ceasefire (Vatican News, 2026-12-25T06:51) https://news.google.com/rss/articles/CBMitgFBVV95cUxQM3lIWkstdElXOTFGUEtxdEtDXzJVZlJINmRYWlYxbkpJZ0xESjk1RDRzTmtJaTNsZjBOZWtyZnp0WHg1N0lYdWRSb19vN3BlYjlnM1pkaF9Md1ZtV1pVdHBZWmg1VDd2S2NyWjB2bWRTV1JHR0JCdVJOME5pbDMtUEpQMFhXNERWYzlCcW41bzRIemhla1h4bWZ0YzhBamRWRUdDQ0RHcHpwQmhmTlczQUVzYUo3dw?oc=5
-- Russia and Ukraine trade Christmas ceasefire violation claims (Euronews.com, 2026-12-25T06:51) https://news.google.com/rss/articles/CBMixAFBVV95cUxNV3AzTktGOFo4eVdOa2V1Z0tFVlVmeHYyMFBsTGd2YzRnR2ZDY2VfekFnT0lUNGE2eW11ckZ0T1VyY0s0QzhLeXBCZ0Vwd29zenF4QkptbGVZZVpDUExvNTdQUXoxQzhteWI1Si1JRHd4TXFCcFBNWS03U1hnem9WWEVUR1AxOGJkRkxpcFR1WFJJQVByNW9iX05GQzRXc2hKT0xIMTVLbFR6RXVySjJmcFZpcURkeEhsQUdabVVyYlN2YklL?oc=5
-- Russia and Ukraine accuse each other of violating Christmas ceasefire (TelegraphHerald.com, 2026-12-25T06:30) https://news.google.com/rss/articles/CBMinwFBVV95cUxPTlo2U2V5OWxPUk9XSHIzcVJEaWhDS0ZrYTVYQTBLbTJVWEFkTDZtd3V6S0YtLW1DdVpGZ0FvbW1xSWdqcTg3bHJuZzF2T2p6Y2dGS3pmR1IzVUdxbXBpdl83cjlycXBXN0psb2JIRXA0ckltQ09WUElJMlp2a0xpMTV5cnBxNktFSUtCekdscnFLSnVwOTJPWE9nWDRIYXM?oc=5
 
 ## HEADLINES: WORLD
 - Pope Leo speaks with Zelensky and expresses hope for a lasting ceasefire (Vatican News, 2026-12-25T06:51) https://news.google.com/rss/articles/CBMitgFBVV95cUxQM3lIWkstdElXOTFGUEtxdEtDXzJVZlJINmRYWlYxbkpJZ0xESjk1RDRzTmtJaTNsZjBOZWtyZnp0WHg1N0lYdWRSb19vN3BlYjlnM1pkaF9Md1ZtV1pVdHBZWmg1VDd2S2NyWjB2bWRTV1JHR0JCdVJOME5pbDMtUEpQMFhXNERWYzlCcW41bzRIemhla1h4bWZ0YzhBamRWRUdDQ0RHcHpwQmhmTlczQUVzYUo3dw?oc=5
