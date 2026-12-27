@@ -1,4 +1,4 @@
-MARKET DIGEST generated 2026-12-27T09:28:29+00:00 (UTC). Delayed public quotes. d1/w1/m1/ytd are % changes; yields in %, changes in bp.
+MARKET DIGEST generated 2026-12-27T09:43:04+00:00 (UTC). Delayed public quotes. d1/w1/m1/ytd are % changes; yields in %, changes in bp.
 
 ## EQUITY INDICES
 S&P 500 [US]: 7,431 d1 +0.71% w1 +3.26% m1 +3.19% ytd +8.55% (as of 2026-12-24)
@@ -17,7 +17,6 @@ IBEX 35 [Europe]: 19,532 d1 +0.35% w1 +3.68% m1 +4.81% ytd +12.85% (as of 2026-1
 Nikkei 225 [Asia]: 60,245 d1 -0.61% w1 -0.39% m1 +4.78% ytd +19.68% (as of 2026-12-25)
 KOSPI [Asia]: 5,246 d1 +0.44% w1 +1.80% m1 +11.69% ytd +24.49% (as of 2026-12-24)
 Hang Seng [Asia]: 22,697 d1 +0.46% w1 +3.77% m1 +3.33% ytd -11.44% (as of 2026-12-24)
-Shanghai Comp [Asia]: 3,558 d1 -0.73% w1 -1.71% m1 +2.33% ytd -10.36% (as of 2026-12-25)
 Nifty 50 [Asia]: 25,280 d1 -0.96% w1 -1.48% m1 -2.09% ytd -3.25% (as of 2026-12-24)
 ASX 200 [Asia]: 9,027 d1 +0.65% w1 +3.47% m1 +3.85% ytd +3.59% (as of 2026-12-24)
 TSX [Americas]: 35,460 d1 +0.53% w1 +2.69% m1 +3.75% ytd +11.82% (as of 2026-12-24)
@@ -34,7 +33,7 @@ GBP/USD: 1.2796 d1 +0.36% w1 +0.03% m1 -2.41% ytd -4.98% (as of 2026-12-27)
 USD/CHF: 0.8654 d1 +0.07% w1 -0.83% m1 +3.55% ytd +9.31% (as of 2026-12-24)
 EUR/GBP: 0.8371 d1 +0.09% w1 +0.09% m1 +0.13% ytd -4.03% (as of 2026-12-24)
 EUR/JPY: 172.69 d1 -0.15% w1 -0.20% m1 -1.08% ytd -6.01% (as of 2026-12-24)
-EUR/CHF: 0.9236 d1 -0.21% w1 -0.81% m1 +0.82% ytd -0.69% (as of 2026-12-24)
+EUR/CHF: 0.9244 d1 +0.17% w1 -0.54% m1 +1.39% ytd -0.69% (as of 2026-12-27 (TradingView))
 GBP/JPY: 206.27 d1 -0.25% w1 -0.30% m1 -1.22% ytd -2.06% (as of 2026-12-24)
 GBP/CHF: 1.1044 d1 +0.11% w1 -0.39% m1 +1.35% ytd +3.58% (as of 2026-12-27)
 CHF/JPY: 186.93 d1 +0.05% w1 +0.61% m1 -1.89% ytd -5.36% (as of 2026-12-24)
@@ -143,15 +142,15 @@ SNB: rate 0.00 (checked 2026-12-27); last move hold on 2026-12-10; next meeting 
 - Bank of England Decision 4 February 2027: 1 Vote From 4.25% (Admirals, 2026-12-25T11:42) https://news.google.com/rss/articles/CBMilAFBVV95cUxOM1VnQVIyc01lMGs4R2NETEhFVm1zckp2Qk9RNWxLd3ZTclVDVU9DTEd2TFdxV0x4RGhqMTZBQVZLQUtHOTZaVXdxTVdKWUJsWHJpb0lWS1RWUzlSalUxZnZvNHF1Q3RfQkZ2YjVpYllrRU94amdZSEFYbld5RWNsdnRBTXZPNjBxcC1WcHNzN1d3UWpl?oc=5
 
 ## HEADLINES: GEOPOLITICS
-- Israeli fire kills 3 more Palestinian in Gaza amid renewed ceasefire violations (Anadolu Ajansı, 2026-12-27T09:27) https://news.google.com/rss/articles/CBMivAFBVV95cUxOamc1VHNyUDJEdUwtX2ZqaE11TkdGdnREbWllbHVpTUkxdDQ0blVuZWhDLWdxUV9vZnBxOFhvRk13My0zTExPejBzS1JNRmZtZ0Q0VHhtaE0zbXllYlVjRGtCR0VzanBQZXR1YWw2S0Ztb0hhbHhiR3k3MS1BTEcxWEhWX0lfM2VRbU80MkVwVWNnenEwdEt0dFZISTVZaXRxWWVJa0pOdUpIMVBYLW5XOFh1RWFJcThzUXZ0Nw?oc=5
+- Israeli fire kills 3 more Palestinian in Gaza amid renewed ceasefire violations (Anadolu Ajansı, 2026-12-27T09:26) https://news.google.com/rss/articles/CBMivgFBVV95cUxNQjN3VGVKLWlKT0dKa2Vfa3BuXzNhZ3gwc1RGUXhzWUk1SEJPNVpoTEo3dUFtM1NVNjRwU3Y5Qmt5OHZsVlFyeFpIeDBzWUJYT29lbEk0a2JzR2lockFTR1VqZUhNWXRTWjVQblhIM2M4TlA4azkzT0F2cGJaZUE4NGZzNmcxaThpUGtHc1dNdFVOQVR4ZnB2NXlBVnZWdzJhNDdnNnBHdGhZQktWdnJacDVaeTh2WmhRV1Ftc1Jn?oc=5
 - EU Commends One-Year Ceasefire, Calls for Political Will for Lasting Peace (Cambodianess, 2026-12-27T09:20) https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ2tlUUp5YmJ3SkxyWVdQR0VoQ1MwOElWVUJmTzdqaHEyOXlkRDd0cUNmTzRvMXpacWMyYTd6YUJZQkdLWFp3SVdxRi1Ec19SVFNmWFVGN1M5bmJsc2xlbkhTQmtKMzZqU3RndGxLOGNaeW1CRDdpeFN1Z3VROE1kSk1IelB0NWI5YnFsX2s5YVUtMVE0aDdhb1o3ZEdmLTNsbU9OaXRzODAwUQ?oc=5
 - The refugees paying their own way to escape bloody conflict: ‘This is not charity, this is business’ (The Independent, 2026-12-27T08:55) https://news.google.com/rss/articles/CBMimAFBVV95cUxNY01QQUxYWEJpS2NDTm9TZlBmUHVzVEd2MFpaLUEwdUZKdk05NDRsVmZwVEZXdm1wbUJKdGZDYlV2MUZfcXFhcjJEN1gybEhBM19pRnlYUjZ0Qm9TdUF5eGhhQmUwbXowcF85N1BBYzRENzY0SkgyYjhYQ0ZKVGd2cEFpdnhaYUhlWDJ5OHZNeGZfZVdraDJIVw?oc=5
+- THE DALAI LAMA REINCARNATION THAT WILL CHANGE GEOPOLITICS | The Sunday Guardian - newspaper (Magzter, 2026-12-27T08:49) https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUkZVVU5MOER1TGlKaU0wTEFab3Nvb1FyeThGVFhNNGxDM1ZYeDlhcERDa21Oa3ZpVDdockY0enc2MnVSekdYbUZTVC1FWm5hUlNkOHp1LWYwZXRPdVRsRUJkb2xKVkp6Umw4RUFnSGFrZEZkRXc3WnFJZklzYS1LMVpPSEt4NXBqWk41MC1sU0Z5QWRmRXdmaXJwbmoxMXI2NUxHNzIzZXFRYnBBSXZDeW56ZjFQbDNVR3Bz?oc=5
 - Is the Israel-Hezbollah ceasefire over after the strike near Beirut? Not formally, but it is under strain (Nacionale, 2026-12-27T08:47) https://news.google.com/rss/articles/CBMitgFBVV95cUxPU2d3blZUR1p2a05qMms5ejBMcmlCY0tYdXk4dG9xNGJFaVpmTkk5UnlqMTBlelcxS3oxTTFPQ1d4b2VWSE1sSTZKd1gzLXRwNkV6aGZzdTZZY0FneTYzU2xwMDRpMVVnLU5hT0c2MHFNSkl0YW5ZSmRMNDZrM202Z2JhT25SUWhDa004aTA2bGxjMmExd3dBblRBbHZYM1FxbkM1TkZaU1BjOE8yNmtzbDQyS3hqUQ?oc=5
 - Ukraine is not a frozen conflict. It risks becoming a vision of our future (The Telegraph, 2026-12-27T08:00) https://news.google.com/rss/articles/CBMiowFBVV95cUxPWFlicVpKSUFERGRfRWJ0UWYtZlNST1dIVll6d0VoNFJpc0JOTTdkdURzZ25lWVpJcUEtUXJpQWZ1ZGhiTlJ1Wms1alJERGxNN3dYM291R1I4Q01ITzhGd2ljM0RPanBIVU9pVDVvUGlJa0pMYUNvODVqZ1c3TUpLMF9lSDNzdktZTUhyOW5GZG5ZVHZhRVNza0Fqa2ZxTlktU09J?oc=5
 - Ukraine war briefing: Zelenskyy warns Russia planning ‘massive’ attacks before next ceasefire (The Guardian, 2026-12-27T07:59) https://news.google.com/rss/articles/CBMitAFBVV95cUxOVkNLM2pjNW82cXc0Y3BvUHo4TlpWbEpHUi1ZVFNwV1FleVB5VU9mSnppUGU1UnNwbWxPNE5XNS00QXFnY2JpUTVjZHBMWUdfWUhKVWN2dzBxYm12eDZrZmh6akFtM3FGaHh4b051S3h6Q251OU9yMmtaLXZXaGR5bGowU3R3c3ZjbVdWUTRiVTRSUmFMWk5Wbk5zeE0zSFNJbGVKVmtNaVl5VjZzRnprOVZ5eG4?oc=5
 - [Maeil Business Forum] Ukraine's Black Soil and Russia's Matryoshka of Expanding Conflict (매일경제, 2026-12-27T07:52) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9McUVUdi0xbkdic05GM19JSkFra0NoYkgzOGJ6OTZxajhIYndUZHZiTHlUazBZS1RqVEI1SS1tNXdpRFpHTjYwWWRKVDZobkQxTk5qX0JB?oc=5
 - Ukraine War, Day 1,767: Zelensky Warns of Russia's "Massive Attack" Before New Year's Ceasefire (EA WorldView, 2026-12-27T07:27) https://news.google.com/rss/articles/CBMisgFBVV95cUxNbkNBMktwMXQyQTA5aXlsLXREMy00MExTN1dicHhZTnhtVTBramNzcjdadnZVZGNjdW84SGE3TVpMRnMwZGU2ZnFOcnZzMG5na1hwbng2MXFLRUVtdXl2WWZmUmpHdldJSUJ6clZpVktBNndIT3FDOXhlM1NoZU5qNW9WRk9NV3YwaXFqUk5CelJOdy1BOG1DZUFaVlhFc09HXzAtaU82YjAwYkRKWjJ3cHBR?oc=5
-- From armed conflict to unarmed struggle (Nepali Times, 2026-12-27T07:25) https://news.google.com/rss/articles/CBMicEFVX3lxTE5NWG1lQlM5dUttMVN2NE9VZWFrcS1JNGY0TUo4Z21DSk9jVDlaamhucHdIRDE2Q09JN2d0UWN3cE95YWNyeTlCTmtKUmpKT3dsQjdoMnE5THZURTVlb3lqeXRkZjNqQy1xRlhFRFM5alA?oc=5
 
 ## HEADLINES: WORLD
 - Putin Busted Trying to Shield Secret Sons With Fake Identities (The Daily Beast, 2026-12-27T08:57) https://news.google.com/rss/articles/CBMilwFBVV95cUxNUFc0d0pvdkswODBmZHQzTHpKWXlZeDU0aGFrTHhiLUlfR0lSNmVnZ3RGUXdXZWp3VnZjRkxsTHZrREVwLUR0aTdvYUdTYVZSVjFERGJfWUpBOVVya1g0WU1LTU1tdnlhU1ZuRjRic2NHMUxXWmNvQmwtVUhuMk4xUHhsREkzd0FiWU40QUtiYlByeTNscUdj?oc=5
@@ -169,8 +168,8 @@ SNB: rate 0.00 (checked 2026-12-27); last move hold on 2026-12-10; next meeting 
 - What really happens if you pay the minimums on your credit cards (The Washington Post, 2026-12-27T06:24) https://news.google.com/rss/articles/CBMirgFBVV95cUxPd0VqU1F6WV9BZzNmM0xpNm9zWWthMHJzN3hkSGVQLW5iSEJMbHZfNThBaXptLWtmTWsyamVfZldfOVJ5UEVSQ0phcjBKNmxjUUhqTnN3ZFNMWDB0am9vaDJ1OFA3Uk9VS1d3MThJX3lTSGhPSFlkaVVhajctWUs3ZHRzSmUtb2tScEtDY01HVUVhUzdGZFdxSUpSUjhObnJFVHBlRnp2S1UwXy0xY3c?oc=5
 - In Shenzhen’s Electronics Bazaar, a Chinese Dream and a U.S. Headache (The New York Times, 2026-12-27T05:01) https://news.google.com/rss/articles/CBMihAFBVV95cUxQdVI0Ykw1NVYtSHZGWXZUT2F6MnhUb0lJWjN4ZXcyRDlEZldGeG1IOXhZZW9TZ19pSVhFSzdUaGhqbkRqTjl5NzRpekVSd0RNa0tCcjFXVktvZ1dZemVfY1JsalhYNlktWXpFQVNkY1R3dFNzQ2w0MVJqSFFfY0JnY2xGaUU?oc=5
 - A CIA Operative and FBI Agent Says This $5 Safety Device Is a Non-negotiable Essential for Hotel Stays (Travel + Leisure, 2026-12-27T04:00) https://news.google.com/rss/articles/CBMilwFBVV95cUxNbkNQN0tDYWNpdWhzVUdELS03TlFlc1RmbGk4MzRFZEZjdkZTV2ZsOEhQYWowZl9ZeWg0ZG12aEdKWFhncjhiN2lmcVIxd09CSEZUZ1lveEZNZnNyZ0I2c3ZmS21PSWc2Y3ZEX2V3ZXZwWm8zRkhJcDdLOXM5UTFOY3l1WmR0aklSQ2J0dWt3U2V2dEFUVkhZ?oc=5
-- Hackers exploit Coinbase platform bug to steal 'small amount' of corporate cash, exchange says (Fox Business, 2026-12-27T03:35) https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVnZHdWdlNEtmNlRFV1ZqdzRqcFRYS0FfajB5UGk0bjBTQkdOVTRqX0tOaXhleE1iVlJoaHJieDNUdlkxS19NU3YtVDNOYkg2MHFQQVJ5aU9nejhHZzlSQ3NtekdFQW1FLXZHTXdOYk4tZTlnWUdYSmtXV3VVSzUxRGRlZXdybG1OR1RmSTYxSXhRQURmYXVRbUVQSEQ5cEVfQTk1M01YbUF0UVV0NktvMW8tTnJndVNtTS1nQ0d6RXdld9IBxwFBVV95cUxQazRhdXk1MzRzMndlalBRcFpfUjNfR1lVNl9RRFctQV9mc1g3X3h6SjdrclZWekpiN0pOWTdvNlUyQTBIMm8zV052b2lITWRlLVZTeXUxRXplRUh6R2lxQ0R2b0dvRGtiQ2lLdHhaX240czBwWHBCOVdtTUJfazllWi1QaHJPQ1hSQWZldUxJdWZOTmFfZjRRbzZTeXZ5c2lXYXhqalU5NW95NWY0VEZEc2R5akFJUjlLY3BpeThwR3d5MUJ6LVV3?oc=5
 - China Payment Accounts Hit in Christmas Eve Cyberattacks: Caixin (Bloomberg.com, 2026-12-27T02:53) https://news.google.com/rss/articles/CBMitAFBVV95cUxQNGtMTlNSQ1lUOGcxRzV1YVhFLXJhMlVHNTdzeGtYZ3hSVGpWbU95SC1KTTY0Mm0ybjQzcDlVbHVYOHgyTDJ4Vm5PRTdlcVEwYkR0aWEzUmlDUHlFMVYxZ2gtU3NQVDhmZDhSaXRGcDJQSnNuQ3NnX2VWZ2Q1OTNHdjI1WDVIRGxIQ2JMSi1DVlVDV1NFUFRIMEQ1ZVhzSXBFbEhUTl9wQ2kzbTdITmw4U0IxNUI?oc=5
+- Musk says SpaceX will transfer two shares to claimed US child accounts (Reuters, 2026-12-27T02:29) https://news.google.com/rss/articles/CBMixAFBVV95cUxOVGZjZzRNbkh2QlVtQTVEX0NlNHBRUGk0VENmRlFnNGxkX3ZHMndVSnNudnFPME9hRzBrNF9vUnBKOXFleGVtMm1jSEJZUWJydHFTX3lfdDRKa2VaM0paY2Nhc01EQUNQTDVIUEl0cWlxUDJlM0wzRjhiR0lXeFYydDQ2bmFHUE5uZHNlRGNBMHJQb1FtR0xYT0ZLY3lIQ2w5STVSbDFZTkd3SUtKd3VQTlRSQklkTjlhb1FqTWNQLXV3cUxz?oc=5
 - Netflix subscribers face a surprising $216 question (TheStreet, 2026-12-27T01:17) https://news.google.com/rss/articles/CBMijwFBVV95cUxNRVdmeHRyVXZhNGliTk5maVA1N0xZZ2dIeVRsWURFbVRaTllIOXBqYXpyRFc0V3NvZlJBcmtJUFZra25FMXlvU2RjWVhiaHFFRFZtRFl5eWpBQ283ajFlLTBwRUdBTmczdmRQRWJ0eHBUMDJlc2pPRy1vdFNuSmg4YTVyUlNZdEVBSXdJRjBZQQ?oc=5
 - Second storm knocks out power across western Washington as crews restore earlier damage (KOMO, 2026-12-27T00:52) https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYUtQWEZsYmR3cWpCdl9VWlBNRUxINmsxQVNfTG9lMnM5VE5XbEEyTEN0anRDWksxazFUQnlJNFYtenlLWV9XUWpkci1yZ2ZsZjFWT3BtLWF4d2I0UXFjR1BKd2d0TDk4NmExZ3c1R3hZZjZHMmlZWFN2UWhLeGVIWHc4ejFITnc4aWlCM1lGdkhGeWVaVUVBX21VQTZpZEJJVXRySXZuWjdUbFRmQ096aWJyY3FzTG5pQlBv?oc=5
 - SK Hynix starts HBM4E chip production as Samsung rivalry intensifies (Reuters, 2026-12-27T00:42) https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5
@@ -197,4 +196,4 @@ Roche (ROP.SW, Europe largest): 410.40 d1 +1.41% w1 +5.61% | Roche (SWX:ROP) Sto
 TotalEnergies (TTE.PA): ex-dividend 2026-12-31
 
 ## DATA GAPS IN THIS RUN
-none
+Tickers without a price: 000001.SS
