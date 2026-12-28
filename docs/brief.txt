@@ -1,19 +1,19 @@
-MARKET DIGEST generated 2026-12-28T16:12:33+00:00 (UTC). Delayed public quotes. d1/w1/m1/ytd are % changes; yields in %, changes in bp.
+MARKET DIGEST generated 2026-12-28T16:27:20+00:00 (UTC). Delayed public quotes. d1/w1/m1/ytd are % changes; yields in %, changes in bp.
 
 ## EQUITY INDICES
-S&P 500 [US]: 7,392 d1 -0.53% w1 +1.24% m1 +2.91% ytd +7.98% (as of 2026-12-28)
-Nasdaq 100 [US]: 27,741 d1 -0.94% w1 -0.31% m1 +6.50% ytd +9.87% (as of 2026-12-28)
-Dow Jones [US]: 50,435 d1 -0.21% w1 +1.74% m1 +0.50% ytd +4.93% (as of 2026-12-28)
-Russell 2000 [US]: 2,696 d1 -0.21% w1 +0.31% m1 -0.31% ytd +8.61% (as of 2026-12-28)
-VIX [US]: 16.3500 d1 +10.32% w1 -5.98% m1 -38.99% ytd +9.36% (as of 2026-12-28)
-Euro Stoxx 50 [Europe]: 6,286 d1 +0.71% w1 +3.88% m1 +6.64% ytd +8.45% (as of 2026-12-28)
-STOXX 600 [Europe]: 661.45 d1 +0.67% w1 +3.91% m1 +5.66% ytd +11.58% (as of 2026-12-28)
-DAX [Europe]: 26,464 d1 +0.60% w1 +5.12% m1 +7.13% ytd +8.06% (as of 2026-12-28)
-CAC 40 [Europe]: 8,399 d1 +0.20% w1 +3.00% m1 +3.58% ytd +3.06% (as of 2026-12-28)
+S&P 500 [US]: 7,393 d1 -0.51% w1 +1.26% m1 +2.93% ytd +8.00% (as of 2026-12-28)
+Nasdaq 100 [US]: 27,744 d1 -0.93% w1 -0.30% m1 +6.52% ytd +9.88% (as of 2026-12-28)
+Dow Jones [US]: 50,456 d1 -0.16% w1 +1.78% m1 +0.54% ytd +4.98% (as of 2026-12-28)
+Russell 2000 [US]: 2,691 d1 -0.40% w1 +0.13% m1 -0.49% ytd +8.41% (as of 2026-12-28)
+VIX [US]: 16.3100 d1 +10.05% w1 -6.21% m1 -39.14% ytd +9.10% (as of 2026-12-28)
+Euro Stoxx 50 [Europe]: 6,285 d1 +0.70% w1 +3.86% m1 +6.63% ytd +8.43% (as of 2026-12-28)
+STOXX 600 [Europe]: 661.30 d1 +0.64% w1 +3.89% m1 +5.63% ytd +11.56% (as of 2026-12-28)
+DAX [Europe]: 26,459 d1 +0.58% w1 +5.10% m1 +7.11% ytd +8.04% (as of 2026-12-28)
+CAC 40 [Europe]: 8,397 d1 +0.18% w1 +2.98% m1 +3.56% ytd +3.04% (as of 2026-12-28)
 FTSE 100 [Europe]: 10,938 d1 +0.28% w1 +3.22% m1 +4.90% ytd +10.14% (as of 2026-12-24)
-FTSE MIB [Europe]: 51,402 d1 +0.41% w1 +4.38% m1 +8.79% ytd +14.37% (as of 2026-12-28)
-SMI [Europe]: 15,185 d1 +0.62% w1 +3.52% m1 +3.54% ytd +14.45% (as of 2026-12-28)
-IBEX 35 [Europe]: 19,543 d1 +0.06% w1 +2.84% m1 +2.55% ytd +12.92% (as of 2026-12-28)
+FTSE MIB [Europe]: 51,379 d1 +0.36% w1 +4.34% m1 +8.74% ytd +14.31% (as of 2026-12-28)
+SMI [Europe]: 15,180 d1 +0.59% w1 +3.49% m1 +3.52% ytd +14.42% (as of 2026-12-28)
+IBEX 35 [Europe]: 19,536 d1 +0.02% w1 +2.80% m1 +2.51% ytd +12.88% (as of 2026-12-28)
 Nikkei 225 [Asia]: 60,245 d1 -0.61% w1 -0.39% m1 +4.78% ytd +19.68% (as of 2026-12-25)
 KOSPI [Asia]: 5,246 d1 +0.44% w1 +1.80% m1 +11.69% ytd +24.49% (as of 2026-12-24)
 Hang Seng [Asia]: 22,697 d1 +0.46% w1 +3.77% m1 +3.33% ytd -11.44% (as of 2026-12-24)
@@ -21,89 +21,89 @@ Shanghai Comp [Asia]: 3,558 d1 -0.73% w1 -1.71% m1 +2.33% ytd -10.36% (as of 202
 Nifty 50 [Asia]: 25,391 d1 +0.44% w1 -1.31% m1 -1.91% ytd -2.83% (as of 2026-12-28)
 ASX 200 [Asia]: 9,027 d1 +0.65% w1 +3.47% m1 +3.85% ytd +3.59% (as of 2026-12-24)
 TSX [Americas]: 35,460 d1 +0.53% w1 +2.69% m1 +3.75% ytd +11.82% (as of 2026-12-24)
-Bovespa [Americas]: 166,081 d1 -0.54% w1 +0.64% m1 -0.36% ytd +3.08% (as of 2026-12-28)
-S&P 500 fut [Futures]: 7,452 d1 -0.56% w1 +3.29% m1 +3.57% ytd +8.12% (as of 2026-12-28)
-Nasdaq 100 fut [Futures]: 28,021 d1 -0.89% w1 +2.38% m1 +7.36% ytd +10.07% (as of 2026-12-28)
-Dow fut [Futures]: 50,763 d1 -0.23% w1 +2.50% m1 +1.07% ytd +5.02% (as of 2026-12-28)
-Russell 2000 fut [Futures]: 2,712 d1 -0.26% w1 +2.31% m1 +0.23% ytd +8.58% (as of 2026-12-28)
+Bovespa [Americas]: 166,238 d1 -0.45% w1 +0.73% m1 -0.27% ytd +3.17% (as of 2026-12-28)
+S&P 500 fut [Futures]: 7,456 d1 -0.51% w1 +3.34% m1 +3.62% ytd +8.18% (as of 2026-12-28)
+Nasdaq 100 fut [Futures]: 28,014 d1 -0.92% w1 +2.35% m1 +7.33% ytd +10.04% (as of 2026-12-28)
+Dow fut [Futures]: 50,818 d1 -0.12% w1 +2.61% m1 +1.17% ytd +5.13% (as of 2026-12-28)
+Russell 2000 fut [Futures]: 2,711 d1 -0.32% w1 +2.25% m1 +0.17% ytd +8.52% (as of 2026-12-28)
 
 ## FX
-EUR/USD: 1.0672 d1 -0.02% w1 -0.54% m1 -2.71% ytd -9.15% (as of 2026-12-28)
-USD/JPY: 162.60 d1 +0.49% w1 +0.68% m1 +2.13% ytd +3.96% (as of 2026-12-28)
-GBP/USD: 1.2769 d1 +0.15% w1 -0.18% m1 -2.62% ytd -5.18% (as of 2026-12-28)
-USD/CHF: 0.8646 d1 -0.10% w1 -0.25% m1 +4.01% ytd +9.20% (as of 2026-12-28)
-EUR/GBP: 0.8356 d1 -0.17% w1 -0.38% m1 -0.12% ytd -4.20% (as of 2026-12-28)
-EUR/JPY: 173.49 d1 +0.47% w1 +0.12% m1 -0.66% ytd -5.57% (as of 2026-12-28)
-EUR/CHF: 0.9225 d1 -0.12% w1 -0.81% m1 +1.17% ytd -0.81% (as of 2026-12-28)
-GBP/JPY: 207.61 d1 +0.65% w1 +0.50% m1 -0.54% ytd -1.42% (as of 2026-12-28)
-GBP/CHF: 1.1039 d1 +0.06% w1 -0.43% m1 +1.30% ytd +3.54% (as of 2026-12-28)
-CHF/JPY: 188.04 d1 +0.59% w1 +0.93% m1 -1.82% ytd -4.80% (as of 2026-12-28)
+EUR/USD: 1.0676 d1 +0.01% w1 -0.51% m1 -2.68% ytd -9.12% (as of 2026-12-28)
+USD/JPY: 162.59 d1 +0.48% w1 +0.68% m1 +2.12% ytd +3.95% (as of 2026-12-28)
+GBP/USD: 1.2770 d1 +0.15% w1 -0.17% m1 -2.62% ytd -5.18% (as of 2026-12-28)
+USD/CHF: 0.8644 d1 -0.12% w1 -0.27% m1 +3.99% ytd +9.18% (as of 2026-12-28)
+EUR/GBP: 0.8358 d1 -0.15% w1 -0.36% m1 -0.10% ytd -4.17% (as of 2026-12-28)
+EUR/JPY: 173.53 d1 +0.49% w1 +0.14% m1 -0.65% ytd -5.55% (as of 2026-12-28)
+EUR/CHF: 0.9226 d1 -0.12% w1 -0.81% m1 +1.18% ytd -0.81% (as of 2026-12-28)
+GBP/JPY: 207.60 d1 +0.65% w1 +0.50% m1 -0.55% ytd -1.43% (as of 2026-12-28)
+GBP/CHF: 1.1037 d1 +0.04% w1 -0.45% m1 +1.28% ytd +3.51% (as of 2026-12-28)
+CHF/JPY: 188.07 d1 +0.61% w1 +0.95% m1 -1.80% ytd -4.78% (as of 2026-12-28)
 Dollar index: 106.39 d1 +0.31% w1 +0.09% m1 +2.62% ytd +8.25% (as of 2026-12-28)
 
 ## COMMODITIES
-Gold: 3,610 d1 -1.02% w1 -1.86% m1 +2.08% ytd -16.85% (as of 2026-12-28)
-WTI crude: 79.56 d1 -1.69% w1 -2.08% m1 -4.92% ytd +38.56% (as of 2026-12-28)
-Brent crude: 87.45 d1 -3.69% w1 -2.85% m1 -7.57% ytd +43.71% (as of 2026-12-28)
-US nat gas: 2.7580 d1 -19.92% w1 -22.77% m1 -15.63% ytd -25.18% (as of 2026-12-28)
-Silver: 42.04 d1 -0.91% w1 -1.65% m1 +4.96% ytd -40.06% (as of 2026-12-28)
-Copper: 5.4700 d1 +0.27% w1 +1.62% m1 +2.58% ytd -2.84% (as of 2026-12-28)
+Gold: 3,609 d1 -1.04% w1 -1.88% m1 +2.06% ytd -16.87% (as of 2026-12-28)
+WTI crude: 79.76 d1 -1.45% w1 -1.83% m1 -4.68% ytd +38.91% (as of 2026-12-28)
+Brent crude: 87.63 d1 -3.49% w1 -2.65% m1 -7.38% ytd +44.01% (as of 2026-12-28)
+US nat gas: 2.7520 d1 -20.09% w1 -22.93% m1 -15.82% ytd -25.34% (as of 2026-12-28)
+Silver: 41.97 d1 -1.07% w1 -1.82% m1 +4.79% ytd -40.16% (as of 2026-12-28)
+Copper: 5.4670 d1 +0.22% w1 +1.56% m1 +2.52% ytd -2.90% (as of 2026-12-28)
 
 ## GOVERNMENT YIELDS (USD=UST, EUR=Bund, GBP=Gilt)
-USD 2Y: 4.858 d +0.0bp w -0.2bp
+USD 2Y: 4.856 d -0.2bp w -0.4bp
 USD 5Y: 4.859 d -0.7bp w -0.3bp
 USD 10Y: 5.024 d -0.8bp w +0.8bp
-USD 30Y: 5.429 d -0.7bp w +2.7bp
-EUR 2Y: 3.080 d -2.2bp w +2.3bp
-EUR 5Y: 3.062 d -1.2bp w +4.1bp
-EUR 10Y: 3.254 d -0.3bp w +4.9bp
-EUR 30Y: 3.720 d -0.8bp w +5.6bp
+USD 30Y: 5.432 d -0.4bp w +3.0bp
+EUR 2Y: 3.073 d -2.9bp w +1.6bp
+EUR 5Y: 3.060 d -1.4bp w +3.9bp
+EUR 10Y: 3.253 d -0.4bp w +4.8bp
+EUR 30Y: 3.723 d -0.5bp w +5.9bp
 GBP 2Y: 4.660 d +0.4bp w -0.6bp
 GBP 5Y: 4.685 d +0.4bp w +1.4bp
 GBP 10Y: 5.032 d -0.4bp w -0.3bp
 GBP 30Y: 5.555 d -1.2bp w -0.6bp
 
 ## SPREADS (bp)
-UST 2s10s: 16.6 d -0.8 w +1.0
-UST 5s30s: 57.0 d +0.0 w +3.0
-UST 2s30s: 57.1 d -0.7 w +2.9
-Bund 2s10s: 17.4 d +1.9 w +2.6
-Bund 5s30s: 65.8 d +0.4 w +1.5
-Bund 2s30s: 64.0 d +1.4 w +3.3
+UST 2s10s: 16.8 d -0.6 w +1.2
+UST 5s30s: 57.3 d +0.3 w +3.3
+UST 2s30s: 57.6 d -0.2 w +3.4
+Bund 2s10s: 18.0 d +2.5 w +3.2
+Bund 5s30s: 66.3 d +0.9 w +2.0
+Bund 2s30s: 65.0 d +2.4 w +4.3
 Gilt 2s10s: 37.2 d -0.8 w +0.3
 Gilt 5s30s: 87.0 d -1.6 w -2.0
 Gilt 2s30s: 89.5 d -1.6 w +0.0
-UST-Bund 2Y: 177.8 d +2.2 w -2.5
-Gilt-Bund 2Y: 158.0 d +2.6 w -2.9
-UST-Gilt 2Y: 19.8 d -0.4 w +0.4
-UST-Bund 5Y: 179.7 d +0.5 w -4.4
-Gilt-Bund 5Y: 162.3 d +1.6 w -2.7
+UST-Bund 2Y: 178.3 d +2.7 w -2.0
+Gilt-Bund 2Y: 158.7 d +3.3 w -2.2
+UST-Gilt 2Y: 19.6 d -0.6 w +0.2
+UST-Bund 5Y: 179.9 d +0.7 w -4.2
+Gilt-Bund 5Y: 162.5 d +1.8 w -2.5
 UST-Gilt 5Y: 17.4 d -1.1 w -1.7
-UST-Bund 10Y: 177.0 d -0.5 w -4.1
-Gilt-Bund 10Y: 177.8 d -0.1 w -5.2
+UST-Bund 10Y: 177.1 d -0.4 w -4.0
+Gilt-Bund 10Y: 177.9 d +0.0 w -5.1
 UST-Gilt 10Y: -0.8 d -0.4 w +1.1
 UST-Bund 30Y: 170.9 d +0.1 w -2.9
-Gilt-Bund 30Y: 183.5 d -0.4 w -6.2
-UST-Gilt 30Y: -12.6 d +0.5 w +3.3
+Gilt-Bund 30Y: 183.2 d -0.7 w -6.5
+UST-Gilt 30Y: -12.3 d +0.8 w +3.6
 
 ## 3M FUTURES STRIPS (implied rate %, d and w in bp of implied rate)
-SOFR Dec 26: 4.312 d -0.5 w -0.3
+SOFR Dec 26: 4.310 d -0.7 w -0.5
 SOFR Mar 27: 4.635 d -0.5 w +1.0
-SOFR Jun 27: 4.795 d -0.5 w +1.0
-SOFR Sep 27: 4.810 d -0.5 w +1.0
-SOFR Dec 27: 4.745 d -1.0 w -0.5
-SOFR Mar 28: 4.655 d -1.0 w -1.5
-SOFR Jun 28: 4.570 d -1.5 w -2.0
-SOFR Sep 28: 4.515 d -1.5 w -2.0
-SOFR Dec 28: 4.480 d -2.0 w -2.0
+SOFR Jun 27: 4.805 d +0.5 w +2.0
+SOFR Sep 27: 4.815 d -0.0 w +1.5
+SOFR Dec 27: 4.755 d -0.0 w +0.5
+SOFR Mar 28: 4.665 d -0.0 w -0.5
+SOFR Jun 28: 4.580 d -0.5 w -1.0
+SOFR Sep 28: 4.525 d -0.5 w -1.0
+SOFR Dec 28: 4.490 d -1.0 w -1.0
 EURIBOR Mar 27: 3.075 d -3.0 w -1.0
-EURIBOR Jun 27: 3.185 d -3.0 w +1.0
-EURIBOR Sep 27: 3.210 d -3.5 w +2.5
-EURIBOR Dec 27: 3.190 d -3.0 w +3.5
-EURIBOR Mar 28: 3.155 d -3.0 w +4.0
-EURIBOR Jun 28: 3.125 d -3.0 w +4.5
-EURIBOR Sep 28: 3.110 d -3.0 w +5.0
-EURIBOR Dec 28: 3.110 d -2.5 w +5.5
-EURIBOR Mar 29: 3.115 d -2.5 w +5.5
+EURIBOR Jun 27: 3.190 d -2.5 w +1.5
+EURIBOR Sep 27: 3.215 d -3.0 w +3.0
+EURIBOR Dec 27: 3.195 d -2.5 w +4.0
+EURIBOR Mar 28: 3.160 d -2.5 w +4.5
+EURIBOR Jun 28: 3.130 d -2.5 w +5.0
+EURIBOR Sep 28: 3.115 d -2.5 w +5.5
+EURIBOR Dec 28: 3.115 d -2.0 w +6.0
+EURIBOR Mar 29: 3.120 d -2.0 w +6.0
 SONIA Dec 26: 4.100 d +0.5 w +0.0
 SONIA Mar 27: 4.355 d -0.0 w +0.0
 SONIA Jun 27: 4.525 d -0.0 w -0.5
@@ -115,8 +115,8 @@ SONIA Sep 28: 4.430 d -1.5 w -1.0
 SONIA Dec 28: 4.400 d -2.0 w -0.5
 
 ## CENTRAL BANKS (policy rates read automatically, date checked shown per bank; consensus only when a decision is upcoming this week)
-Fed: rate 4.00-4.25 (checked 2026-12-28); last move +25bp on 2026-12-09; next meeting 2027-01-27; consensus n/a; going in n/a; front implied 4.312 (Dec 26); peak implied 4.81 (Sep 27)
-ECB (deposit): rate 2.75 (checked 2026-12-28); last move +25bp, seen 2026-12-26; next meeting 2027-02-04; consensus n/a; going in n/a; front implied 3.075 (Mar 27); peak implied 3.21 (Sep 27)
+Fed: rate 4.00-4.25 (checked 2026-12-28); last move +25bp on 2026-12-09; next meeting 2027-01-27; consensus n/a; going in n/a; front implied 4.31 (Dec 26); peak implied 4.815 (Sep 27)
+ECB (deposit): rate 2.75 (checked 2026-12-28); last move +25bp, seen 2026-12-26; next meeting 2027-02-04; consensus n/a; going in n/a; front implied 3.075 (Mar 27); peak implied 3.215 (Sep 27)
 BoE: rate 4.00 (checked 2026-12-28); last move hold 5-4 on 2026-12-17 (4 for +25bp); next meeting 2027-02-04; consensus n/a; going in n/a; front implied 4.1 (Dec 26); peak implied 4.585 (Sep 27)
 BoJ: rate 1.50 (checked 2026-12-28); last move +25bp, seen 2026-12-18; next meeting 2027-01-22; consensus n/a; going in n/a; front implied n/a (); peak implied n/a ()
 SNB: rate 0.00 (checked 2026-12-28); last move hold on 2026-12-10; next meeting 2027-03-18; consensus n/a; going in n/a; front implied n/a (); peak implied n/a ()
@@ -127,70 +127,70 @@ SNB: rate 0.00 (checked 2026-12-28); last move hold on 2026-12-10; next meeting 
 ## HEADLINES: FED OFFICIALS
 - Gold Prices Today: What Investors Need to Know About Gold’s Latest Move (24/7 Wall St., 2026-12-28T14:39) https://news.google.com/rss/articles/CBMitgFBVV95cUxPNDRheDE5Y2VQckh5S2xsc0xVOGc4MURWRFhuUWpQamN3RXZkdkI0cEh4cUpkYTF4VTVhanJlTjNoRE9DQktkUnFmcmZaZE1USGtKZEE2Y3F1SldGbHJ4bndIaGp1UV9zU0lQODZPMFBFczgxUHFxSTczQ1ctaUVRRTNjX0JZcEFOVFlzMlhPUHF0cFBLUWtZTkJHZjV5VE9GZjYwTUp0ektJLVA5eUVaZVRXUDNPZw?oc=5
 - Standard Chartered Restores Singapore Mobile And Online Banking After Login Disruption: 11 outlets compared (NewsCord, 2026-12-28T14:27) https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNW9wVi0tTWFSNHM4MXVjZTNTX0NENDFLX01PUlJkdXlLb1dXSUVSd2FPX2czSEVqVGhVd0wxZ250elhWYi1USzIzSjdXVjhZSi1iVVBNSWNhRVFWQXpMU3hHSTY2WkR0WGp6S254dVA1NVBoeDhaYTBOYXNxeDNQWC1pOE1BeVJyOGhucjI5WDFLeC1ib0pxUDB6a2dpa2FtT1NBUGN0Z3hIWlJyNktZOVpFNm5rSzBPU2F2MlVfSHJRYkl2VkQ1anFJZ3d6d1BvUWZPMnByZUdiTEhhR0xHc3JZMzQ5cWROeWc?oc=5
-- Fed minutes dominate holiday-shortened week (Bedford Gazette, 2026-12-28T14:09) https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZFE5b1dTdmNva053aVRSNEx5SDgtQS11QVFMMUhUY3VTMnl1ZDJSRjNiNW9ZclY2OTROUHpPYTZtQmMyeHBGdEZESHdZczVMUEh4ZlRwOThiRXZYYURDV2o2SmctMzNUS1ZGUlRoakFaTmZ3YkczUU5iZkMydjlOMHVtb0Z0TDdNNHlMZHQtekt0MTUxNEt0ckxRWVJMaWJ4R3hEMEtrQzM3RmZidzhkUWRwUVdYZ0xPYjd5VVo5TmZTRXNudlpwTlU0d3BrWXREWVE?oc=5
 - FOMC meeting schedule 2027: All Fed decision dates (www.equiti.com, 2026-12-28T14:01) https://news.google.com/rss/articles/CBMihAFBVV95cUxNQkFQUThOS2lPTkhRQTh4ak52TFhXckhmcUx1MEtLemxNWG91U19ENmVRVGFUamYtbkllZXVCbXFsWmhPZUFkVVJaeUdIeXdyNnkyTjR6RHBHcy1GYmllbVpmRDUySGRnMnNpUFNQMnBoSHpnRUxXX0NHeUNRelZRUVJ6V04?oc=5
 - Trump Calls Federal Reserve America’s Most Dangerous Enemy (BeritaJejaring.co.id, 2026-12-28T12:56) https://news.google.com/rss/articles/CBMibkFVX3lxTE1KMzMtTkk3RzZ6V0FuR1IxS0JHam9TRml0dGM0U3pfLVZVMjA3R1dFcUtPVXBxNlRSQjVUWTJ3ZHpjU2dBY3NRTzNqSURFUnlXUGV2YXJFaVYxdXlxcUFKSDk0SzUtc1FyQVVlM2hB?oc=5
 - Trump Calls Federal Reserve US Enemy and Demands Rate Cuts (cwibc.co.id, 2026-12-28T12:52) https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PODdZN2VlOGMxdWhlcndaZ1dqZmREQlRiQ2F3NmRYRWNCazctT0NNQU1rdlg3RkF3azFrQ3RoVlhoQ2F2bkFFZjBzUVpMVmlwR1hfUWx0bVp1NHhxYmc?oc=5
 - Despite launching a ‘precision strike’ on Cuba overnight, Trump says the Fed ‘is our country’s biggest and most dangerous enemy’ (Fortune, 2026-12-28T12:51) https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEFzUXRwTEstQkRlZTdiZU9WV3R0ZElOdG1TQUYzTVZPenpsNkVqWXdyNUlINlFhQ003RGUzcGVGdEZMTUxqcm1KWVUzeWlhYXIwSEZxQmN1TTdJZ3NJNllqMFJiME9jZlVsOEgzWlQ4NUpPWjlkSkVDTllnZWZrUWdYXzB2RlNDSHVGNkFZN1pPUm52SVR4cFN2QlY?oc=5
 - Trump Calls Federal Reserve America’s Biggest Enemy Over Rates (Demokratis.co.id, 2026-12-28T12:50) https://news.google.com/rss/articles/CBMieEFVX3lxTE9sakl5WnJEeW94TFA1NnFCME9rR0lGcHZKdElmeHoxSnhqNkV1cV9sdGg5NTQ4NFJOMWRGNHBUTHNOajhMTzgzRDFTNUxtbFNvWmstYkJNcVNVSGZqT2cxUUgtdFNubUVUamIwdzJVVmd0dXoyVDFybw?oc=5
 - Trump calls the Federal Reserve America's 'most dangerous enemy' as he demands lower rates (Quartz, 2026-12-28T12:38) https://news.google.com/rss/articles/CBMif0FVX3lxTE90WnNCUHplMF9DZVlNQWJRcUpYNTRUazRDT3RTeGJSWXhReUg3YnViWEp1TElzQjZPQld3U3N5Qmp0TG5mY1JDaEFqRTg0ZWhES3o0TUJYUG1pLVhvTHgyRThMZGtWdnJKTEVhTVotZHlxMkdfdkVldVlZWW1odWM?oc=5
+- Why did Trump call the Fed America's biggest enemy? He is furious about the December rate hike (Nacionale, 2026-12-28T12:36) https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb3prSVJjYTNYQTNuWGtZVVFWVTdjRDVQMWVJLXl6d2k0SmdJRU5BSXdFUjJKRXJnRktqaG9ZWG1jeUFaUVdJV0R5dFNXSVZKVDc1T0R5V3RiVkRIN0J4VW0zWFA3anh1SzRaTEJjbVJhOHdwcjVNdlM5SVJqRXhrVDYwd2R5VnlNZHVJZUJqZkdLVHVwZ1h0M2NWdzBSMElZX0VxUWt2TFZGOFE?oc=5
 
 ## HEADLINES: ECB OFFICIALS
 - EU CryptoReg Roundup: November 2026 (Legal 500, 2026-12-28T15:33) https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYm9sRlljOTA3eWQxWjdNS1JxbkF4T3UtOHA5d3dsc2JrU3VRZWNjejRmZ3FjQ01OSUF4RXdBYjNOSmFveWF3WkFGZTVRZmxfeGZhcTBVbHJKOGtubndlTHpUc3lINDVBOTdiSmtxX0FDN2pHenpNczdoUFNzMkVGV01mNUtiV2tNbF96WUdOOGZrdEJhbmxFX3Y0eXp4MFB4RnBrdTloWDNHelE?oc=5
 - Euro banknotes set for a makeover from 2030 – What will happen to existing notes? (ProtoThema English, 2026-12-28T15:19) https://news.google.com/rss/articles/CBMitgFBVV95cUxOVFpwU2xuSXJWVFh2M1hTRHFPdUNSU1FzdlpxWHhpQ1J3Z2p2NkFCc1gtb2NXU2lISlhNWmFHQV9rbVdpR0l0b3Q4ajN3ZnBBbElXNU1HaGFxZ2s3ZzFJYnJSb2t2TVlxc3JvaGpMM3VHVk8yazZYODNNb3FzUk9FTWFOc2lYdGF5LXNNLThUakx0bHpMTFBESEJHSUU5cjYzb19CRWl1M2hkSE54N2UtMG9KdXM5dw?oc=5
 - US Dollar drives the Euro toward its worst year since 2015, and 1.0663 is next (FXStreet, 2026-12-28T13:30) https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWkgwbzJBY3BIR0tFZUc1Tm53dUhUWnl5R3Q3VVdMUGJyWURkZ0lhekxjcEhVZnFUellkYV9UMVdOZTNraWFhOWJHVmk5LUtjdFhxV2V6MHJ1OEl6VW5QanlGclNKNWRuOWMwLW9NbTlyYXVUTFlBYjA4emRWSUV4TFh4WjJjSnMwZ3gtdDNienA4dXNNaVJZN0pmVktRQk1jVDRia2h2MVZTT0lLMnROTElIOGdPU2xRaGNvZE5PcEs?oc=5
+- EUR/USD Weekly Forecast: ECB Pause Talk Hits Different as 1.0668 Comes Into Focus (Yahoo Finance, 2026-12-28T09:05) https://news.google.com/rss/articles/CBMinAFBVV95cUxPd3JEc2Q2akJoOXBKQ01EaTNZN2NfUlNWbDdPQ0tpc05Bd3hjam1nWWlNUXFOVEhEUmx2aURYdkUxci1jbHRSZDh6NVhNNUpmNVpHV0EwLTk3bWFkV3RrVy1sdnZVQW5vTkJpa0ZFWENPYTRXSjg3dVRGb3pmSmV6VnhtOWF3ZUtLZEhsMnpUemVRRGRTNENGYWxhZlk?oc=5
 - EUR/USD Weekly Forecast: ECB Pause Talk Hits Different as 1.0668 Comes Into Focus (FXEmpire, 2026-12-28T09:05) https://news.google.com/rss/articles/CBMiywFBVV95cUxPQmVhMHRieXBRdWJmMFdWWm1KUUJMeW9TVjFScW9nb0hXVzRfVThPSC0zS2pYWkN0UkdXUEhxZThCTEx3ZzRoaWR4bUFaRG9EN3haOVdNOWlTNTcwblRCWGVtRG5udDhFRWxQZFdsTTRDQ3pCVTF0RVhtdUFULXJibHg5ajVUa0xsU3pGVUJhTW12VUxfbG9BRDVlbjNwOHFYZ3pNZGpaVVNIWmdTNWU1Ym1jVzRPVTF2LS0tVnRrQXBVdGw0Y1lWUjNmNA?oc=5
 - Central Bank Decisions in December 2026: Insights from Fortrade (investingLive, 2026-12-28T08:38) https://news.google.com/rss/articles/CBMiiAFBVV95cUxORF91SV81RzNCT0hub1JUSmlJVFF1dEVia2hvSHdpN25KVkxyYXhtWmoyeFdZUTMxSmdHb1d3N0lBdzN2bnUyc0RsWWJEY2MzQ2RkX3JDMFZqVHdfeWFNLThyRS1weHJobFYydlV3TFVzS3Y3QzMxd2g4ZHk0dkE3OGk0aF82TEVv?oc=5
 - Euro Faces Worst Annual Decline Against Dollar Since 2015 (Daily Beirut, 2026-12-28T08:13) https://news.google.com/rss/articles/CBMimgFBVV95cUxNS0hCVi14TDdWUWViVHdpalFPamFTR3Y3aUFOQ0VJcmlQWm9uQ1h3NkxkUlRZV2xCUnhvNDhDd2ozZjJsNW9SM2JZSl9EMmJ2X0d1eWFLbS1rUWZzb3BXRFhwTWh6ckZBMU1nUWdWLVJZVnhDbXVMX3Q3NjZSVk5PeUZvVDNHT1FrUEFFNmpuNjVwVVI5aDBUUVBB?oc=5
 - Jack Leach added to England Test squad (England and Wales Cricket Board (ECB), 2026-12-28T07:03) https://news.google.com/rss/articles/CBMifkFVX3lxTE5KdFpmM3pWN295S1NJY2RyUFZ5TWhjYnlqTl9adEY5cEE3Yy1hLTRFQU9oNGk1YWtkTGNNMFpzR1FvVGZTTEs1djQ1THdXR08wWlhhQjQyT1VIWnZzQU5jbERkTjNnRlJiVl9xaS01dk1pb0lTZlpIb2lOU29YQQ?oc=5
 - Moeen Ali and Alex Hales lose ECB appeals over Afghanistan Premier League NOCs, legal challenge looms (cricexec, 2026-12-28T06:35) https://news.google.com/rss/articles/CBMi0gFBVV95cUxQT01tbTNCLVhUUkRtZXB3R0pVWGJrekR2ZVZlNUpHeWQta1FwY1hKandEak5sUG1LRmJqejJ1VVl6VWwzQmZIa1B6cXpJaUhJb3A0U3ZMMlBtNVo2Um54a0szRGhCMVVsTjBYZjY4TWNIWEFNR1RlYzRnLVpPTV9raUh0dnR0elRSWVdqakFDZ3BzX3FhNnAyckI2aGtudk9CTWd6MGZDRHNCU1lpUnNKdzN0U1FSNUR3ZnZ5eEo2eG9ISUdmRlhFS1NYQUFXZDlDaVE?oc=5
-- PSL CEO hits back at ECB over criticism of big-money player signings (Geo News, 2026-12-28T06:34) https://news.google.com/rss/articles/CBMiowFBVV95cUxPNVhXWXczOFpBd2lkeHV3LUJiR1ZfeF83czNrNkcxdEI5YkhhaDN2NDhHdDctWHJzRGhLNDZpQWdXZWptNUhfSnA4LURTc25VbG96bEZZLTlsQ2ItZjl6OC1IeG1uMnNwbHJDVWoxSjFfRkF0cEZ1TGJmaUpJSzhPRHlNSnFVaXhOY0dZMURiY3NJT2g5a1U4bm9VR0lhRUdtVzRR?oc=5
 
 ## HEADLINES: BOE OFFICIALS
 - Central Bank Decisions in December 2026: Insights from Fortrade (investingLive, 2026-12-28T08:38) https://news.google.com/rss/articles/CBMiiAFBVV95cUxORF91SV81RzNCT0hub1JUSmlJVFF1dEVia2hvSHdpN25KVkxyYXhtWmoyeFdZUTMxSmdHb1d3N0lBdzN2bnUyc0RsWWJEY2MzQ2RkX3JDMFZqVHdfeWFNLThyRS1weHJobFYydlV3TFVzS3Y3QzMxd2g4ZHk0dkE3OGk0aF82TEVv?oc=5
 - Six days in 2027 could transform the Bank of England (The Telegraph, 2026-12-28T06:00) https://news.google.com/rss/articles/CBMirAFBVV95cUxNbG02b3phLVFLNUZ6R2EwVGJGVlNhcUF4MWF4NXFVMXo0aF9UM2lwMkNwWkJXWWEyV0VTc0pQUmgxckplSmxsN0szNUtlYjlpZ1BuTWJWdkhPNUUzeVl1N2RBbkdjUkc1cldmNFF6UnVnSExqLUNEaW5PVGJxTDRQdzBfcmRiWnpqMEJ0TW5xenhHVWZuZzUzOXBUSUt5NEZHV3g1WUtheGhMdHNk?oc=5
 
 ## HEADLINES: GEOPOLITICS
+- A Summit County-born figure skater went viral for skating on frozen lakes. There’s a lot she wishes you knew about ‘wild ice skating.’ (Aspen Times, 2026-12-28T16:14) https://news.google.com/rss/articles/CBMi9AFBVV95cUxPc0JQc1ljbkpva2xaQzRSZEZyT01LM0xsUHo1Ny1CVDdsUnBLQV9UMmhWRXd0Zkw2UGc2d2VHdkw5NncybmNGQk5TS2M1LVNQZ2JNM3lEMzMyajVGQnNSNVl4N0p6SUF2eFpvQlFza3JZX0pEbDd4T1NETmUwaTFKZE9KNUlrcmZvMFlEZmNtcHp5ZXJiT0cxR3pNcEdfU3RMQ1U2MHU0VzNNRnpzTUxsaWRBRWMwU2hoS1M0OUREeDhRYkdjOTVuUVZrRXVvUXlKMWpnN0Z4bFo5YW1BcWpJVUFFbnc5NzBuaUhmYTZYODZaa0tF?oc=5
 - Iran Demands Sanctions Relief After US Reportedly Offered a WhatsApp Number (the deep dive, 2026-12-28T16:03) https://news.google.com/rss/articles/CBMimwFBVV95cUxQQnpoX1E5RWRmMVBVMU1LWGdsUERFM3YzN0l1Z0FxWU9YYkN3RTQ2QlhhY0U2ZXdXQWJsdzJMZHJhMnAzZm1UMFN1S29lNGR4S2JONlduUk9OY3VfRThxM0FDbDlsajJncDNLNUFCY0hRWng2QnBpay16eGJwVlNNSExsZnlKYlNrZUhTR19NTlFHNXpPV0N5ZGN2Yw?oc=5
+- US launches strike against Cuba, Trump says (Al Jazeera, 2026-12-28T16:02) https://news.google.com/rss/articles/CBMijAFBVV95cUxOakxLUVlZOGJZZXY1RUpBMERlQ0RYX3YtY2ZEcXJDczZvLWFHajg4aGtEd3RHWkpMc0pfVHBuMmhjM095ZUp6WHVnYmdmbmFSczZQbHNjWjZ1bjVjQnF3bGRCZEVoLXl0aXpYWFVXV0NjdlpZbW16Z0pnME5tSnVmTmVWVEtyUDN2bVZZRtIBkgFBVV95cUxQbWdUM3JrSVZxS3UwWkhhbTFrTmYxRjZudkdkQk45MWpFSUh1ZWFYZ3M5ZlhhZlVSRU8tZ3YtNVJyLVhVZHM2TW9qUmdQLVdkeHdBQWxMb0NtNGFfU3g5MTJaZkVtNnBpNHRMellPbUt5eHV2TzAwZlpfSTFUM3pIb1A2eVgzRTdSa1BFMkFpYW9kQQ?oc=5
 - No permanent ceasefire: Russia (Taipei Times, 2026-12-28T16:00) https://news.google.com/rss/articles/CBMieEFVX3lxTE1Ucl9nR0MweXRUcHd5RV9EVDlQZkdiWDlvaTVBQ0d2dTdwdVdQdmI0LVRLazRObHI2dVdSNjhsZjFSOGFvdGU1OWVFM1BxUnVHNkVvR1RXLVM2clNJU1FacllfSjNVUm1KRkZnaXN1M0cyVDV4Q3hNTg?oc=5
+- ASA Pharmaceutical Joins Nobel Sustainability Trust 2026 Hong Kong Summit (The Tennessean, 2026-12-28T15:58) https://news.google.com/rss/articles/CBMixwFBVV95cUxObXlsRXM0THVDOGVkVi1NUXlyakxTaWIxOFJYTkZaTHFVcjhNcHRudkJtVTdHTG85RV9KZFJvX2hqVTRZVTRhTUs1RGJEX2l5Y1JFbkV2dUFOU1MzZmdHWG9YM3M0djVRRXUxWGRKN1I2c2JIRVRQWVZqZVh4Q0JRUy1BTWtONGxvUzNqM2ZLcENsMWhDblFlM1NaOUJlSlBob2VBNlVCbzB5Yng1MEpjWjF4YXdCUElRM2ZoTDhTczdmSG5uUUZB?oc=5
 - Iran Conditions Talks with Washington on Lifting Sanctions and Naval Blockade (Yemen Online, 2026-12-28T15:56) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FUHZIUHlsYWVCQjFhLTJfN093RERfdU02Yl9UTjk3SHMwa3RlZmI2Rk95c3BEMVBaeF83QUY5UzJId3FFaE9vTmlPQXR1RjliUS1JWg?oc=5
 - Conflict in Ethiopia Displaces Tens of Thousands (The Living Church, 2026-12-28T15:52) https://news.google.com/rss/articles/CBMipgFBVV95cUxONWxUUFhZWlNyY2l6VmlybDh1TGVqVFRpUkRDNTlJbG1YbUl6R0hGYUc1aE5YekRQY0d1Nkw5MXhQU0ZmX0R4RXdweGlyTTBmRmVnUDhqX0NVeHFlc2lGTWhlbU45T0RhcFc1d0o2TmdBdm9nUDY5enVOWGpiLThWalQ1aDFuRjE3MDZRYldKMlpnQTFJalFjOXE0VEw4SWRZYkRYV3JR?oc=5
-- ASA Pharmaceutical Joins Nobel Sustainability Trust 2026 Hong Kong Summit (Florida Today, 2026-12-28T15:50) https://news.google.com/rss/articles/CBMiygFBVV95cUxQVUFiT3ZyWGRsU0h6UFZFcjJpYjAtVzc4Mk5QTWlJYkw5eTJjbnk1dVphSk93bXY1NHlDS1ZtWHQyNENHOGhEbDNvbGZoTGNaejVRUVNBUTByak1kS0NDQkgxY3BiM3ZtQnd2MWp2aFRIUXdvZk53WXVnY1UycXlvcExqcjF6N0xKUEEyR1VyV2hlSjBFSEx6X0k3UFBNU2dIS2hPaWw1YWZxbFAzRlNRVTRta0tralJqRzBmTVlybWxRM1hCOFczLTd3?oc=5
 - What conference could Kansas City join next, as Summit League faces collapse (FOX4KC.com, 2026-12-28T15:49) https://news.google.com/rss/articles/CBMigwFBVV95cUxNcTFkOU1sWTFxdGc5QWktNExqR09lQVZiZkZRQTdiY2ZKZllWTmtQYVpzZUFZTHdvOW9zeHNXamhJZUNMWFdxWFRMaEpiWENqdnhBSllPOHRzX09jczM3WXlMWnFxNUViZ1dCOTdjeVNQSEFhMm5tYzNReEZua29abWVWb9IBiAFBVV95cUxPX0drOWlRTkdVNXdyM2ZPdEkzRXpUc2w0Uk4wMEtRZzZfQnFpLWNtYlp3S3FwMXYzd0hSZzhHNU52dVVvSFJzZDhwTTFEV3MwOVViZThic0lTSkh4TS05THRJcmdUUFpXWThVdzZFZDJyOExhM2VhZGRXeXNoY2MwVTFnWnpnZ1BE?oc=5
-- Cuba has cobalt and oil to be explored, but sanctions and lack of fuel are stalling projects (BNamericas, 2026-12-28T15:33) https://news.google.com/rss/articles/CBMixAFBVV95cUxNVkFiZjV3ZzZnT0t3WXVVeTFpVFhOT0dwRVVyX3l3Y0RPSW1DNFBvU3lFakRRT3VXOTlnRThPWGJqYWFidGY0NmhTM2d6RUxDYXV5X1A5Ym5qM2RFQ3dEa0xhNGlmOFhJMHBUV1FyU1ZiYTdUOW5UTDBmSFhac3dKVTBzbVRUY0tnWnVDQUFaTjRRUlNSdWx5LU5pU21JU3NuSUZfbHgwcE8wTkx6N2tVMkZNYXNNdllqVUdNNXFQeFJBRTNk?oc=5
-- Funding for Children Affected by Conflict: 20 Frequently Asked Questions Answered (fundsforNGOs, 2026-12-28T15:32) https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZGtFNEFQbFgwbDdrLW14REpwdER5bE9pMlZoVjJ6VkstM0w4RVcya25KejNXVHlOOGZxa3JyVm1UUlBtUXhNM3pWYnIwVzNWdkxOV3lXTG5ySE5vTzFMZndPUDRQNzctYmFGSUJaU0lWbTZwbzBUNnYwbWMwbjJaeTM2Z1pObVdFV3NQNDZ5S1VVZGRaVDFNbkRyM3pYNkRWTFV5c0VrTTNGUnEtelJFUF9GYXp0aWxMODBoSnlrQjhBdkszeDVsdExqYWJkNWl0dlY1ZEp4NmVKc3VGeTQ0QVR30gHnAUFVX3lxTE1ScVVCRF9vMWhvRkowVTZIS0xSM1RDWnUtUERzX3o3bVVVZDAtWk5vREFkZ0oxMmZCb1p1RnY4UFE0Z19vc19JNlg1ZktuYU5oZVV3c2tZNUtaalBnSzVLaVZ4eTRhWEF0V2cxeFQzbURwQy1Tb3FIUlEySFJpcW5ibHZQZDJ0LVlfSUM3a2tqOXp6cFlXYnh6cGVVdHdKQ2hJWDlNWVdFUDVqZ1lEUlJTQlYzaWlCQ01Nai1oY3VmQ0lSblU4cU0taDRCSkVQMTVBRll0NmlUN0JLalpBUVJFSFplSG9PMA?oc=5
-- US launches strike on Cuba: What we know (Al Jazeera, 2026-12-28T15:29) https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd1FOTlRZTXdPUFBrV0dYdVdvc1ZsWHZVM004bXNJX2ZDVzNHUTRaVFBfWWJKN0NaSmV4NldEUGhmQzAwMFpCS19uYkRacTM4QllvOXdnNERzSjY0WVVwZzhmcXJrUkd1bmItMDUtYm1QMVF1dlhmSXdkNXk2a1pyazkyS3U3YUdY0gGOAUFVX3lxTE5WWEVTMVZmQkZIaHYzalNRdG95OVlpY29UNi1WbDh4cW9TaEZnZW4yZzFMRERlLU5ZN1JiZUtfMVhWTGhhLUpkTkpCSE94WVprd1RKQnNDZ2VWMFVKVXI2SEpTMHFFT2J0b3R5Y3BTOXBQMXYyekVCTm5PUnpKSVM5dlk4Zkk4SHpoeFNpNmc?oc=5
+- Cuba has cobalt and oil to be explored, but sanctions and lack of fuel are stalling projects (BNamericas, 2026-12-28T15:39) https://news.google.com/rss/articles/CBMixAFBVV95cUxNVkFiZjV3ZzZnT0t3WXVVeTFpVFhOT0dwRVVyX3l3Y0RPSW1DNFBvU3lFakRRT3VXOTlnRThPWGJqYWFidGY0NmhTM2d6RUxDYXV5X1A5Ym5qM2RFQ3dEa0xhNGlmOFhJMHBUV1FyU1ZiYTdUOW5UTDBmSFhac3dKVTBzbVRUY0tnWnVDQUFaTjRRUlNSdWx5LU5pU21JU3NuSUZfbHgwcE8wTkx6N2tVMkZNYXNNdllqVUdNNXFQeFJBRTNk?oc=5
 
 ## HEADLINES: WORLD
 - Japan executes mass killer who carried out deadliest attack in country's modern history (CBS News, 2026-12-28T15:10) https://news.google.com/rss/articles/CBMigwFBVV95cUxOUWRLVUZpbkJDbktEQTlZSnZoVFRVVVRITVU5S3hKeW5JaVpOY1ZMdER3MTFwRnppWEZMT1BCSXA4WHpZUG84NDVCeVRHajdHRHdsb1BtMEloN25QOEdlUjEyTUIyZHFRajRRWVNvdGNzWEk2SXFOeHk0MFNlS0hJb3BoNA?oc=5
-- Rescuers race to find survivors after German building collapse kills at least two (Reuters, 2026-12-28T14:55) https://news.google.com/rss/articles/CBMiigFBVV95cUxPYlpmNGw2eEZfZUZpblVHeEMzeHdoSXNTLXQxcHdxcmplbkpyeU42MVVMSG9VczRpY1dJNzQ0cm5kYnVwZF9ITzVWOEZsMm55bGFpQUpGdnBWY3lhS2hoanNsVDJJRzgzRWJscmZlSXk1NmRvbHJWelFIaVlOOG42eHl4ZmktZmYtZWc?oc=5
 - Attacks on Arab Citizens by Israeli Protesters Creates Climate of Fear (The New York Times, 2026-12-28T14:46) https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ2F4YmpnVGVPMWItNF9rWjBjbkJOZUkyQ1FudjVBRVBjUHJQTWFGOWVUTTR1ZUpOMUVUZlJxVDYzeFlRODBpQmg2dHEzT1hBLS1rQnhVcU1lbmZGVjRDa05qRFJrYVNqWEptNVk1Q1Vic3Fld0xRUV9QTHhjeElUR2tkZFdXaGhTdG96YnBPYy1JazhiaUR3NzluVGI?oc=5
+- Why Trump Has Struggled to Find a Compliant New Leader in Cuba (The New York Times, 2026-12-28T14:27) https://news.google.com/rss/articles/CBMifEFVX3lxTFBJWXBMN1B5eWNNWDd5MVlZb2JrS2RvaDc2SDVlNVBrQ1oxaGprNHZON0U0X0kyZkMxdHNoVXpONjBQNDlEbnkwM1dXeEhKbkdWS0t2aWxwZXl1OFM5eDZwdlJTYW1mTERCNXFMX2VJUTQ2VEhaX2UtZGVVbmQ?oc=5
 - Malaysia's government to stay after king intervenes to quell political turmoil (Reuters, 2026-12-28T14:18) https://news.google.com/rss/articles/CBMipAFBVV95cUxPdmhhNExnY2NxUlJtNmEyczBvSHBWLUxCU2JRYkRncWtxV3d2Z0JPSGVLekREWkZJQWVfVWZrSWNNeGp2ZUFuV0JaUmJWTHhIOHNnYXJCTWYybTZkbWJOSnB3dFRBOGlVMVpnMTdrb3NVWlM3UXhKX0VEMU5Oak50c203bW51WmpuQ0xWbDhLeDZvd3VyUjB1NkVRVmJQejg5T3NZaA?oc=5
 - Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire (AP News, 2026-12-28T13:45) https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5
 - Slovak PM Fico criticises EU sanctions as he meets Putin in Moscow (Euronews.com, 2026-12-28T13:31) https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ2JIRDFFRjA2TE5VUXVEaXVER0Rxc3hKcnQ5UWh4ZXNSSW5zWG9VZ2N5LTM4ZWN4enE3OUVaWXdWUERjdGVNNlUyMWx1cEo0UHpKZEhWTkFoRVRqZEpzb3I1RGRXdmw5dlFFMlNKTGVqTGZITklkSVFBa0djZGlGbk5TNzl0eGV4akpHcVNweTYwOXdyNVF4VE5uQXFsdG94aS13Ug?oc=5
-- Trump just showed how powerless Putin really is (The i Paper, 2026-12-28T13:30) https://news.google.com/rss/articles/CBMihAFBVV95cUxNUlVqREpfUmxxckFjOWtlaVRPQy1RcldQejVwV2FHUFNYN1FfMTZPdEYwYVhCVEFYZDZ2azlRNWR2S05Jc0d3WmJFWkFkU1lWTkVPYWpJVW1LaUgtbmZEN2ctQzdqSWxsY29TNUctTWRvRnBacWJ0c0JnOTNxSXg5QVFGako?oc=5
 - Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says (The New York Times, 2026-12-28T13:12) https://news.google.com/rss/articles/CBMingFBVV95cUxQdEZNek1BLV9ETWVzaDdGV1BianYyeWRaUnQ1eHR1WlJCMmF0M0NhSXZpZUg1bW5wNWN0QlpSUzYzVWRJNF9sNndlLUlzd2lDTnhsaXpoMGNDclZOTlF1clROdk8tX05RY08yVUdwVGtIRUVXNUV1ZlFqNm9aNE9iV2FYTXFiUThGVnVGdEFqdW1NOTNzelFmcE05NDFxQQ?oc=5
 - Colosseum 'ghost' hole review reopens debate about the emperor Rome tried to erase (Fox News, 2026-12-28T13:00) https://news.google.com/rss/articles/CBMipwFBVV95cUxPME16Y0NfWkJYOFZuQndVSUpWaERPTlQ4emYyZGRnYkhLNktkeWhmWTFoZTBZdWxYenp2Y0UtRVFXYXpScXFIb0tZekVHXzB6UUV6SkZ4REdxWW1TWUQ3N3FtbDNXanRhYTNNY3VMeUVrLThscDE5c3ZuMnI5Z09GcVZfcmIxZEhLelhDNkZ2VkpFbmRWYmdYYTNLaU9Pd2lxY3RSV1k1VdIBrAFBVV95cUxNWFJ6ZU52eERHZGtYalFfZGlpaHBsWS1rUTFRekV6Z21HYmN6QnRlTTFpODB2MmQ0Nm1QLXRjal9Hc3ZZR3ZjUkptV25jSU1PdHpoUV84elpJdzZ1MDlQV2hvcmhQMFhuUlBoNXkyYV8xU1RQdjdIQ2RvVmpoMTJVbzRlSG0ySDFUVi1tRDR6dWlldTBVVHJVVU54WlpHelJ0UEtYU2JQWFFKWGh6?oc=5
+- Ukraine worries Trump’s Cuba attack will 'embolden' Putin (Politico, 2026-12-28T13:00) https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0lrZDBpWEVXVEdhLVY5OW5ETkZ3anJMelJYeVdPM3lpMEY4WHpCeS1OLWpLS21JYlBoWW5xQlZnMWhNb1B5U0FubmMwVFYyakxncmR4U3NYNFEzbU5DRDZTajZBRWNWdVNsSUk5V0RWNU0zNTd6Q1cyWnpHMkZibUtHV3YzYVlMSnZqbjlWa2J1V3ZoYzA1MHRfdw?oc=5
 
 ## HEADLINES: BUSINESS
+- Dollar climbs on chip curbs, Cuba strikes (Yahoo Finance, 2026-12-28T14:50) https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcVRWSVZsOW1DUkNYWko1VFBUc195U0J5SDNqcWpURnRzV1JwekxhM1MyMTg5X3FpUTNXMG5LRTVvc2JiNnhHdTA3bVBfaHdsd1Zzbm5XbFRkc25mdGx5Yk44VHYxXzJycFlwV1R0R1VPSWhJbzdrR1FEbWlhQzliVmhfcUEyMnhHTGZEcG5hdHRGWk94UjFWQUd3aTRaY3p1dDhOLVBJaEM?oc=5
 - Gold slides over 1% as strong dollar, Fed hike bets weigh (Reuters, 2026-12-28T14:37) https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5
 - From AI bets to oil shocks: turbulent 2026 in six charts (CNBC, 2026-12-28T13:26) https://news.google.com/rss/articles/CBMimAFBVV95cUxQMnpCaFBObkxxTTVlQllLQ2JsclFOS0lWZlc4YUcwN1VlREVkWUNvb0pRNmlGc3d0TDViajJla1RwWE10NDhCYjZoRTk2bFlGZm5Ia1pTR2UyM2lvbl81VGw4MnhuUXdSNEgySURJWGE1YzR4TzA4ZTh6NEw2ME56S0pGeGMwbkNvRzgxZzBPbFoyR0lrRlE0b9IBngFBVV95cUxNSEd4ZkNZMnNTMGE5eFIxZDZkYnM2dnAtV1AxdnZHTnlaTXhGbS1SbTI0dmNnZkRQMXJUckdfVmFsOGQxbl8weDJmN3kxSk05YzloWjc5LTVWQjlfY3RPOXF5emE3WENob1ozUDgwVHJrcnBscVpGU1pmbG5BQkJrSEFqWVk1cmZXMHFRVVFFU2dLMks3b2NqNWc5VHd6UQ?oc=5
 - The Comfy Cow closing flagship location in Westport Village after 17 years (WLKY, 2026-12-28T13:06) https://news.google.com/rss/articles/CBMijgFBVV95cUxOTW5CZE54MHcwSExOX0dnLWUyYVh5VDdmZzhvVWQ2b05DaUJtWGhKZFN6QTBpU056bXNacXgyMjhHZE83TXJUc0tiOGZtUmZzb0ZMQm4yYk5UcXR1UFB4OGZabWpaRVBOcmpYSVRweDVDNHlLWk5qcnFLNGZYRXpiU0czSGVLN3REMWRPYnFB?oc=5
 - Ranked: America’s 25 Most Common Jobs and What They Pay (Visual Capitalist, 2026-12-28T12:57) https://news.google.com/rss/articles/CBMid0FVX3lxTFA3TEJZQ0o3SU80bnlGaWQ1QkJTZXZmc1R0YWNCMnotRC01VUh4RVE3YmZYV05xbkFLUlp0WExaLTVLS2VxNWVBSU5mTXJ6TzNTM29uMlhTdDZuUFZxLUdzVnVqaWJwY01LN2xmbFJMbnNob2NZTmdB?oc=5
 - No minimum wage increase set for NY workers for the first time in years (Gothamist, 2026-12-28T12:49) https://news.google.com/rss/articles/CBMinwFBVV95cUxNem5TV2o2QU5pRElhVnVBSjJweTljRzBGQ0h2OTVpOXlyS3NLQ2d4bjJEX3FDNHZ2YVZLYUJ3ZmVCWVVJc3VpNkVwT3pwVmg3TDFrR1hfTU1YZnlfSVpqNkw3Rm1CcUtqUVFUYTY2NDJROWliYmZiTThXMEQ3cEJuVEthWTdLZG5tRXhaQ2pZUDdOUDFlME1hWlRVVXNSMTA?oc=5
-- Dollar strengthens amid shaky sentiment, yen on intervention watch (Reuters, 2026-12-28T12:46) https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3FoMk1ZNWRtR3lsVUs4eXZ5YzhrTmFfc3poR3NvaEViWlh2R3RGdE9LTjk1cVI3aGhtYzFyd1pWTmZpeTF6QlUwN2d3dW5LU1poZ1VoT0QzMmpRVWR4Mnk0T3F0OTdWMEZWVk5WRlJuQ0hzdUlxWG5tWHhKdUo5SW01Wklzd1pYTlNLcU1VVVhBZkVqd2kwVEduSmRib1JFMTVMVDd2bw?oc=5
 - Bankruptcy bonanza! The big-name brands that went bust in 2026 (New York Post, 2026-12-28T12:30) https://news.google.com/rss/articles/CBMisAFBVV95cUxOS1NNWWlOVlVnS3Q2ZmF2c1NwUDVLR28tRmdVZG4tZHlPYzF4RkFoWjhHZVhWRDdlSk9OWTZibWFndG1VaXRWblQxLXBYMEFjRFA3aEhQLTZCYTczN1NxVW1LN0Noa0Z4c0wwcVpMSmJUSXZFUEpGTlI0bzcxMm1jLXNYaE9QbGV4SG5rNDVQNjRwcG5NbFM4ZEtxVTBJTFNMTGtmVWNZcWFrWTlZVGtyWA?oc=5
 - People say cars cost too much. So why are millions still buying them? (USA Today, 2026-12-28T12:02) https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZVZZV0gyNUtleHFtdjFvLWsySFUxQ2stUU9QMS0teUVRb1pTU1dqMlYtelhwQ0lZZG5Zc2wxSEt0a0JGbUF1V1hpTms5QVNfVTB4N1BGbVlNQ3RXb0dMU3RMbzVpQ0czTUs5ZU43UlpOclpzNVU2eGUtWmhGeXg1Wi1peU8tODBDLVpQemoxYmNYQzQxZ1lGcW1acG9LbnZuZ25EZUNnNUUwR3dWVmk0VDVKWDRhN2hscWdHUjU4MG1fMXBSM2VQSQ?oc=5
 - Anthropic caught hiding device-scanning module in Claude Desktop, faces backlash (Cybernews, 2026-12-28T11:49) https://news.google.com/rss/articles/CBMigwFBVV95cUxPZDNEak96dk9mRHJYWlhkdS0xa1dkdjVBTTFKd1o1SFFQdTRlbEpORE55eG9JbGZtR3NPUmJnUGlMMzBUR1ltUmlRMFFhbzRhUi1JWDR4M2dVVjN5aTFPLWF1NU5iNHRlX1NMYzRsd21seHZuMEJNS2NxYnZDNkRVcVhZZw?oc=5
 
 ## WATCHLIST MOVERS (largest daily moves, with the latest headline)
 LG Energy Solution (373220.KS, Korea largest): 338,500 d1 -3.15% w1 -5.58% | Daishin Securities Researcher Moon Nam-joong Says AI Revolution Will Last Another Nine Years
-Tesla (TSLA, US largest): 382.06 d1 -2.91% w1 -2.87% | Tesla FSD in Sweden: Rollout Starts, What Owners Should Know
+Tesla (TSLA, US largest): 382.24 d1 -2.87% w1 -2.82% | Tesla FSD in Sweden: Rollout Starts, What Owners Should Know
 Tokyo Electron (8035.T, Japan largest): 8,022 d1 -1.75% w1 -6.79% | NVIDIA and SK hynix shares fall after Trump declines to sign chip export bill
 SoftBank Group (9984.T, Japan largest): 4,439 d1 -1.73% w1 +4.97% | Nvidia Buying an Additional $1.5 Billion in SB Energy Shares Ahead of IPO
-Meta (META, US largest): 724.34 d1 -1.70% w1 +1.67% | Meta Spends $104 Billion. Would Halving It Help?
-Alphabet (GOOGL, US largest): 288.29 d1 -1.58% w1 +2.05% | US Premarket Movers for December 28, 2026
-Nvidia (NVDA, US largest): 139.90 d1 -1.36% w1 -0.93% | US Premarket Movers for December 28, 2026
+Alphabet (GOOGL, US largest): 288.33 d1 -1.56% w1 +2.07% | US Premarket Movers for December 28, 2026
+Meta (META, US largest): 725.70 d1 -1.52% w1 +1.86% | Meta Spends $104 Billion. Would Halving It Help?
+Nvidia (NVDA, US largest): 139.84 d1 -1.40% w1 -0.98% | US Premarket Movers for December 28, 2026
 Keyence (6861.T, Japan largest): 15,480 d1 -1.12% w1 +0.65% | Keyence Corporation - 6861 - Stock Price & News
 Novo Nordisk (NOVO-B.CO, Europe largest): 283.25 d1 +3.39% w1 +1.45% | Eli Lilly Is Up 24.9% in 2026 While Novo Fell 24.4%. Glemway’s January Launch Is the Next Test
 Hyundai Motor (005380.KS, Korea largest): 326,500 d1 +3.16% w1 +23.21% | Foreigners' Top Five Net-Selling Stocks Become Individuals' Top Five Net-Buying Stocks
@@ -199,7 +199,7 @@ Samsung Electronics (005930.KS, Korea largest): 183,700 d1 +1.60% w1 +2.63% | Fo
 Kia (000270.KS, Korea largest): 111,500 d1 +1.46% w1 +17.12% | Hyundai, Kia Airbag Deal: Up to $350 a Car, by April 8
 ASML (ASML.AS, Europe largest): 1,290 d1 +1.43% w1 -2.46% | ASML’s U.S. shares rally as Trump lets MATCH Act proceed without his signature
 Nintendo (7974.T, Japan largest): 9,452 d1 +1.31% w1 +5.02% | Nippon Ichi Software’s Village In The Shade Becomes A Reward In Japan’s Hometown Tax Donation Program
-SAP (SAP.DE, Europe largest): 191.84 d1 +1.12% w1 +4.64% | Wall St opens lower as China chips bill, Cuba strikes weigh
+SAP (SAP.DE, Europe largest): 191.80 d1 +1.10% w1 +4.61% | Wall St opens lower as China chips bill, Cuba strikes weigh
 
 ## WATCHLIST EVENTS NEXT 8 DAYS
 TotalEnergies (TTE.PA): ex-dividend 2026-12-31
