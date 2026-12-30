@@ -1,4 +1,4 @@
-MARKET DIGEST generated 2026-12-30T22:17:42+00:00 (UTC). Delayed public quotes. d1/w1/m1/ytd are % changes; yields in %, changes in bp.
+MARKET DIGEST generated 2026-12-30T22:31:39+00:00 (UTC). Delayed public quotes. d1/w1/m1/ytd are % changes; yields in %, changes in bp.
 
 ## EQUITY INDICES
 S&P 500 [US]: 7,331 d1 -0.84% w1 +0.18% m1 -0.18% ytd +7.10% (as of 2026-12-30)
@@ -28,17 +28,17 @@ Dow fut [Futures]: 50,302 d1 -1.00% w1 +0.26% m1 -1.08% ytd +4.07% (as of 2026-1
 Russell 2000 fut [Futures]: 2,664 d1 -1.53% w1 -1.23% m1 -3.27% ytd +6.63% (as of 2026-12-30)
 
 ## FX
-EUR/USD: 1.0604 d1 -0.67% w1 -0.95% m1 -3.01% ytd -9.73% (as of 2026-12-30)
-USD/JPY: 162.26 d1 -0.20% w1 +0.35% m1 +1.69% ytd +3.74% (as of 2026-12-30)
-GBP/USD: 1.2708 d1 -0.55% w1 -0.55% m1 -2.97% ytd -5.64% (as of 2026-12-30)
-USD/CHF: 0.8671 d1 +0.28% w1 +0.16% m1 +3.65% ytd +9.52% (as of 2026-12-30)
-EUR/GBP: 0.8339 d1 -0.16% w1 -0.45% m1 -0.11% ytd -4.40% (as of 2026-12-30)
-EUR/JPY: 172.02 d1 -0.88% w1 -0.61% m1 -1.39% ytd -6.37% (as of 2026-12-30)
-EUR/CHF: 0.9196 d1 -0.36% w1 -0.76% m1 +0.54% ytd -1.13% (as of 2026-12-30)
-GBP/JPY: 206.28 d1 -0.70% w1 -0.15% m1 -1.28% ytd -2.05% (as of 2026-12-30)
-GBP/CHF: 1.1020 d1 -0.25% w1 -0.36% m1 +0.60% ytd +3.36% (as of 2026-12-30)
-CHF/JPY: 186.64 d1 -0.79% w1 -0.05% m1 -2.14% ytd -5.51% (as of 2026-12-30)
-Dollar index: 106.96 d1 +0.14% w1 +0.80% m1 +2.46% ytd +8.83% (as of 2026-12-30)
+EUR/USD: 1.0606 d1 -0.66% w1 -0.94% m1 -3.00% ytd -9.72% (as of 2026-12-30)
+USD/JPY: 162.35 d1 -0.14% w1 +0.41% m1 +1.75% ytd +3.80% (as of 2026-12-30)
+GBP/USD: 1.2707 d1 -0.56% w1 -0.56% m1 -2.98% ytd -5.65% (as of 2026-12-30)
+USD/CHF: 0.8677 d1 +0.34% w1 +0.23% m1 +3.72% ytd +9.60% (as of 2026-12-30)
+EUR/GBP: 0.8338 d1 -0.17% w1 -0.46% m1 -0.12% ytd -4.40% (as of 2026-12-30)
+EUR/JPY: 172.09 d1 -0.84% w1 -0.57% m1 -1.35% ytd -6.33% (as of 2026-12-30)
+EUR/CHF: 0.9197 d1 -0.34% w1 -0.75% m1 +0.56% ytd -1.11% (as of 2026-12-30)
+GBP/JPY: 206.18 d1 -0.75% w1 -0.20% m1 -1.33% ytd -2.10% (as of 2026-12-30)
+GBP/CHF: 1.1021 d1 -0.25% w1 -0.36% m1 +0.60% ytd +3.36% (as of 2026-12-30)
+CHF/JPY: 186.96 d1 -0.62% w1 +0.11% m1 -1.97% ytd -5.35% (as of 2026-12-30)
+Dollar index: 106.95 d1 +0.13% w1 +0.79% m1 +2.45% ytd +8.82% (as of 2026-12-30)
 
 ## COMMODITIES
 Gold: 3,537 d1 -0.76% w1 -1.95% m1 -3.51% ytd -18.52% (as of 2026-12-30)
@@ -125,15 +125,15 @@ SNB: rate 0.00 (checked 2026-12-30); last move hold on 2026-12-10; next meeting 
 2026-12-30T14:00:00-05:00 USD [High] FOMC Meeting Minutes: consensus n/a, previous n/a
 
 ## HEADLINES: FED OFFICIALS
-- Data center buildout fuels Fed’s inflation worries, minutes show (WCIV, 2026-12-30T22:03) https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd2JsN3I2SlhfS19IZUxwV3RfeUwxdmZOTFpOcmVib3RCQUY5aV9DRGtDdzVXRWl5WTItWlU5cUVHRHMtUzA0NVZXeno1UnQ1SU5BYXI2VVRSemlMa3NFMDRMRkRRQVhnMXU2Z1NzUXdQbTc0Wk1MSTZIMWtTM3Z5VldmYnkxa3g3TjkzQUV1MkVvNVk2dnloWEFwS0VwQWxXUGtiNVh0dXBXM18wVGlkTzIwMEoxUlBheElHX3Njcm95YzJQOU9ocg?oc=5
+- Data center buildout fuels Fed’s inflation worries, minutes show (WBFF, 2026-12-30T22:05) https://news.google.com/rss/articles/CBMizgFBVV95cUxOWkUyOVdCcFlfT1o1V3EwSUlXUHkxbGJwb3FVamVHczY4Yno5dEJyTlpyNEJPdWtJZDdnazlWZXhsZzVKTGtUM0FheE5ldzBHLVFGdzg4VHVlUWlqZHRLXzJXSnh2QmVmV1o1Q19YLWp2MTk4amoxZ2l1MjBkSUpaWnNZMEhuVlFDcG9LN0ZlMHZSb05BaHpjVEZwMXhtZWNRVFZYSFgtRmF3ekNaRjg2MHNHT001bWNUQ05RTnZJNV9JYVd3N2lQUk5BUUdiUQ?oc=5
 - Could the Fed raise rates by half a point in January? What the minutes say about bigger hikes (Nacionale, 2026-12-30T22:01) https://news.google.com/rss/articles/CBMirAFBVV95cUxQRlRNNUlxVFhfQlI4WTdFWmdqM1lBcUU5bnA1Z1JhZmpneFI3STZHcUhqalBXOXhaalFDcEhydXV0UUhwZjgwRG0ydnptUXRJa1UwTmJjNV94UXIzekVFYm8yNGlpdk05c1VKWlVGYlZRdGdBZEdDaFQtbGxCWVRnaXM3Q1ltMXNLLXluTEtBVFdLekF3M1dZb05sR1RVSGlnOHc3Q1VIb2tYTFBQ?oc=5
 - Fed Expects More Rate Hikes as Inflation Concerns Persist (NTD News, 2026-12-30T21:44) https://news.google.com/rss/articles/CBMilAFBVV95cUxQcldmdDlKdUFBT3dQWG1xcmpUMEhmalpLUVphSnhncDFNTE5la3pMRFhoZURYRkFMcFBBNXcwdnRnay1JUWRhVVNOMDJwOGZNa05RYUtsaDF4N1F6SzZXRk0zY3JxcDFxYWVzOEJiRUdOZGJjbVlSR2J6YlYzbVBYYWZSY2dwbXBWNnhLSDVWR2xxVnp4?oc=5
-- Fed Officials Signal More Interest Rate Hikes Ahead, Minutes Show (tippinsights, 2026-12-30T21:26) https://news.google.com/rss/articles/CBMilAFBVV95cUxOcFRNcXpVS2pCeW43VmtfVy1aWVBuTlNzcG1mbEU1Y1g0VW9MYmEwcVJjbElUOUJ2clVNVkxPV2lZRGpnRTd6NHlLQmh4aTVoRXZIWjR4QlJLbW4wbVJzUEZJWlgtNGxuUE1tb0tSVHFaYXpzWldTX0pkOFBOcG52dF9sNm14Mlh4WE9Rb0NHdzVSZ3ct?oc=5
-- California braces for days of dangerous storms, flooding and heavy Sierra snow (WPEC, 2026-12-30T21:11) https://news.google.com/rss/articles/CBMiswFBVV95cUxPa0tRZzJBTS1adVp0ajZmTVVISWZUMFdYRVd5dk15d2ctdDV3VTJRcGpIalVQRmNySnluSUZiaG1ITGVXVkZsaHA5Szcxdl9LVVhlcXpzV0ZaNmNNdmRNUXhlVjN5dWFraGlqTnQ4bzhncUNxLTdNSFRaY3ZzaTBiZ0xXVTdtSS1BdnZ1MWhHWEU2Y3JkVWdfZHNpSFVnZmRRSC03ak1JMmg4UUlWTDR1X3VKcw?oc=5
 - Fed officials worry cyberattacks could hurt the U.S. economy (The Washington Post, 2026-12-30T21:11) https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcEQ4bDJUOThuOW9lSHZaOFFlaDhuSnhWLUhQUHJRZDZYNXhYNmEyM1pDNTJQREhERlJFXzN0WFA1MXVOQWlpLTFkQzNlcGdXUlhaNk82Mk94d0lGd3dMNW9aN2t0N2trbkIzQW03cnNJQkxWYnY4NXc1TjJJRkY3dEtCZy1faTZkNV9YWGIxTDNJMnFPTkxHM3NUVVQ4RU41TjczUTVvNDlFdw?oc=5
+- Erika Donalds outlines education agenda as Florida gears up for Byron Donalds inauguration (WWMT, 2026-12-30T21:02) https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM3VLVXFBeEltQnFFQmlwV0dlZGY4aTc4Nmw0Uk1ZMjN5SmZUT2pfN0Y2eE1jNkJPUzhtbGNpc29QTjBXT3pwWmdiMWhJdXhlT3V3X0F6bVBvY2RkQVhtOFBRZ0RzS1ExWkwxdWJsOWFDd05YU2VRMU9WZ3M3R0paMGVkV0d3bHFYSDF2bFpmczN0S0ZTdWJ3dmxqWGJ6b2tPcWd0SkoyTFZoRVVDRW9KdWtibUtsVUl1aTV0MUQ2RFJSTDA?oc=5
 - 'Almost all' US Fed officials see more interest rate increases needed, minutes show (www.thenationalnews.com, 2026-12-30T20:58) https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRjNHX25VUS1UcjBuU3lJb2RtY25COHRLYUlXb3o2N3VscWw3UDlGUktMZkc3X2RSMkNTMlE4ejBjWGJLSmhqRmZ3SEpUSmhTVDliR3RCVGRFRU5ZMWQ0TXYtTnFSeUpVNEpYamtlcEVTYVc0NkpYUDBmbjVvb285NlprWlVVR1lwOG93?oc=5
 - Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern (Reuters, 2026-12-30T20:50) https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5
 - Fed Minutes Point to More Rate Hikes in 2027, but None Is Promised (Digital Boom, 2026-12-30T19:58) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PNWVpVy1qbjRDYzI5N0ZYb0taRWZQMUJjZHVmRHB4bG9fb1g5dWFFOW1vT0VkUnlEblpISFNQdnVjTkFOSmU4NmxoYVZZNFl1c3RuUzJSOGQ3bTVpTmloc2lOejl4blU?oc=5
+- Fed officials see 'gradual' rate hikes, but jumbo hikes are on the table for 2027 (Yahoo Finance, 2026-12-30T19:56) https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV0VzWE1ZWjh0OTFxYkd3S2UtbnVoZXJLbF9HZi1BVk0wS3BCRUFOM1RhSjlESi1QMjRRSl9FSnJJd25ZTzBJM2U1dTZxdWtYR1ZtMnQySF8yUmEtcWhqeVc2cVhyWGIxNl9reWpvQmNhNFJpc19WMFQ5R2hOQ3RkQ3hGb2w1bmhXYVhJbXotNFZyZkszQ09RUTVkMkJuSUtEYmF0U0NLS0VoVjZ1RGV6VzNwd0hiNlNjWlRQZDU4ZThJZVlWTVJGVFZxS25pWHZJ?oc=5
 
 ## HEADLINES: ECB OFFICIALS
 - Euro Slides to 1.0613 Low as Fed Hike Odds Widen Rate Gap With ECB (JournalArta, 2026-12-30T15:24) https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMk1uWlNaZFJ5R2l6cVppN0ZhcTFWdEgxcDJySVNrYjdCVjF2Nnlzak5IWHdabF9XbC1ZaE9xMURzbWF5MVVnRVFGN3RyM2pfYUhFYXZnQnlMdkNWa2U0SDJrTi1yVXVDMHI2MFZKRkFxcnpURHM3UDRkMnZTSktwQ1hQVnNiS2p2VnVNN012bHlyTTZ4WC03a3dacXR3RzU1S0ZYYldmX1U?oc=5
@@ -160,18 +160,19 @@ SNB: rate 0.00 (checked 2026-12-30); last move hold on 2026-12-10; next meeting 
 - Save Our Canyons cites environmental impacts in campaign against proposed gas pipeline crossing Summit County (Park Record | Park City, Utah, 2026-12-30T21:31) https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRk5wYlE4Tl9iVUVLZi10a2UtTlFhWU5lV0VMNVRDM3ZjYUNPTHVfM2gzOVd0c2J5dmhnSFlkbGdNZ0NGeVowYnFYMzBqNnQ5cUhyaTRGZnpycUpDakJuaFJYUnRSb2RwWGJwbHowUUgxV3pwcXc2MFZ5SmFBVF83X3llRW9Md2ZQWVNkSWUwVE44QWtiNm42YXVrUW5lVmRPNFI1ampVb2x1bDV4SnlJRS1rM1NTdVVuR3VOS09QQ2lRTGlGRVVXbFZtemdPTDBvRjFJaXZWd0JFeWdvVXRBc1p3?oc=5
 
 ## HEADLINES: WORLD
-- Airstrikes reported across Yemen and Saudi Arabia, and other Mideast news (AP News, 2026-12-30T19:36) https://news.google.com/rss/articles/CBMipwFBVV95cUxQMnFucWNnTVZzVENWQWd1VUhuOHg5SHJXSVczRmhpMEdZRDRUanpMekpDcVIxVWFkZWY4QXVCQ29JWjBqclYxWTdvbDY5cmZZdFZ6d3IwWlYwN25IcWFMbVdMYmdZUnlXSGprTms5bEhVYnZ1Skdzb2d4cl9iRFF5NmgyYnZyUHJCdTdkaTlPMmpmaURrQ2w5M2lBRHhNZzY1VVl0aUFDcw?oc=5
-- Massive prisoner swap begins as Russia batters Ukraine ahead of holiday truce (NBC News, 2026-12-30T19:20) https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaklHcnhjWFp5aXZBZkMzOC1ac3k1SS00RzZfT09vcTRQVm05cmdNdkk2ci1TUDBiMjcwTW9uR01DX2VHUGV3Qk9uRzZSYnRzSkZXN3lvN0Q4c0tMNnBjVWhocGVsOENIQTVRQVp0ZGF1TGtNcUpYVnN6VllyWjdveFMtSXZIQWcyb2JkdDZRenhlR09kMUZkWV91RTRBMGQ3YVJzMDJxWE96WlBuTVZmWGxrZzdfMFJSNi13?oc=5
+- Airstrikes reported across Yemen and Saudi Arabia, and other Mideast news (AP News, 2026-12-30T22:00) https://news.google.com/rss/articles/CBMipwFBVV95cUxQMnFucWNnTVZzVENWQWd1VUhuOHg5SHJXSVczRmhpMEdZRDRUanpMekpDcVIxVWFkZWY4QXVCQ29JWjBqclYxWTdvbDY5cmZZdFZ6d3IwWlYwN25IcWFMbVdMYmdZUnlXSGprTms5bEhVYnZ1Skdzb2d4cl9iRFF5NmgyYnZyUHJCdTdkaTlPMmpmaURrQ2w5M2lBRHhNZzY1VVl0aUFDcw?oc=5
+- Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery (Reuters, 2026-12-30T21:55) https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5
+- Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce (The New York Times, 2026-12-30T21:07) https://news.google.com/rss/articles/CBMilgFBVV95cUxPNGU1R1k3RXJha1pfdnROc1RNUkkwME9QdjZvbWJzVUE4SUlEVFhTNWdtcTJUZWEzdENqTkMtWXlYRWQ1YnVHdHhTNXpHenprUVJHV01sQk1zcWl1ZVFrdHRpVG82MDV1b3JPQ0tLNWRSUTFDVjdkdUJpVFFKbWZIUU5KRlJ6RFhMYUQycFlNakl4dkJBX2c?oc=5
+- Kyiv, Moscow swap POWs as Russia pounds Ukraine ahead of New Year truce (Reuters, 2026-12-30T20:55) https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB?oc=5
+- What to know to start your day (The Washington Post, 2026-12-30T19:31) https://news.google.com/rss/articles/CBMigwFBVV95cUxQRWZ3UXJRcTB6dFdkRlo1SzhRakQ2UkRHVFhMV3RvQ3RpaHhPSENSZzJhZWMtWnVjRjZCOGNOOFplYVQ2akFPeXIxQ2tTcEdtSldMakYyMmFjdlRJSUhFMll2eFg3TmZ2QWNhZlduRF8taFo1dmt5V0NPLXlfMWpFeUVsYw?oc=5
 - MAGA Host Dramatically Turns on Trump Over Pointless War (The Daily Beast, 2026-12-30T18:18) https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcTNEOUxSUzc2dGVoSWV6elJfMzZ1VmE1cGxfX0xIcE5YWDl5eEVJU1hxOHBfTFNPb21wS195TXNJLXhRMThITzJzQUpDcGJVVkstc2VRdUM0MmpPcENJQ0pTTldNODJIc3Zya0JJbURKVi1PTG4yNHpjTTBqampDeE53NFhjSWlEUzhfX3ROSVN4bldZbEpOZE81Qkg5UXY4VnYwY0hCeHZGQQ?oc=5
-- The Make-A-Wish Presidency (The Bulwark, 2026-12-30T17:31) https://news.google.com/rss/articles/CBMiZkFVX3lxTE90dVZENHV5N0ZfMWFmSXJ5ekdLWVh2akhMZ3Q5WFh0VXhtajE2QlkwNGM1TVVOZE5VbmltU3hOUENEN3p1S2xPT0c3QkdtTWduTk4zSW9hV2NrbV9QcFJPTmZkSlc4Zw?oc=5
 - Armed attack threats prompt urgent US warning to travelers: 'Develop contingency plans' (Fox News, 2026-12-30T17:23) https://news.google.com/rss/articles/CBMisgFBVV95cUxQNGtoN0FqdXdfaFRCRnQ0ZGxIcWgwTFRkZXoyR09mX0gzTl8xU19QaFZRMVZObElidHhFTXhPUkRsMGszS2lXeUVhWUpaZ1d2aFlsUFpIamljUEpJM0ViSklWUGhGVjV0dzB3OWhicnBrU3NzU21aMG81WTZfdW5MNFBTb1RjeVBmRE92anY4ZEU5U2d0NHVfLVlHVEt2UXBBQVJzM3BlOGJ0UUxHazlmLUln0gG3AUFVX3lxTE9lU214RjJtWWdnZ3YtMDFBM1JtOFRzcEFNa3dDOTEtWWpZN1ZkMDc0ZjhHdHZrcGZhZ2t5WVNWMDBwblVjYW1fR2FFUzFBX1gwVl83RTlXZ3NUUnVUd3RCTk9lMFZxaERzVmZlVDhUSXF3NlV6MldHUExrdHhqb2h0b0xQUDEzX0xPNlAxNTh1N201ZHdxaUtlNkpEcjFhV0dSM19DUXNpMTJqOXJ1RDIyMHRZWlNROA?oc=5
-- Guy Busted for BASE Jump Off the Leaning Tower of Pisa (Newser, 2026-12-30T16:58) https://news.google.com/rss/articles/CBMimwFBVV95cUxOZnpwSTdjT3Qwb2VvREVzNkFyZS1zZmZ1Zm1td0NCMWVBTE5RNEZjeWxDakRXeTEwR2haOFhFVXNFb0lJaWxLLUhNa19IanNCeTY3a3dVNUVlQ3R1RDVJeEJTcDRjTERUYUlfMS0wanZDUFJHREx1UmRDUXpmQ2Jac1d5SzhWSG82cF9xNjBwTVM2cjNvdUlvVmZITQ?oc=5
-- Ukraine hit by huge missile and drone attack as Trump says Putin wants peace (The Guardian, 2026-12-30T16:25) https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3pBR2tGYmVvQURvMDlzak5qVTJjU3NRdmhUY2NYeFpHQUZxMGJIYlFhSE9KaGFXbmdjUGNnLTR4REJya3Z6UGcyQW5qR1ljUjlJalhoTzhwNWIyNDlQV0xPWEJpZHpOT3B1cTBES1BpbnAzNXVmUmVmbkwwY2ktZEZRTFd5Vm1naC1Nc05RZ0Ricml0Ul9ZVGZjN1JiUlg5aWJJdWd3am94SWdkYnliSXNRZzZHTnIyQ3Fv?oc=5
 - Global temperatures rise again as record-breaking El Niño wreaks havoc (The Guardian, 2026-12-30T16:02) https://news.google.com/rss/articles/CBMipwFBVV95cUxQRW1jY3QyN1VJOTNxQ0hCdlBwejdMUzFBbUhqN0NoOUpIaFFoSHdna1ktc3dVNW9Ua0o5U3RDV0dXSEoyeXdrSFF2eUFEMVVDbjR0N183Sl9Id19zdWRaejBiTXNMVDR6ZTU4aHhkRDUtUDRKNTR4dVNFQi1zRExXcGhoRC1OX1E1c21YMlBUMEcyZllZWGJfMjJMR2FuR1V3TDBJZlFKUQ?oc=5
-- Mozambique condemns attacks as Catholic bishop says 34 worshippers beheaded (BBC, 2026-12-30T15:35) https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RR2lQVTNOYzJaUEhubFRvdHlhM2hEMUJNYXdlRGNRYzhzcEJXTHA4dGd5X2dDSEphNWNQcms1bjR4RGhWLTZxZVdsS2cwMjZmNm9Qc2o3dkY3amc?oc=5
+- Powerful Home-Grown Ukrainian Ballistic Missile to Enter Mass Production in 2027 (Kyiv Post, 2026-12-30T15:25) https://news.google.com/rss/articles/CBMiS0FVX3lxTE1HNUtkS0hTQ2xlbXpfU0Q3WHh4cTZpalp6WWFVdzJfVEdyN3BfTmpXOHV1YW9JTjdHb0x0M3UxZG8yV3JzSmFGZ0VNcw?oc=5
 
 ## HEADLINES: BUSINESS
-- Dow drops nearly 500 points as tech weakness drags market to a third losing day (CNBC, 2026-12-30T21:33) https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5
+- Stock Market Today: Nasdaq Edges Up Ahead of Fed Minutes (WSJ, 2026-12-30T22:03) https://news.google.com/rss/articles/CBMihwFBVV95cUxQVDZVS3RzX2lnU2NSM09KSUN3Mmpka3YxZEg4cm9IQXJ5czJmVXRkUGxzLWQyWXVrQXpvYjNyUHN2TW9OOFVVMlkwdFFXOHpCYk5NQ1F2UmlnOTJQMnFhMU5WdE9zTjBzNWVOQjAxUC1iTGlSeGtOLW5oMTlZNWhsTzQxTnM5dE0?oc=5
+- Wall Street’s losses mount in final stretch of 2026 as U.S. stocks fall for third straight day (AP News, 2026-12-30T21:19) https://news.google.com/rss/articles/CBMikwFBVV95cUxNVmNhSHJmenl3YWFYYTJvcjRLRi1YbjBoU29Vc1dod1FWWFZQeXZjTnZqc09hOHJxTmVyRXJIOEkzbE56T3loU3p0RTd0aGZ2YXkwLVRIQldCSWlTSGVSY3NJaVVTWWZSaGk0TnFLVkxNYVYtRkk1a1E4SFRVVzduaTZHMkc5M001YWJpaUxYQUpmYWs?oc=5
 - 3 of the worst restaurant trends of 2026 (The Washington Post, 2026-12-30T21:00) https://news.google.com/rss/articles/CBMihAFBVV95cUxOdWFwSWE2OXRHT0p3cENLNVBGbHpiblJHMHdtd3hXS0t1cHFHR1ZOc3J2ZGIyd3FhaXpMYXFnVXBwUm5UVGM2c1Jxb2V1dFBkY1RoU05lbkFERVg5SHUzekNuZW5NdDUzZzFkM3J2V0FrUmxTZ2VGR0hvZzJYVFRDY3hMRTk?oc=5
 - Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East (WSJ, 2026-12-30T20:56) https://news.google.com/rss/articles/CBMimAFBVV95cUxQa19sQUhwdjdkc0RNTVlETnFNM2g2UUhrT1RfekpsSjVDSzNFQ3hCajRlTFM1MEQ5NGt5RkZJZko2LWQyNXdRbUM2MFhwMnV5S09lYnQ5YmJwQUg4NEdEY21PNWNNX3lVVkt3N3RqMW9GcjM2YVFmQzhFLWFlWlk0VDQ5bDFEZXlHUGY1UjFkQ0JIdXhTZUg4cQ?oc=5
 - 12 Trend Predictions for Life in 2027 (The New York Times, 2026-12-30T20:54) https://news.google.com/rss/articles/CBMid0FVX3lxTE5OVFc4eGxLSlN0S3JaMjdHaTBJZVdJUXhoNnROUXRwS3ozcTQ5SF9jU00zbWZ1aWg0dW9JaFRmczczV2xxS2l5V1paZ1JPYXlnSF81UU1QSkV2TzZvWng4WG9qT2EtYnlRWmpmaXZjZ0t2X2FsbjMw?oc=5
@@ -179,23 +180,22 @@ SNB: rate 0.00 (checked 2026-12-30); last move hold on 2026-12-10; next meeting 
 - Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern (Reuters, 2026-12-30T20:50) https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5
 - Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute (Bloomberg, 2026-12-30T20:49) https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5
 - AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert (The Guardian, 2026-12-30T20:12) https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTkJkTzVOWVBRTG85MjlKTlhMQXFpM0JhYldvYlJGQUJJUFVjUVNUX1dNdnUxYVM5UlhtTmx3Z19aUkhheENQVTVDTVc1dGd3VUlpS1I2Y3l0Y05WazFtSnY5ZUdzRmtmZXdXVjdpcW05U1V4aHFMYzlmWk55MVg1WHRCU2lMWnZtb2xvOVVOVV9aaWlJekhwSmg4djk5RFRGdG5rSWQ3djF0aDloUThSa2pJZlppaDFPMlVyTV8xVFM0QlB2S3hXalNSc0ZDZVlaa041aFBRNDlUV1RXRmN3OXNR?oc=5
-- Nobody asked for this AI future (Silver Bulletin, 2026-12-30T20:08) https://news.google.com/rss/articles/CBMibEFVX3lxTE1KVjVqZXhrR1JCSXNwbExtUTYtV0VXcnZSUEJTRTcxQl8zTkZxWDcySElkYnQ1MklPalZLSzdyaFNmeUtjTGIwbjBwczJ4bzRCTXVhSVRCb1RudjluWkRWdzNvTzV4T1pCLVFGNg?oc=5
 
 ## WATCHLIST MOVERS (largest daily moves, with the latest headline)
 Hanwha Aerospace (012450.KS, Korea largest): 752,000 d1 -3.22% w1 +3.58% | Korean defense ETFs rally on surge in orders
-SK Hynix (000660.KS, Korea largest): 1,124,000 d1 -2.85% w1 -4.91% | 17 South Korean Analysts Reflect on 2026 Errors After Students Discuss SK hynix
-Samsung Electronics (005930.KS, Korea largest): 176,100 d1 -2.76% w1 -1.57% | Samsung and SK Hynix Shares Tumble as Investors Expect AI Buildout Slowdown
-Nvidia (NVDA, US largest): 136.67 d1 -2.46% w1 +1.29% | Nvidia’s AI Chip Dominance Faces a 2027 Inference Test
-Meta (META, US largest): 705.19 d1 -2.34% w1 -3.67% | Meta stock falls as AI chief apologizes for belittling remarks
+SK Hynix (000660.KS, Korea largest): 1,124,000 d1 -2.85% w1 -4.91% | SK Hynix Stock Rises Premarket After $7B ASML Order
+Samsung Electronics (005930.KS, Korea largest): 176,100 d1 -2.76% w1 -1.57% | BlackRock changes Korea ETF index to allow more frequent rebalancing
+Nvidia (NVDA, US largest): 136.67 d1 -2.46% w1 +1.29% | Cathie Wood's ARK Raises TSMC Stake 29% While Halving Nvidia
+Meta (META, US largest): 705.19 d1 -2.34% w1 -3.67% | BMO sets 14-month note linked to Meta stock, 3-to-1 upside capped
 KB Financial (105560.KS, Korea largest): 142,400 d1 -1.66% w1 +1.64% | Noteworthy ETF Inflows: AVEM, IBN, BABA, KB
 Alphabet (GOOGL, US largest): 282.05 d1 -1.23% w1 -2.71% | Shares of cybersecurity companies surged following a breach in Google's cloud
 Broadcom (AVGO, US largest): 393.69 d1 -1.08% w1 +1.22% | Michael Burry Swapped His NVIDIA Calls for Broadcom Last Week. Broadcom Has Climbed 26% in a Month, While NVIDIA Is Falling 3% Today
 Samsung Biologics (207940.KS, Korea largest): 1,591,000 d1 +8.45% w1 +13.24% | Samsung Biologics Reaches Labor Deal After Year-Long Dispute
-BYD (1211.HK, Hong Kong largest): 59.25 d1 +6.37% w1 +5.52% | BYD's Denza Z Lands in China as a HK$780 Million Chip Bet and a Subsidy Rewrite Converge
-LG Energy Solution (373220.KS, Korea largest): 367,000 d1 +3.53% w1 +4.71% | Stellantis Wants More Financial Flexibility — Another EV Battery Venture Is on the Way Out
+BYD (1211.HK, Hong Kong largest): 59.25 d1 +6.37% w1 +5.52% | BYD Faces On-Site Payment Audit as Horizon Robotics Tie-Up Lifts Shares
+LG Energy Solution (373220.KS, Korea largest): 367,000 d1 +3.53% w1 +4.71% | Chip Curbs, China Battery Tax Shift Loom Over Market's New Year
 Toyota (7203.T, Japan largest): 3,627 d1 +2.05% w1 +0.89% | Toyota Motor Advances on Hybrid Strength and Market Share Outlook
-Nintendo (7974.T, Japan largest): 9,707 d1 +1.67% w1 +5.26% | Playing the Legend of Zelda: Ocarina of Time? Check Out Nintendo’s 40th Anniversary Switch 2 Pro Controller
-China Mobile (0941.HK, Hong Kong largest): 80.60 d1 +1.64% w1 +3.20% | Zhitong Stock Connect Active Trades | December 30
+Nintendo (7974.T, Japan largest): 9,707 d1 +1.67% w1 +5.26% | Start Your 2027 Zelda Switch 2 Quest: Here’s Where to Catch a Restock
+China Mobile (0941.HK, Hong Kong largest): 80.60 d1 +1.64% w1 +3.20% | Southbound Capital Flow | Southbound capital recorded net purchases of HK$1.832 billion, continuing to accumulate shares of mainland Chinese banks, with nearly HK$700 million added to Agricultural Bank of China (01288).
 CCB (0939.HK, Hong Kong largest): 10.6700 d1 +1.52% w1 +4.20% | SH Comp Rises 21 pts for Day as BYD Company (002594.SZ) Surges Over 5%, CONTEMPORARY AMPEREX (300750.SZ) Gains Over 4%
 Meituan (3690.HK, Hong Kong largest): 69.75 d1 +1.38% w1 +2.05% | China Limits Food Delivery Subsidy Wars and Fines Meituan and Alibaba
 
