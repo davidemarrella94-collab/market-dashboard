@@ -1,7 +1,7 @@
-MARKET DIGEST generated 2026-12-30T03:42:37+00:00 (UTC). Delayed public quotes. d1/w1/m1/ytd are % changes; yields in %, changes in bp.
+MARKET DIGEST generated 2026-12-30T04:39:28+00:00 (UTC). Delayed public quotes. d1/w1/m1/ytd are % changes; yields in %, changes in bp.
 
 ## EQUITY INDICES
-S&P 500 [US]: 7,393 d1 -0.34% w1 +0.60% m1 +1.31% ytd +8.00% (as of 2026-12-29)
+S&P 500 [US]: 7,393 d1 -0.34% w1 +1.09% m1 +1.80% ytd +7.49% (as of 2026-12-30 (TradingView))
 Nasdaq 100 [US]: 27,756 d1 -0.60% w1 -0.51% m1 +3.85% ytd +9.92% (as of 2026-12-29)
 Dow Jones [US]: 50,456 d1 -0.05% w1 +1.32% m1 -0.63% ytd +4.98% (as of 2026-12-29)
 Russell 2000 [US]: 2,686 d1 -0.22% w1 -0.35% m1 -2.33% ytd +8.24% (as of 2026-12-29)
@@ -14,45 +14,45 @@ FTSE 100 [Europe]: 10,946 d1 +0.07% w1 +2.44% m1 +3.17% ytd +10.21% (as of 2026-
 FTSE MIB [Europe]: 51,583 d1 +0.36% w1 +3.63% m1 +6.66% ytd +14.77% (as of 2026-12-29)
 SMI [Europe]: 15,107 d1 -0.40% w1 +2.00% m1 +1.95% ytd +13.86% (as of 2026-12-29)
 IBEX 35 [Europe]: 19,552 d1 +0.07% w1 +2.16% m1 +0.85% ytd +12.97% (as of 2026-12-29)
-Nikkei 225 [Asia]: 60,985 d1 +0.38% w1 +1.31% m1 +1.04% ytd +21.15% (as of 2026-12-30)
-KOSPI [Asia]: 5,166 d1 -1.38% w1 -0.14% m1 -1.05% ytd +22.59% (as of 2026-12-30)
-Hang Seng [Asia]: 22,757 d1 +1.16% w1 +2.37% m1 -0.64% ytd -11.21% (as of 2026-12-30)
-Shanghai Comp [Asia]: 3,564 d1 +0.04% w1 -0.41% m1 -2.44% ytd -10.20% (as of 2026-12-30)
-Nifty 50 [Asia]: 25,322 d1 +0.19% w1 -0.56% m1 -3.17% ytd -3.09% (as of 2026-12-30)
-ASX 200 [Asia]: 9,071 d1 -0.08% w1 +2.20% m1 +2.69% ytd +4.09% (as of 2026-12-30)
+Nikkei 225 [Asia]: 61,017 d1 +0.43% w1 +1.36% m1 +1.09% ytd +21.21% (as of 2026-12-30)
+KOSPI [Asia]: 5,148 d1 -1.72% w1 -0.49% m1 -1.40% ytd +22.16% (as of 2026-12-30)
+Hang Seng [Asia]: 22,709 d1 +0.95% w1 +2.15% m1 -0.84% ytd -11.40% (as of 2026-12-30)
+Shanghai Comp [Asia]: 3,558 d1 -0.13% w1 -0.58% m1 -2.61% ytd -10.36% (as of 2026-12-30)
+Nifty 50 [Asia]: 25,450 d1 +0.69% w1 -0.06% m1 -2.68% ytd -2.60% (as of 2026-12-30)
+ASX 200 [Asia]: 9,066 d1 -0.13% w1 +2.15% m1 +2.63% ytd +4.04% (as of 2026-12-30)
 TSX [Americas]: 35,533 d1 +0.21% w1 +2.17% m1 +3.21% ytd +12.05% (as of 2026-12-29)
 Bovespa [Americas]: 168,225 d1 +0.74% w1 +1.92% m1 -4.85% ytd +4.41% (as of 2026-12-29)
-S&P 500 fut [Futures]: 7,461 d1 -0.26% w1 +0.62% m1 +2.09% ytd +8.25% (as of 2026-12-29)
-Nasdaq 100 fut [Futures]: 28,077 d1 -0.38% w1 -0.36% m1 +4.90% ytd +10.29% (as of 2026-12-29)
-Dow fut [Futures]: 50,839 d1 -0.00% w1 +1.26% m1 +0.04% ytd +5.18% (as of 2026-12-29)
-Russell 2000 fut [Futures]: 2,706 d1 -0.21% w1 -0.39% m1 -1.74% ytd +8.34% (as of 2026-12-29)
+S&P 500 fut [Futures]: 7,457 d1 -0.31% w1 +0.57% m1 +2.04% ytd +8.19% (as of 2026-12-29)
+Nasdaq 100 fut [Futures]: 28,053 d1 -0.47% w1 -0.44% m1 +4.81% ytd +10.20% (as of 2026-12-29)
+Dow fut [Futures]: 50,842 d1 +0.00% w1 +1.26% m1 +0.04% ytd +5.18% (as of 2026-12-29)
+Russell 2000 fut [Futures]: 2,706 d1 -0.22% w1 -0.41% m1 -1.76% ytd +8.33% (as of 2026-12-29)
 
 ## FX
 EUR/USD: 1.0626 d1 -0.47% w1 -0.75% m1 -2.81% ytd -9.55% (as of 2026-12-30)
-USD/JPY: 162.78 d1 +0.12% w1 +0.67% m1 +2.02% ytd +4.07% (as of 2026-12-30)
-GBP/USD: 1.2727 d1 -0.40% w1 -0.40% m1 -2.82% ytd -5.50% (as of 2026-12-30)
-USD/CHF: 0.8678 d1 +0.35% w1 +0.24% m1 +3.73% ytd +9.61% (as of 2026-12-30)
-EUR/GBP: 0.8347 d1 -0.06% w1 -0.35% m1 -0.01% ytd -4.30% (as of 2026-12-30)
-EUR/JPY: 172.90 d1 -0.37% w1 -0.10% m1 -0.89% ytd -5.89% (as of 2026-12-30)
-EUR/CHF: 0.9217 d1 -0.13% w1 -0.53% m1 +0.78% ytd -0.90% (as of 2026-12-30)
-GBP/JPY: 207.13 d1 -0.29% w1 +0.26% m1 -0.87% ytd -1.65% (as of 2026-12-30)
-GBP/CHF: 1.1042 d1 -0.06% w1 -0.17% m1 +0.79% ytd +3.56% (as of 2026-12-30)
-CHF/JPY: 187.59 d1 -0.28% w1 +0.45% m1 -1.64% ytd -5.03% (as of 2026-12-30)
-Dollar index: 106.82 d1 +0.39% w1 +0.62% m1 +2.70% ytd +8.69% (as of 2026-12-29)
+USD/JPY: 162.62 d1 +0.02% w1 +0.57% m1 +1.91% ytd +3.97% (as of 2026-12-30)
+GBP/USD: 1.2728 d1 -0.39% w1 -0.40% m1 -2.82% ytd -5.49% (as of 2026-12-30)
+USD/CHF: 0.8674 d1 +0.31% w1 +0.20% m1 +3.69% ytd +9.56% (as of 2026-12-30)
+EUR/GBP: 0.8346 d1 -0.08% w1 -0.37% m1 -0.02% ytd -4.31% (as of 2026-12-30)
+EUR/JPY: 172.75 d1 -0.46% w1 -0.19% m1 -0.97% ytd -5.97% (as of 2026-12-30)
+EUR/CHF: 0.9215 d1 -0.15% w1 -0.56% m1 +0.75% ytd -0.92% (as of 2026-12-30)
+GBP/JPY: 206.97 d1 -0.36% w1 +0.18% m1 -0.95% ytd -1.73% (as of 2026-12-30)
+GBP/CHF: 1.1039 d1 -0.08% w1 -0.19% m1 +0.77% ytd +3.54% (as of 2026-12-30)
+CHF/JPY: 187.48 d1 -0.34% w1 +0.39% m1 -1.70% ytd -5.08% (as of 2026-12-30)
+Dollar index: 106.81 d1 +0.39% w1 +0.62% m1 +2.70% ytd +8.68% (as of 2026-12-29)
 
 ## COMMODITIES
-Gold: 3,560 d1 -1.20% w1 -2.09% m1 -2.19% ytd -18.00% (as of 2026-12-29)
-WTI crude: 78.42 d1 -1.84% w1 -4.30% m1 -5.61% ytd +36.57% (as of 2026-12-29)
-Brent crude: 86.55 d1 -3.99% w1 -4.48% m1 -9.31% ytd +42.24% (as of 2026-12-29)
-US nat gas: 2.7920 d1 -6.53% w1 -20.21% m1 -20.02% ytd -24.25% (as of 2026-12-29)
-Silver: 41.24 d1 -0.75% w1 -1.63% m1 -4.46% ytd -41.20% (as of 2026-12-29)
-Copper: 5.4470 d1 +0.96% w1 +0.57% m1 -1.27% ytd -3.25% (as of 2026-12-29)
+Gold: 3,558 d1 -1.26% w1 -2.15% m1 -2.25% ytd -18.05% (as of 2026-12-29)
+WTI crude: 77.99 d1 -2.38% w1 -4.82% m1 -6.13% ytd +35.82% (as of 2026-12-29)
+Brent crude: 86.05 d1 -4.55% w1 -5.03% m1 -9.84% ytd +41.41% (as of 2026-12-29)
+US nat gas: 2.7910 d1 -6.56% w1 -20.23% m1 -20.05% ytd -24.28% (as of 2026-12-29)
+Silver: 41.20 d1 -0.84% w1 -1.72% m1 -4.55% ytd -41.25% (as of 2026-12-29)
+Copper: 5.4400 d1 +0.83% w1 +0.44% m1 -1.40% ytd -3.37% (as of 2026-12-29)
 
 ## GOVERNMENT YIELDS (USD=UST, EUR=Bund, GBP=Gilt)
-USD 2Y: 4.866 d +0.2bp w +0.4bp
-USD 5Y: 4.898 d +0.3bp w +3.8bp
-USD 10Y: 5.070 d +0.6bp w +5.3bp
-USD 30Y: 5.466 d +0.6bp w +5.1bp
+USD 2Y: 4.864 d +0.0bp w +0.2bp
+USD 5Y: 4.896 d +0.1bp w +3.6bp
+USD 10Y: 5.068 d +0.4bp w +5.1bp
+USD 30Y: 5.463 d +0.3bp w +4.8bp
 EUR 2Y: 3.082 d -0.9bp w -0.4bp
 EUR 5Y: 3.075 d -0.8bp w +1.7bp
 EUR 10Y: 3.279 d -0.5bp w +2.7bp
@@ -64,59 +64,59 @@ GBP 30Y: 5.633 d +1.0bp w +5.6bp
 
 ## SPREADS (bp)
 UST 2s10s: 20.4 d +0.4 w +4.9
-UST 5s30s: 56.8 d +0.3 w +1.3
-UST 2s30s: 60.0 d +0.4 w +4.7
+UST 5s30s: 56.7 d +0.2 w +1.2
+UST 2s30s: 59.9 d +0.3 w +4.6
 Bund 2s10s: 19.7 d +0.4 w +3.1
 Bund 5s30s: 68.4 d +0.3 w +2.2
 Bund 2s30s: 67.7 d +0.4 w +4.3
 Gilt 2s10s: 39.4 d +1.0 w +0.7
 Gilt 5s30s: 92.1 d +2.1 w +3.6
 Gilt 2s30s: 95.2 d +2.2 w +3.9
-UST-Bund 2Y: 178.4 d +1.1 w +0.8
+UST-Bund 2Y: 178.2 d +0.9 w +0.6
 Gilt-Bund 2Y: 159.9 d -0.3 w +2.1
-UST-Gilt 2Y: 18.5 d +1.4 w -1.3
-UST-Bund 5Y: 182.3 d +1.1 w +2.1
+UST-Gilt 2Y: 18.3 d +1.2 w -1.5
+UST-Bund 5Y: 182.1 d +0.9 w +1.9
 Gilt-Bund 5Y: 163.7 d -0.3 w +0.3
-UST-Gilt 5Y: 18.6 d +1.4 w +1.8
-UST-Bund 10Y: 179.1 d +1.1 w +2.6
+UST-Gilt 5Y: 18.4 d +1.2 w +1.6
+UST-Bund 10Y: 178.9 d +0.9 w +2.4
 Gilt-Bund 10Y: 179.6 d +0.3 w -0.3
-UST-Gilt 10Y: -0.5 d +0.8 w +2.9
-UST-Bund 30Y: 170.7 d +1.1 w +1.2
+UST-Gilt 10Y: -0.7 d +0.6 w +2.7
+UST-Bund 30Y: 170.4 d +0.8 w +0.9
 Gilt-Bund 30Y: 187.4 d +1.5 w +1.7
-UST-Gilt 30Y: -16.7 d -0.4 w -0.5
+UST-Gilt 30Y: -17.0 d -0.7 w -0.8
 
 ## 3M FUTURES STRIPS (implied rate %, d and w in bp of implied rate)
 SOFR Dec 26: 4.305 d -0.2 w -1.5
 SOFR Mar 27: 4.630 d -0.0 w -0.5
 SOFR Jun 27: 4.790 d -0.0 w +0.0
-SOFR Sep 27: 4.815 d +0.5 w +0.5
-SOFR Dec 27: 4.760 d -0.0 w +0.5
-SOFR Mar 28: 4.685 d +0.5 w +1.5
-SOFR Jun 28: 4.610 d +0.5 w +1.5
-SOFR Sep 28: 4.565 d +1.0 w +2.5
-SOFR Dec 28: 4.540 d +1.0 w +3.5
+SOFR Sep 27: 4.810 d -0.0 w +0.0
+SOFR Dec 27: 4.755 d -0.5 w +0.0
+SOFR Mar 28: 4.680 d -0.0 w +1.0
+SOFR Jun 28: 4.605 d -0.0 w +1.0
+SOFR Sep 28: 4.560 d +0.5 w +2.0
+SOFR Dec 28: 4.530 d -0.0 w +2.5
 EURIBOR Mar 27: 3.070 d -0.5 w -3.5
-EURIBOR Jun 27: 3.190 d -0.5 w -2.0
-EURIBOR Sep 27: 3.220 d -1.0 w -1.5
-EURIBOR Dec 27: 3.200 d -1.0 w -1.0
-EURIBOR Mar 28: 3.170 d -1.0 w -0.5
-EURIBOR Jun 28: 3.140 d -1.0 w -0.5
-EURIBOR Sep 28: 3.125 d -1.0 w +0.0
-EURIBOR Dec 28: 3.115 d -1.5 w -0.5
-EURIBOR Mar 29: 3.125 d -1.0 w +0.0
+EURIBOR Jun 27: 3.185 d -1.0 w -2.5
+EURIBOR Sep 27: 3.215 d -1.5 w -2.0
+EURIBOR Dec 27: 3.195 d -1.5 w -1.5
+EURIBOR Mar 28: 3.160 d -2.0 w -1.5
+EURIBOR Jun 28: 3.130 d -2.0 w -1.5
+EURIBOR Sep 28: 3.115 d -2.0 w -1.0
+EURIBOR Dec 28: 3.110 d -2.0 w -1.0
+EURIBOR Mar 29: 3.120 d -1.5 w -0.5
 SONIA Dec 26: 4.100 d -0.0 w +0.5
 SONIA Mar 27: 4.350 d -1.0 w -0.5
 SONIA Jun 27: 4.530 d -1.0 w +0.5
 SONIA Sep 27: 4.605 d -1.0 w +2.0
-SONIA Dec 27: 4.595 d -1.5 w +3.0
-SONIA Mar 28: 4.560 d -1.5 w +3.5
+SONIA Dec 27: 4.590 d -2.0 w +2.5
+SONIA Mar 28: 4.550 d -2.5 w +2.5
 SONIA Jun 28: 4.510 d -2.0 w +3.0
-SONIA Sep 28: 4.470 d -2.5 w +2.5
+SONIA Sep 28: 4.465 d -3.0 w +2.0
 SONIA Dec 28: 4.445 d -2.0 w +2.5
 
 ## CENTRAL BANKS (policy rates read automatically, date checked shown per bank; consensus only when a decision is upcoming this week)
-Fed: rate 4.00-4.25 (checked 2026-12-30); last move +25bp on 2026-12-09; next meeting 2027-01-27; consensus n/a; going in n/a; front implied 4.305 (Dec 26); peak implied 4.815 (Sep 27)
-ECB (deposit): rate 2.75 (checked 2026-12-30); last move +25bp, seen 2026-12-26; next meeting 2027-02-04; consensus n/a; going in n/a; front implied 3.07 (Mar 27); peak implied 3.22 (Sep 27)
+Fed: rate 4.00-4.25 (checked 2026-12-30); last move +25bp on 2026-12-09; next meeting 2027-01-27; consensus n/a; going in n/a; front implied 4.305 (Dec 26); peak implied 4.81 (Sep 27)
+ECB (deposit): rate 2.75 (checked 2026-12-30); last move +25bp, seen 2026-12-26; next meeting 2027-02-04; consensus n/a; going in n/a; front implied 3.07 (Mar 27); peak implied 3.215 (Sep 27)
 BoE: rate 4.00 (checked 2026-12-30); last move hold 5-4 on 2026-12-17 (4 for +25bp); next meeting 2027-02-04; consensus n/a; going in n/a; front implied 4.1 (Dec 26); peak implied 4.605 (Sep 27)
 BoJ: rate 1.50 (checked 2026-12-30); last move +25bp, seen 2026-12-18; next meeting 2027-01-22; consensus n/a; going in n/a; front implied n/a (); peak implied n/a ()
 SNB: rate 0.00 (checked 2026-12-30); last move hold on 2026-12-10; next meeting 2027-03-18; consensus n/a; going in n/a; front implied n/a (); peak implied n/a ()
@@ -182,22 +182,22 @@ SNB: rate 0.00 (checked 2026-12-30); last move hold on 2026-12-10; next meeting 
 - TSA announces 4 major PreCheck changes, significant expansion of Touchless ID (The Points Guy, 2026-12-30T00:26) https://news.google.com/rss/articles/CBMigwFBVV95cUxOQXhwNnBjbXhuWE1Eb184M1FMWi1ZSHNBT3YwNnBkeUF3ZzN4bk15SGZaTldLREM2TktvOG9QSkpxOGRvb0hadEV5YzFiZEMtUk5HV2kwWTk4dGdfbGNGRFUyVHZuSmFkc3pSMEJKRGQySlVONXRiRHlBVTVRQ3N1UzBsOA?oc=5
 
 ## WATCHLIST MOVERS (largest daily moves, with the latest headline)
-Hanwha Aerospace (012450.KS, Korea largest): 750,000 d1 -3.47% w1 +3.31% | Hanwha Aerospace Holds 'Cheonggeom' Delivery Ceremony… "A Milestone in Technological Self-Reliance"
-SK Hynix (000660.KS, Korea largest): 1,118,500 d1 -3.33% w1 -5.37% | Samsung Electronics, SK hynix fall as chip concerns weigh
-Samsung Electronics (005930.KS, Korea largest): 176,200 d1 -2.71% w1 -1.51% | Samsung Shares Poised for Worst Quarter in 26 Years on AI Doubts
+SK Hynix (000660.KS, Korea largest): 1,112,000 d1 -3.89% w1 -5.92% | Samsung Electronics, SK hynix fall as chip concerns weigh
+Hanwha Aerospace (012450.KS, Korea largest): 751,000 d1 -3.35% w1 +3.44% | Hanwha Aerospace Holds 'Cheonggeom' Delivery Ceremony… "A Milestone in Technological Self-Reliance"
+Samsung Electronics (005930.KS, Korea largest): 175,500 d1 -3.09% w1 -1.90% | Samsung Shares Poised for Worst Quarter in 26 Years on AI Doubts
 Alphabet (GOOGL, US largest): 285.55 d1 -1.59% w1 -1.59% | Why did Alphabet file an 8-K over the Gemini hack? The SEC requires it for breaches a company deems material
 Broadcom (AVGO, US largest): 397.98 d1 -1.52% w1 -0.45% | US markets today: Why Nvidia, AMD, Broadcom and other AI-chip stocks fell amid broader tech pullback? Explained
-Tokyo Electron (8035.T, Japan largest): 8,097 d1 -1.50% w1 +0.45% | Nikkei 225 Jumps 1.35% to 60,755.81, Reclaiming 60,000 as Advantest and Tokyo Electron Rebound
+KB Financial (105560.KS, Korea largest): 142,600 d1 -1.52% w1 +1.78% | Productive Finance Touts ‘Regional’ Support ... More Than Half of Lending Goes to the Seoul Metropolitan Area [Incomplete Productive Finance]
+Tokyo Electron (8035.T, Japan largest): 8,104 d1 -1.41% w1 +0.53% | Nikkei 225 Jumps 1.35% to 60,755.81, Reclaiming 60,000 as Advantest and Tokyo Electron Rebound
 HSBC (HSBA.L, Europe largest): 1,215 d1 -1.24% w1 +1.96% | HSBC Holdings (HSBC) Down 0.6% but Still Overvalued
-Nvidia (NVDA, US largest): 140.11 d1 -1.23% w1 -0.94% | Nvidia: A 51% Drop Is Not A Buy Signal (NASDAQ:NVDA)
-Samsung Biologics (207940.KS, Korea largest): 1,544,000 d1 +5.25% w1 +9.89% | Samsung Biologics settles yearlong wage dispute
-BYD (1211.HK, Hong Kong largest): 58.50 d1 +5.03% w1 +4.19% | BYD (1211) Sold Shares at HK$111.73 in 2025; Now HK$55.70
+Samsung Biologics (207940.KS, Korea largest): 1,570,000 d1 +7.02% w1 +11.74% | Samsung Biologics settles yearlong wage dispute
+BYD (1211.HK, Hong Kong largest): 58.10 d1 +4.31% w1 +3.47% | BYD (1211) Sold Shares at HK$111.73 in 2025; Now HK$55.70
 Novo Nordisk (NOVO-B.CO, Europe largest): 283.25 d1 +3.39% w1 +1.45% | Novo Nordisk Dips Modestly on Wall Street Amid Obesity Sector Reassessment
 LG Energy Solution (373220.KS, Korea largest): 366,000 d1 +3.24% w1 +4.42% | Seoul stocks sharply down late Wed. morning on chip losses
-Nintendo (7974.T, Japan largest): 9,750 d1 +2.12% w1 +5.73% | Where To Pre-Order Metroid Ravenous For Switch 2, The Special Edition & amiibo
+Toyota (7203.T, Japan largest): 3,628 d1 +2.08% w1 +0.92% | Is Toyota Motor (TM) Overvalued After 0.4% Rally?
 ASML (ASML.AS, Europe largest): 1,298 d1 +2.06% w1 -1.86% | Is ASML Holding (ASML) a Bargain After 1.9% Drop?
-Tencent (0700.HK, Hong Kong largest): 355.20 d1 +2.01% w1 +3.08% | Tencent (0700) Paid HK$477 for Its Own Stock; Now HK$348
-Toyota (7203.T, Japan largest): 3,625 d1 +2.00% w1 +0.83% | Is Toyota Motor (TM) Overvalued After 0.4% Rally?
+Tencent (0700.HK, Hong Kong largest): 354.60 d1 +1.84% w1 +2.90% | Tencent (0700) Paid HK$477 for Its Own Stock; Now HK$348
+Nintendo (7974.T, Japan largest): 9,724 d1 +1.84% w1 +5.44% | Where To Pre-Order Metroid Ravenous For Switch 2, The Special Edition & amiibo
 
 ## WATCHLIST EVENTS NEXT 8 DAYS
 JPMorgan (JPM): ex-dividend 2027-01-06
