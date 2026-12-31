@@ -1,80 +1,80 @@
 {
  "cftc": {
-  "tried": "2026-12-30T00",
+  "tried": "2026-12-31T00",
   "data": {
    "S&P 500": {
-    "date": "2026-12-21",
+    "date": "2026-12-28",
     "funds": {
-     "contracts": -376183,
-     "net_pct_oi": -18.6,
-     "chg4w": -6.9,
-     "pctile3y": 32
+     "contracts": -435924,
+     "net_pct_oi": -21.6,
+     "chg4w": -9.1,
+     "pctile3y": 14
     },
     "managers": {
-     "contracts": 899685,
-     "net_pct_oi": 44.6,
-     "chg4w": -1.5,
-     "pctile3y": 34
+     "contracts": 939191,
+     "net_pct_oi": 46.5,
+     "chg4w": -0.3,
+     "pctile3y": 59
     }
    },
    "Nasdaq 100": {
-    "date": "2026-12-21",
+    "date": "2026-12-28",
     "funds": {
-     "contracts": -9957,
-     "net_pct_oi": -3.4,
-     "chg4w": -0.3,
-     "pctile3y": 83
-    },
-    "managers": {
-     "contracts": 72801,
-     "net_pct_oi": 24.9,
-     "chg4w": -5.1,
-     "pctile3y": 30
-    }
-   },
-   "Russell 2000": {
-    "date": "2026-12-21",
-    "funds": {
-     "contracts": -26229,
-     "net_pct_oi": -5.8,
-     "chg4w": -3.9,
-     "pctile3y": 85
-    },
-    "managers": {
-     "contracts": 14553,
-     "net_pct_oi": 3.2,
-     "chg4w": -1.3,
-     "pctile3y": 16
-    }
-   },
-   "Dow": {
-    "date": "2026-12-21",
-    "funds": {
-     "contracts": 7672,
-     "net_pct_oi": 8.6,
-     "chg4w": 3.8,
+     "contracts": -9491,
+     "net_pct_oi": -3.2,
+     "chg4w": 3.0,
      "pctile3y": 84
     },
     "managers": {
-     "contracts": -2040,
-     "net_pct_oi": -2.3,
-     "chg4w": -1.0,
-     "pctile3y": 5
+     "contracts": 73766,
+     "net_pct_oi": 25.2,
+     "chg4w": -3.3,
+     "pctile3y": 32
+    }
+   },
+   "Russell 2000": {
+    "date": "2026-12-28",
+    "funds": {
+     "contracts": -36821,
+     "net_pct_oi": -8.1,
+     "chg4w": -1.2,
+     "pctile3y": 74
+    },
+    "managers": {
+     "contracts": 23100,
+     "net_pct_oi": 5.1,
+     "chg4w": 1.7,
+     "pctile3y": 35
+    }
+   },
+   "Dow": {
+    "date": "2026-12-28",
+    "funds": {
+     "contracts": 6283,
+     "net_pct_oi": 7.1,
+     "chg4w": 5.7,
+     "pctile3y": 82
+    },
+    "managers": {
+     "contracts": -407,
+     "net_pct_oi": -0.5,
+     "chg4w": -3.1,
+     "pctile3y": 10
     }
    }
   },
-  "ok_on": "2026-12-30",
+  "ok_on": "2026-12-31",
   "error": "",
   "v": 2
  },
  "gamma": {
-  "tried": "2026-12-30T00",
+  "tried": "2026-12-31T00",
   "data": {
-   "date": "2026-12-29",
-   "pctile1y": 33,
+   "date": "2026-12-30",
+   "pctile1y": 18,
    "negative": false
   },
-  "ok_on": "2026-12-30",
+  "ok_on": "2026-12-31",
   "error": "",
   "v": 2
  }
