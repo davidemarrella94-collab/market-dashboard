@@ -1,4 +1,4 @@
-MARKET DIGEST generated 2027-01-01T11:28:15+00:00 (UTC). Delayed public quotes. d1/w1/m1/ytd are % changes; yields in %, changes in bp.
+MARKET DIGEST generated 2027-01-01T11:41:53+00:00 (UTC). Delayed public quotes. d1/w1/m1/ytd are % changes; yields in %, changes in bp.
 
 ## EQUITY INDICES
 S&P 500 [US]: 7,266 d1 -0.90% w1 -1.53% m1 -1.87% ytd +0.00% (as of 2026-12-31)
@@ -142,21 +142,20 @@ SNB: rate 0.00 (checked 2027-01-01); last move hold on 2026-12-10; next meeting 
 - Euro on course for worst year since 2015 as hawkish Fed outlook weighs (www.tmgm.com, 2026-12-31T14:12) https://news.google.com/rss/articles/CBMiygFBVV95cUxNYzVvb0k0YUZoVnR3VlhHOFJBUVBVc1hJWDhWRTBKLW93bFNxTUxDd0JIZDktYTRzZEN2eklSaElOdnBuU0xBTzlFY253c3ZpQ2oyek5tTVVaSDNxUFNkYlZPbHktdU5DSWtpSDAyM1RyY0xLWFlLcEYtM0JfVzQzWEtfTkhaV0tobUNPczBJY3ktZEVSYkJpaVpzTUJaV0FBbkQ0M3hDNXJheUlsTUloRWo0TVJmY0ZDUnFSNE5QNFg3S2tGUkY2SDFn?oc=5
 - With Fed outlook hawkish, is the euro on course for its worst year since 2015? (www.tmgm.com, 2026-12-31T13:56) https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ3hwNm1xUE5WRlE2eklSUzRCZ1ljNUpwamZCelRqYzNFWmxxdVFaNUdDZE00UG0tcGRDRUZXNFRZb1RHWFBVSF9zd004QXlJZHM4LU11ZlpJQzNlWTNPb3ZEdmpNQXFJYVRMbXBxUmRISG42R1RSMEZSWnFDekxjSlk4dXFsNDgxcGNNc05YbDItOVFJUWtXU0JMLUJFSEZxUUt6TXJKRl90VDJ4YVFkbElQaG5kTkotWjIxSlp4Z1lkZ3hwQXk5eDhn?oc=5
 - Euro heads for worst year since 2015 amid hawkish Fed outlook (FXStreet, 2026-12-31T13:52) https://news.google.com/rss/articles/CBMipwFBVV95cUxNc0Vwazl2VHZLODNYcW1pUTJRZmxzSHlGQ2R4dGFLZ2IxNzFSRGFiUlZSYnNjS0RkVDRGOTF1TWVxQlFKZFBEUXpRTTJERlR5R1ZVOUpmLUJrVGl4VHNuZWhiOU56eXV6a3ZrSTRLYldManNVeDd4S3hJQmVCUktGTlFwM2FRNEtsVnJLQUtyS0ZNTW1Zay1fUm81M09sN0V0ZHgxVmhfUQ?oc=5
-- English cricket warned to expect major finance hit after slump in Indian media rights | ECB (The Guardian, 2026-12-31T11:31) https://news.google.com/rss/articles/CBMinAFBVV95cUxNV3FsZGpTUjg5SU1Rd1hrUzlwYUJrM3lBMWFkaThlZXZ1NXUtUEgzbGpOU3RHTVBFRmhGWG4wU0IxUlpqazAxQjlSY2tIS0EtSTltT20xbzIxQ1lHM1c2NDUyTVdNaFdfcXVHOWxiR0RCeXV2bUhLSWtSR25pTzU3WHgxWnVYT1lBWDZ3TU1EcjB1YnlWdGg2MmNXUnY?oc=5
 
 ## HEADLINES: BOE OFFICIALS
 - The two Greater Manchester areas tipped to 'outperform' UK housing market in 2027 (Manchester Evening News, 2027-01-01T06:30) https://news.google.com/rss/articles/CBMingFBVV95cUxQTkxwTkVaZjJYTHFRM01FdkFtaV9zX3ZqdnJVZ0ZrYXcwaTVUMzVLZnpPOXRWT2xXR21QV2hUQ1dDbllvNk9wUzVNYmtIS3JfTi1VTTNWNHg5MnFwUktOME5mOFUyUHJzdEJIemotNk9WM0tlYjN5eVRQQkR1YnRvdnVYWTBmMjVGV2R4bjdjSldGNncwTFU5NFhFQ05TQdIBowFBVV95cUxQejEwZUZ3aU5wWjNZZ0h6QWkxZkx2bXpQemlxWjRfZzdncGFoaXFoeGVFb3VZTUhIZy1BcnZUZXZkZmtpbGpPcWtJY0pkelJ5VWJia2M3ODFOTUdBT0tBLTlXLXN6Zlk0UlAybFVVQm00cElmYVk3WGRMZ2JmQ2ZZamxKS2VHcXlEbWx6OS1zQnhkMU4weGstVFBxTFhqT0czaVdv?oc=5
 
 ## HEADLINES: GEOPOLITICS
+- Russia, Ukraine trade accusations of New Year truce violations as ceasefire enters final day (TRT World, 2027-01-01T11:35) https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FMHhjVkZlMDBuOVlNcURadXBVUWc1X05hYU9YdjhnT0tvMUJ1RHN6dXZGTXQ2cTQwdGc3T2RMOE45ekRDTFU0UHpabE9tZnpZU216WEpocDM?oc=5
+- Russia, Ukraine accuse each other of thousands of New Year truce violations (Reuters, 2027-01-01T11:16) https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5
 - Ukraine reports six civilians killed during new year truce with Russia (Al Jazeera, 2027-01-01T10:54) https://news.google.com/rss/articles/CBMirwFBVV95cUxPLUtvdzdDaWtVVUJDa2QyTllEU2xjMXJmcVQ3bkpOeUx3aWpLMTZuSE5CMFNzQ1ZkZFQyb2dMZTAyMjZ5NU5Pc2FTRzlxcjI5T3dTTTJhamM1ZTRQTkI2T0p6b0ZCaFpnZVBrcTRkNXJ1WWM5X2VmdnlJU1lqNWtpcWpYRFVISXN1ZWVPbFpubzByUEJhMV9vNVZiMVBMb0h2b1p1TzluSHp5MEszYWVN0gG0AUFVX3lxTE1hYWd0ejZtM0xWR0d6UnR1TzZkZGtWb3Z6bmJtWm1qMFR2aHdlZjVPSjBGemRVbmI0T0VFbzFJZG5mcFZwSjFSbDFnQXVSTW8zV2xaRjFDQ0hva3QyeU5BMkpodGdzZ0pGY2N3UzNIS1dRclpHRm5jTjBJYnE2YzY0MHpXVG4zVWtpdWU3OFlONnFaUURPZzN2LXRHZWRwU21VWHJXYkFXN09idDBJQ0hScVhKUw?oc=5
 - DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups (The Guardian, 2027-01-01T10:47) https://news.google.com/rss/articles/CBMigwFBVV95cUxOREF5RHBBc3hPUXpBbmZoWXpuWnp6YVQtb21zLUU5WUtzdWg2cndkQnJuOW1GUEZCdVNQNERTejFUYWdHVld5Yk1XUjlUT29XYjhnc1dpZDFEa1phVFEwaE5zQmpnSHNFRkRZd2U1dEdtUlFKRFhqU2tKUk5OVE90TlRnYw?oc=5
 - Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations (The Seattle Times, 2027-01-01T10:38) https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRlpzUmtJLVlCczFCdUJYcWQycWd4bEwzOUl4ZEZZX25YeU5WZFZGeThkazNMY21PRkZxbDBsUm9WZmJHQ05uQ1RjVHJnUDlKNWdSMWFLQ3FkZkYyZHZ6NlQ3MmlYWGJISEFpVUdROVVJLVhLZXpQSnBQa244SnlSdWdrUGthaGhNX0JaS09hSDlYcXVmOWhlbXV5RW9FNXk2bENTRDBWSlJEMW1IVTNqX2ppZEttN2xtRzcwcHRqZ2VieVRhM1kzSUk5S2pLbUs1V0JIWmh6bw?oc=5
+- UN Warns Sudan-Ethiopia Border Escalation Could Spiral Into Regional Conflict (وكالة أنباء المرأة, 2027-01-01T10:33) https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc1VwdmZLaXRwMFo5cXpCb1U1aENlVzFpSFFoTXZfZTRzZXE2MENfYl81YmhJS1FMWVJSaXk0b29JcVlRTEs2bzdPOW5xU2p3TGlhc2RaNXk0UkNMNXh4VW14eFpfSF9YSF9BbExxT0N4MXB4TzBwOXJhTG1JR0V3VmZMQnlVZjBtRTE5RVlBNDVJbTBfYXMybFN0VkR3aVBOeHRWX3EzNi15dXdUM2RfQnhJenI0M1ha?oc=5
 - Six civilians killed in Ukraine as Russia violates New Year's ceasefire (Howl.Link, 2027-01-01T10:30) https://news.google.com/rss/articles/CBMiO0FVX3lxTE0xX1V0cS1mSHBIUFpRTmRXUWFHZ1BEZ0Vza1AyLXdPMDRnaER2b0JyVkN6QncxcjNkdFk0?oc=5
 - Russia accuses Ukraine of 4,007 ceasefire violations (A News, 2027-01-01T10:24) https://news.google.com/rss/articles/CBMimAFBVV95cUxPVWExQUtsUFh1YWE2MjY3aUhXNERTblNISnhKbE1wWDUwbmVIb1NrN1puWDRyM0NKQ3pjcWZIWmMwekdZVnRqWktkZFQzWDhHMXRlcEY1U3RraXM4SUtpalhGVnh0bEtIcHMzcmNfT0NiTzJyandMbFh4eFdvdmV1SHFzWGlpOHMwbEpzazlKbERha2FBdlRnMNIBngFBVV95cUxOX3NDWWdBd3dmYjJ4T1A1ZkZBUVMwR3Bkekw4dHdUT0JaeVFDM1VoMEszSlZzZzh0UlZHZlVubmlQZFhyWUV4NFY2clJ3R2pjeEI1RzhjMDdYTEk0WVhSS2hHLWZlUmRXY0Z1b0dfTUNRYXl1VkxhRllqYUNDN3hUSmVsYndHdXlaYXFfRThlSVhsQS03bHhHZU1lblY2UQ?oc=5
 - ‘Feel the silence,’ Zelensky urges Ukrainians, as ceasefire with Russia largely holds (Egypt Independent, 2027-01-01T10:22) https://news.google.com/rss/articles/CBMitgFBVV95cUxPLXhUR2dHd3BTQThRem5DdDRnWlRhdi1nX2FhOFdfbnBQQ2d1UjRWSXYwMk9fUnZMUV9yVkstTlN2RDBQdnV2bGo3emhEMDdqWEM4a0VUUDNBVUdQMVJYeXcxV09RbGlYcldzb18xRXBnTlZiREExY05Jc2JtV0RGTTBlNkNOc3JGOGtic0l1ZHpFaGxkWVVEWVZpSUlwem9TbWxSN3ZQU0hkbktOWnBrTl9SRlVRUQ?oc=5
-- Russia, Ukraine trade fresh accusations of violations on 2nd day of New Year truce (Anadolu Ajansı, 2027-01-01T10:22) https://news.google.com/rss/articles/CBMizgFBVV95cUxOMk1wTkZlY1JqTFRKYVdrWnUtV0tVN0xJRDVGMEN1QWIwbTBXY0lFbS0xVWRHZjFmb3NxdXEyRndTaVNIVXAxYUh4dXY0Y1FsRWk1UWpUZGVTajQ4MEsyUjk3NGtsRTNQN0RIS1dlYk9sNHBVQUpDMFJFdDVZTjdzcmxtZVlyWklGbUs5RVdaWDVPTzQ3WnVtRWF3QzNXMWNjLU1hQkdRQWR2TnJkWEtrYjdWb21LTkp5X3hVQjM0RFFHeDBaOWVOU1JYTzRKZw?oc=5
-- Westfield Boys Varsity Ice Hockey @ Summit (MaxPreps, 2027-01-01T10:16) https://news.google.com/rss/articles/CBMisgFBVV95cUxOdnNDeWZpOG9qSlAzNWtpa2I3UkY0Y1BjcVktSUtSam9fa2JlWWJKako0dGcwQlNkbDVjbFd6VTJyTUxXUmRWNTlzcEN2eVUzRlJ2T1FYVDdtZzJsM25xNWJacWRiNGF1cU5JQ1lfOFhBbVZ4VFNseERmWGZhZnA3cklwdkhiUUNoenRRNVQyWVJKS3BDUGxtcTJuNmJJdXVrQkVBLWJNWkttNDNXWEhDdGZB?oc=5
-- Ukraine says six civilians killed in Russian ceasefire violations (novanews.co.za, 2027-01-01T10:15) https://news.google.com/rss/articles/CBMikwFBVV95cUxPbHhhajdsVWx5WUJkbnN5cDFZODJ3cUVNWFk0RzNtbEdyQ3NlWXNOemxtU2VJbEV4M2dmeFhnQ2h0RGxIZS1UeENLSUsyLVlGd1dEcE5haG5xWk8tMC13cGFNTV9wLTRBR1hmRzZMa2hsNzM3Nk9UWko0TDVRR19YRnBTSGFaWTFmU0Fuc0d5S1VqbU0?oc=5
 
 ## HEADLINES: WORLD
 - World welcomes in 2027 with sparkling New Year’s Eve celebrations – live (The Guardian, 2027-01-01T10:56) https://news.google.com/rss/articles/CBMi9AFBVV95cUxNM1FMWExJbGlUMHF5XzBzQV9QN1JkV1Y3Q0hybVJJb2MzQ3lmbVF6M0MxeDVoSU82cENHZS10WkRYWUU2OURzYmpnaFh4aldjWmFGRWZiV3IwemZmN3FhV2phZnRZN1FpeHdJOXVPZVlCaXprX1lmaHp6RU84RlpKbXkzWi1NTllZUkR2UVpud1FFTlhOZ1BnQzdSR3dXNmRTZjhGTUllTWFMTENUWlZFU2N1bnpTT0pYallaLWhWZ1ZRMVZySjh4SnNIWm9VVnFkYjU3YmFJMEdCSnNrQmJrdkw0Sm55VUNQVnJjcElOUnRMUmxO?oc=5
@@ -181,21 +180,21 @@ SNB: rate 0.00 (checked 2027-01-01); last move hold on 2026-12-10; next meeting 
 - US stocks stumble to end 2026, down for fourth straight day (Reuters, 2027-01-01T00:46) https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5
 
 ## WATCHLIST MOVERS (largest daily moves, with the latest headline)
-Hanwha Aerospace (012450.KS, Korea largest): 752,000 d1 -3.22% w1 +3.58% | “Fully Automated Self-Propelled Howitzer”; Hanwha Aerospace Completes Development of ‘K9A2’
+Hanwha Aerospace (012450.KS, Korea largest): 752,000 d1 -3.22% w1 +3.58% | HD Hyundai Heavy Industries Co., Ltd. (329180.KS) Stock Price, News, Quote & History
 SK Hynix (000660.KS, Korea largest): 1,124,000 d1 -2.85% w1 -4.91% | SK hynix Inc. (NASDAQ:SKHY) Stock Has Consensus Price Target of $247.80 According to Analysts
 Samsung Electronics (005930.KS, Korea largest): 176,100 d1 -2.76% w1 -1.57% | Samsung Electronics and SK Hynix Projected to Reach 1,066 Trillion Won in Profit by 2027
-Broadcom (AVGO, US largest): 386.85 d1 -1.74% w1 -3.20% | Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall
+Broadcom (AVGO, US largest): 386.85 d1 -1.74% w1 -3.20% | Forget Google: Broadcom Is the Real Winner if Google’s TPUs Match Nvidia’s Chip Volumes in 2027
 KB Financial (105560.KS, Korea largest): 142,400 d1 -1.66% w1 +1.64% | Korean Bank Stocks With High Dividends as Rates Stay Higher for Longer
-Nvidia (NVDA, US largest): 134.85 d1 -1.33% w1 -4.23% | Thursday, December 31, 2026: Nvidia Stock Falls 27% in 2026 as Megaspeed Probe Lingers
-Tencent (0700.HK, Hong Kong largest): 349.00 d1 -1.08% w1 -3.22% | Tencent orders all core businesses to rebuild around AI in 2027
-Microsoft (MSFT, US largest): 457.31 d1 -1.05% w1 -0.63% | 3 AI Infrastructure Stocks Investors Should Know Beyond Microsoft And Alphabet
+Nvidia (NVDA, US largest): 134.85 d1 -1.33% w1 -4.23% | President Trump's Portfolio Sells Broadcom Stock and Buys an AI Stock That Could Soar More Than 60%
+Tencent (0700.HK, Hong Kong largest): 349.00 d1 -1.08% w1 -3.22% | Swiggy (SWIGGY): Tencent Sold Out at ₹180.65; Now Near ₹188
+Microsoft (MSFT, US largest): 457.31 d1 -1.05% w1 -0.63% | Microsoft Stock And Other Cash Rich Tech Names For Higher Rates
 Samsung Biologics (207940.KS, Korea largest): 1,591,000 d1 +8.45% w1 +13.24% | Samsung Biologics stock gets labor deal after 80.61% union vote
 LG Energy Solution (373220.KS, Korea largest): 367,000 d1 +3.53% w1 +4.71% | LG Energy Solution stock shifts Polish plant toward 981 MWh storage
 Toyota (7203.T, Japan largest): 3,627 d1 +2.05% w1 +0.89% | 10 Nikkei 225 Stocks to Watch in 2027 After a Record Year-End Close: Kioxia, SoftBank, Toyota and More
-Nintendo (7974.T, Japan largest): 9,707 d1 +1.67% w1 +5.26% | Start Your 2027 Zelda Switch 2 Quest: Here’s Where to Catch a Restock
-Xiaomi (1810.HK, Hong Kong largest): 24.46 d1 +1.41% w1 -0.97% | Xiaomi Misses 2026 Delivery Target Despite Record November
+Nintendo (7974.T, Japan largest): 9,707 d1 +1.67% w1 +5.26% | New 3D Super Mario and Switch 2 Lineup Details Surface
+Xiaomi (1810.HK, Hong Kong largest): 24.46 d1 +1.41% w1 -0.97% | Xiaomi's Lu Sees Memory Bills Climbing Again in 2027 as CALB Stake Rises
 SAP (SAP.DE, Europe largest): 195.50 d1 +1.21% w1 +2.81% | Microsoft Stock And Other Cash Rich Tech Names For Higher Rates
-BYD (1211.HK, Hong Kong largest): 59.85 d1 +1.01% w1 +5.84% | Horizon Robotics expands BYD deal for five years as profit test shifts to operations
+BYD (1211.HK, Hong Kong largest): 59.85 d1 +1.01% w1 +5.84% | BYD overseas sales top 1.8M for first time (BYDDY)
 Hitachi (6501.T, Japan largest): 6,008 d1 +0.99% w1 +3.78% | Hitachi Construction Machinery acquires AI developer DeepX
 
 ## WATCHLIST EVENTS NEXT 8 DAYS
