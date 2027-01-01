@@ -1,4 +1,4 @@
-MARKET DIGEST generated 2027-01-01T03:29:53+00:00 (UTC). Delayed public quotes. d1/w1/m1/ytd are % changes; yields in %, changes in bp.
+MARKET DIGEST generated 2027-01-01T04:26:41+00:00 (UTC). Delayed public quotes. d1/w1/m1/ytd are % changes; yields in %, changes in bp.
 
 ## EQUITY INDICES
 S&P 500 [US]: 7,266 d1 -0.90% w1 -1.53% m1 -1.87% ytd +0.00% (as of 2026-12-31)
@@ -18,8 +18,9 @@ Nikkei 225 [Asia]: 61,060 d1 +0.50% w1 +1.44% m1 +1.17% ytd +0.00% (as of 2026-1
 KOSPI [Asia]: 5,178 d1 -1.16% w1 +0.08% m1 -0.83% ytd +0.00% (as of 2026-12-30)
 Hang Seng [Asia]: 22,773 d1 +0.22% w1 +0.80% m1 -0.12% ytd +0.00% (as of 2026-12-31)
 Shanghai Comp [Asia]: 3,611 d1 +0.76% w1 +0.76% m1 -1.55% ytd +0.00% (as of 2026-12-31)
-Nifty 50 [Asia]: 25,310 d1 +0.92% w1 -0.85% m1 -2.25% ytd +0.00% (as of 2026-12-31)
+Nifty 50 [Asia]: 25,225 d1 -0.33% w1 -0.22% m1 -1.73% ytd -0.33% (as of 2027-01-01)
 ASX 200 [Asia]: 8,994 d1 -0.90% w1 +1.17% m1 +0.73% ytd +0.00% (as of 2026-12-31)
+TSX [Americas]: 35,173 d1 -0.41% w1 +0.63% m1 +0.64% ytd +0.00% (as of 2026-12-31)
 Bovespa [Americas]: 168,104 d1 -0.07% w1 +0.43% m1 -4.80% ytd +0.00% (as of 2026-12-30)
 S&P 500 fut [Futures]: 7,306 d1 -1.16% w1 -1.82% m1 -1.47% ytd +0.00% (as of 2026-12-31)
 Nasdaq 100 fut [Futures]: 27,471 d1 -1.25% w1 -2.39% m1 -0.33% ytd +0.00% (as of 2026-12-31)
@@ -202,4 +203,4 @@ Hitachi (6501.T, Japan largest): 6,008 d1 +0.99% w1 +3.78% | Hitachi stock joins
 JPMorgan (JPM): ex-dividend 2027-01-06
 
 ## DATA GAPS IN THIS RUN
-Tickers without a price: ^GSPTSE
+none
