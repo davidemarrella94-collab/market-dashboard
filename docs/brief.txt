@@ -1,4 +1,4 @@
-MARKET DIGEST generated 2027-01-01T00:53:07+00:00 (UTC). Delayed public quotes. d1/w1/m1/ytd are % changes; yields in %, changes in bp.
+MARKET DIGEST generated 2027-01-01T01:37:26+00:00 (UTC). Delayed public quotes. d1/w1/m1/ytd are % changes; yields in %, changes in bp.
 
 ## EQUITY INDICES
 S&P 500 [US]: 7,266 d1 -0.90% w1 -1.53% m1 -1.87% ytd +0.00% (as of 2026-12-31)
@@ -186,11 +186,11 @@ SNB: rate 0.00 (checked 2027-01-01); last move hold on 2026-12-10; next meeting 
 Hanwha Aerospace (012450.KS, Korea largest): 752,000 d1 -3.22% w1 +3.58% | Hanwha Aerospace Ships Cheongeom Air-to-Ground Missiles
 SK Hynix (000660.KS, Korea largest): 1,124,000 d1 -2.85% w1 -4.91% | SK Hynix Orders Another $7 Billion of ASML Machines, $15 Billion This Year. Micron’s Tight-Supply Story Just Got Harder
 Samsung Electronics (005930.KS, Korea largest): 176,100 d1 -2.76% w1 -1.57% | Samsung Electronics Co., Ltd. (SMSN.IL) Stock Price, News, Quote & History
-Broadcom (AVGO, US largest): 386.85 d1 -1.74% w1 -3.20% | OpenAI’s Own Chips Just Got $15.7 Billion of Broadcom Financing. AMD Has a Big Problem
+Nvidia (NVDA, US largest): 136.67 d1 -2.46% w1 +1.29% | SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?
+Meta (META, US largest): 705.19 d1 -2.34% w1 -3.67% | Bad Timing for Meta: Its AI Chief Says AI Will Beat Humans “at Building Businesses” Before Zuckerberg Testifies
 KB Financial (105560.KS, Korea largest): 142,400 d1 -1.66% w1 +1.64% | KB Chair Lee Jae-geun: 'Major Shift to ONE KB and Leading Platform This Year; Proactive AI-Hacking Response'
-Nvidia (NVDA, US largest): 134.85 d1 -1.33% w1 -4.23% | SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?
-Tencent (0700.HK, Hong Kong largest): 349.00 d1 -1.08% w1 -3.22% | Tencent's AI Opportunity Is Bigger Than Subscription Revenue (TCEHY)
-Microsoft (MSFT, US largest): 457.31 d1 -1.05% w1 -0.63% | Wall Street Is “Forecasting a 70% Rise” in Hyperscaler Spending for 2027. Microsoft and Meta Holders Foot the Bill
+Alphabet (GOOGL, US largest): 282.05 d1 -1.23% w1 -2.71% | Musk on Google’s Gemini: “We Probably Need the 3.6T to Match Neon 2.” That’s a Win for Alphabet
+Broadcom (AVGO, US largest): 393.69 d1 -1.08% w1 +1.22% | OpenAI’s Own Chips Just Got $15.7 Billion of Broadcom Financing. AMD Has a Big Problem
 Samsung Biologics (207940.KS, Korea largest): 1,591,000 d1 +8.45% w1 +13.24% | Samsung Biologics Rallies on Labor Deal; ENCell Gains on EN001 Licensing Hopes[K-Bio Pulse]
 LG Energy Solution (373220.KS, Korea largest): 367,000 d1 +3.53% w1 +4.71% | U.S. energy storage boom could boost Korean battery makers amid EV challenges
 Toyota (7203.T, Japan largest): 3,627 d1 +2.05% w1 +0.89% | Toyota Motor stock: FAW Toyota recalls bZ3 cars in China
