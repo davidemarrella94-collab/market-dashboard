@@ -1,4 +1,4 @@
-MARKET DIGEST generated 2027-01-02T05:40:23+00:00 (UTC). Delayed public quotes. d1/w1/m1/ytd are % changes; yields in %, changes in bp.
+MARKET DIGEST generated 2027-01-02T06:01:02+00:00 (UTC). Delayed public quotes. d1/w1/m1/ytd are % changes; yields in %, changes in bp.
 
 ## EQUITY INDICES
 S&P 500 [US]: 7,266 d1 -0.90% w1 -1.53% m1 -1.87% ytd +0.00% (as of 2026-12-31)
@@ -125,7 +125,6 @@ SNB: rate 0.00 (checked 2027-01-02); last move hold on 2026-12-10; next meeting 
 2027-01-02T09:00:00-05:00 USD [Medium] President Trump Speaks: consensus n/a, previous n/a
 
 ## HEADLINES: FED OFFICIALS
-- Fed’s December Hike Leaves January Stock Risks Unsettled (JournalArta, 2027-01-02T05:09) https://news.google.com/rss/articles/CBMitAFBVV95cUxQR09EVklqU3FzR1J4RXNLUkdzX1p0M3NYVjVpbFNHbEdRZUY2Ukh2V3NxaXVWeW1VNTB3cGw4OGItcXJ0MlB5dWhxVlBQanh6WVEzeGh3cXpHR1Q2aWpmN3VvLS1tMUlab3d3VllVT3dCc2E4cDJJY0IzZFBsa1dxQW1vUmdRZnhSdmNyeGxkN3o4UzhYZzFqVlNYM1BxYzVtdVhOZk82azNQYnl3MERZMVFVTnk?oc=5
 - Fed minutes: Almost all officials saw more rate hikes ahead (Digg, 2027-01-02T02:39) https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MU1VSb3dSMk9fbGk1emlmdEN5RUd4aEE1MmRaN3lHeENSUndGcmxMSzNuNUMyU1lxOFdUQTJwNG1QQkVaQjEzX1F5TDN0SjhmTmc?oc=5
 - Fed Dot Plot & December 2026 Rate Decision: 25bp Hike (Longbridge, 2027-01-02T02:05) https://news.google.com/rss/articles/CBMixwFBVV95cUxPMWlud2dOa1BET2g5clJqOU9CZXd6UmJNaDc0Y1NnOVduU2d2ejJSVWN4YldYYnB1WVRTelItWXdYRUpXeFo2TGxWbW40cGl0dXpUNG13QTdkbUNMZ20zN3FVdHAta2JmRXFWcnZieUJONTB2N0hwRDBLT3VPYmJpMEtBQ1d3TWdfajBjVzlXUHNQZGJweWRmdHlXNFNzclN2M29yU3VUeWRPRllHZDdnYmJYeW94bndzX05MMHpYSDI4Y0hZUm9n?oc=5
 - Manufacturing PMI and Fed’s Barr among economic events due Monday (Investing.com, 2027-01-01T19:05) https://news.google.com/rss/articles/CBMixAFBVV95cUxOcEEzcGY0UDc2LWwwOWQwU0llVEhYRmZmRWJISTBQSmNhYlRnX1BEdURtZzRaZ3dlaWdIcWk0OEM5cFFMNnlnZk1PRmhvOTNZVWtPcDB1X3BrWWdfOGt4NEx5NDVFNFhONzFzT2p3LThNT2JLcWtoay0xNFowOHZoVUZfQUJvZ1k3TWhqSFRuWUw4OGlnN3pheXJ6b1JfRmtUVFNndmlHSHFfY1JMY1cwbTJVQzZmZjF3OXl0cG4yRG5vTnJp?oc=5
@@ -134,6 +133,7 @@ SNB: rate 0.00 (checked 2027-01-02); last move hold on 2026-12-10; next meeting 
 - The 10-Year Treasury Just Had Its Worst New Year’s Eve Since Records Began in 1962 (24/7 Wall St., 2027-01-01T18:32) https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdXFhdlVkN3p3RmR6WFF0ZzRVdVZHdVJMNUprakUtVkdRbm5FdGJXbGZUR1lvR0swRzk1UHdfYWZteHlSOF9ObFdOQUZMZXE5VjkwWW9SWkxVNGE2NjRWZTVMWk5aNUcycDl0dHpBMkp1SHBJYlhiM01FUXFJRzM3d0h3VmE4Tk1jN3QwTFNBNDNjNTNOQ0FVbEdCWV9UQlJad19BQ2F2QkQ4V21QUktNSUY5UEhfa1BlLU5EVnRYSENKems?oc=5
 - Fed's Cook fears White House hearing into fraud allegations 'an ambush': lawyer (AFP.com, 2027-01-01T18:29) https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qQ0hqOFlCQkZab2QtckQ3aWI2QjlTejhiWllYU1RJc2VqVW9LZ0VBRC1tN1dlelZUTnpqNlQzSlVQLWRfNnA0UFVWOA?oc=5
 - Michigan swears in 50th Governor (NewsBreak: Local News & Alerts, 2027-01-01T17:52) https://news.google.com/rss/articles/CBMimwFBVV95cUxNS0tJT2tQZVNoWmh5b2xTNlBTU2tjRkpfY0tfR0kzaHNqRUhTZGcwTWVvSTd0U1NBZWlCWG5ad0xBelgxeVpmelIyaWNBRldHd1JpaW9oNjU4RVhjNDdsUDNJWXBZaEh4NXB4c3lwOTI1a3BScU1PQVhLb3Rxa19KVzloRHV3WjJtOTNxRjZuVGgydG05Qnl2MkJQTQ?oc=5
+- Fed Signals More Hikes In 2027 Amid Sticky Inflation Pressure, Fed Minutes Show (Stocktwits, 2027-01-01T16:48) https://news.google.com/rss/articles/CBMi2gFBVV95cUxNelpiaDlRa1BWTTR3OGxycjMxNVFCVDZFSTF4ck9OUFZURGswN0lEdmQzS3B4QUVJOG9QRmUwY3hKOHhfaDJXTUpDTVV0dVNLbDFiaTV0U2ZtR2xUNTRTX0tDMnRacGNDSEVELWdQR2JkcGl1VzJVaGdJSDFnWm5aTDQwT2Q3THE0YTFpZ3N5clYtYWdwczdUekptN3lvR2JBX0E0LWk2RHJFWmJsZXY2a0hITDNQNW00bnpFTWtFUGtrdzRjMXVxa0M0M2s0OG54U01GTHR4T0Q0Zw?oc=5
 
 ## HEADLINES: ECB OFFICIALS
 - Birds on beautiful bills: ECB reveals new euro look (DW.com, 2027-01-01T07:22) https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSnFMWlZUMGZPRUs5SjhJa0NmdnB0UldkNXRjOTN6YnkzTTd5cWM5WkNwMjJfVjluNVd0Y1l4ZTlXNHl3QXIya3U1RzlHajNFZXo5MGdQUzhmWXktNnJxb0VNSFJOak1hbW9WSy1xNjBWUktlOFIzUVJpemFXeXQ2RU9LdG9Wd1pMOHlR?oc=5
@@ -155,15 +155,15 @@ SNB: rate 0.00 (checked 2027-01-02); last move hold on 2026-12-10; next meeting 
 - US, Israel launch airstrikes against Iran in major escalation of conflict (Reuters, 2027-01-02T04:23) https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5
 
 ## HEADLINES: WORLD
-- Live Updates: U.S. and Israel Launch Fresh Strikes on Iran, Reigniting War (The New York Times, 2027-01-02T05:38) https://news.google.com/rss/articles/CBMid0FVX3lxTE1wQVFpSXpfTW43WmFuMXJhRVdzOEZ3YngyZ2ROMjVhYzcyN3ltYTI3Q1Y3S1VEakR1aS1LaXFMRjk1WUw5aVBWZnNYV2pyYVR6UldGX0VTVUk3cWQ4YWFVd2Ixakt1TmFkY2UyenR0NlJ1RUs0ZVVV?oc=5
+- Iran fires missiles after new joint US-Israeli attack (Al Jazeera, 2027-01-02T05:01) https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUdwaFlyZ181TnNmRUtIekVha0RzaTRtd19yVTNnaGFQRUlQZl9pTWYtUWRENERPNDY0WFAtNU01ZkhXSzRXWFMyU3VpV2dBbTlNV0QwWHVWX3lwYjlRMU00QkRxYUxReDJNWDRjWTIxVU5zanRNeGt5aktOaTltM0twbWZmbFoxYVFPRGk0N1dOdjMyc2wxdlRhbW8wOHJj0gGmAUFVX3lxTFBaaHZhYy1McGNBcW4zcmFtMHBJei1IaFI2UUZSOFhnZjZGbFRDb0owbEdyVzNxZUxpUjRGQTdpSmEweE1aUnBMTnVYc2pjMmYtWFplNUlGN0ZDX1NkQWdMdTYyOFlZMHhHbE92VkdrblV6dkxvRGdMVnBpaUEwVWZHMzd3QlJaTEZlLVRsYzNwaTNfUGhoRjFWSGRMZFRfS0lteTZfY3c?oc=5
 - Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup (BBC, 2027-01-02T02:33) https://news.google.com/rss/articles/CBMiW0FVX3lxTE00NGNNbHZ3clJSV1UxVktTWDBiTzl3QlB6VFlKbmhlZXNJLWpXNkxHb0s1RFNVX0N4OGhkV2ZYMGxaME9MR0Z2WWV4c1EzMG5xV18tZHg4OC1ZSEE?oc=5
 - France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power (Al Jazeera, 2027-01-02T02:19) https://news.google.com/rss/articles/CBMirAFBVV95cUxQTHNIa2I2N2ZDMk02WTJnVEt3YkM5Zk9UbW9vYlNZM0lmQ3Q1d2FMSklUNDVjcHV4VVM0QldDQWdCXzNMc1dvZzJTOVBPX19MazctSXRDUmFsbUhiWll4a2sxQlBzTFlhbFpxSUdMaFl3YTNUNzNCVFNuUTlDOTRzXzdiNEJWa1ZFOXVQT2RTZW0tU25mUlJ5Y2FkZi1MOEdXbzFqNGFFdlluU2sx0gGyAUFVX3lxTE1qSkE0VmNPUnB1aDVmUFg0ZWNYV2pNTEVacmMxVEpDZG5pY284RlVfWm81Wm5jQmxYWllPZS1za3FpcjEzbWd2Y2trcDAtTl9remh2SzZCTzUwQ1V1OVFucDVUeXlid3JFdU1HMVVEUkx1S2ViTEJidVoySTNYT3R4QkpDTXFTOGdTcXZ0WHJqOGVYeTdUVWRldTNtQ050eld6S25wbGtjbHNaaU96VWRTVHc?oc=5
 - Guards-linked outlet urges Iranians not to inquire about fate of officials (Iran International, 2027-01-02T01:35) https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TaERPSDU4U084UWpWakMtcUp4QU1sNGVpS0RoS1BNTDlBV2ctLXllczNTU1ZXdWNPTkF3SVRGR2xWMlliZE9BSVBoQkJQaXVQcVE?oc=5
 - From Iran to Cuba: How Trump expanded U.S. military interventions in 2026 (NBC News, 2027-01-02T00:28) https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlA5cTFMNlkwcXdxZ1BIRnB5aEI1N3RYWWtBcmFxaGhWekczaTAzTjk1UTZLQjNXRWlhaVhMQml0dXFzUGY1VzlvN1RIY0tYWERkclloYlltaG1XUE05aHc2Y21HaXRLcFNiYzRnRWtoYUlqeW0tSnlwYkt0MmpVajBZZTVvQlJGZHBXMUxUZ09oWWY3STQ3OE9XWDQxTnRYS2xjbU5B?oc=5
 - The 10 Best Places to Visit in 2027 (WSJ, 2027-01-02T00:00) https://news.google.com/rss/articles/CBMijAFBVV95cUxNWmtLUFR3WjNnZkhQR3pKQV9pSHoxQS1DaFZVdWhyWkRjd0lVRjkwd3lIMnVyMUV5NVBMcFByMTJyUFhtaXZFUlZuaWFCRG1LUHN0eXg4azVYWjUtbW5rYmhZRTc4ZXBwcnNZNVZZbHVFMS1Pb2syRHYydzNkUVM2eW1NaGg0UVVtQTA5SA?oc=5
+- Decayed relic washes up on beach, sparking bomb-squad rush and fresh warnings (Fox News, 2027-01-01T23:20) https://news.google.com/rss/articles/CBMiogFBVV95cUxOUE5HV2U2eEpadmVzLXNraFE3NHFZc1hyb0ZBZXhZbzhNQUxVMXNsWUdkZndhQzRoTFFHdm5TazNQM1lzaHpveTJZNGpHbGx2ZTdNQXdHSDVUajRXOUtuVXpBdVNQZXhhSHZRQzB3WlNUYlhtT2tzTGVDWTZ3cFV6cGJ1dnNWdWc5VzZxN2x6RE9yQVl1cDdycXVxU0Q0d0J4LXfSAacBQVVfeXFMTWluQ3JncDFrZ0F6UXdKVFlnVGZjb0JSd2dPOWg4ZFo0VGxpRXRFc1ZMRjROV2tpd3FUTzQ0djdjMGh4cTRJMzVUa2VKQ3pMaUtPOW4ybk93RnR5T1Z5WE9sbXdRck13bkJuRXh5VERNWDJRWVR0elpFLTk0V09mVGNJRGNER1p5ekx1andqLTNhUVdKbVRRNGZyaEVLX0xtUnp0UU1OU2s?oc=5
 - A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18 (AP News, 2027-01-01T22:08) https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFdfMHk3bGdxRDdoOV9pQ1JwUjZ1TVZnS0dQSkhGbU02Nl9Yd2Y0ejRGTFExbER0QVd3NDJMWVBnYXpxVTdRUzloRlNLRHBIXzBuQWZFd25KRm55RWphX2s4VVU3eU9Vb1pfWDNKSFB1Z0VOY3g0VXlQM0NKVzJhVk5EaVlFcmxwbFpETzJ5bHJCTGx2cDgwMU4tdWNaY2M?oc=5
 - Iran jails French-Iranian dual national over January protests - rights group (Iran International, 2027-01-01T21:48) https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xSjctblZsbUtJRUhNa0dMWm0ydjdCWXAwd3VZckh5Y2tEbk03bzg0NThobGEwWnFEcjg4RWNLM3lBMDdFM1NMTzU2Snpia0p0UVE?oc=5
-- Britain enacts groundbreaking law to create a smoke-free generation (PBS, 2027-01-01T21:42) https://news.google.com/rss/articles/CBMipAFBVV95cUxOZk50M2ZnMmtoeDBhRWF4SGhYanRSV0NUS2xLdUtJWHgzMGU5eERfUlQ3UGlNTmR2Rk1tQ3J4Rk80SDhYRnhtc0M1TmhUaWFUeXhna3RwUHpZdXladWtQclBORTZCRVdrT3MtMWZQemQwR2FibnpLeUMtOXZoMTBzTC15REVRUW1HTmNFMm9XRlI2Snh5UkxyWmZ5bi12Q01kWGIxNQ?oc=5
 
 ## HEADLINES: BUSINESS
 - JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up (The New York Times, 2027-01-02T03:13) https://news.google.com/rss/articles/CBMihAFBVV95cUxQcWR0VnJNWG1kUmpNaWhKT0l5QUFCSTR5UFl4OWtzRFBsUWRxQVlSd0tpVHVwWGs4MWs0VGhvYno5NTlUOTN3UHprMThwakZMc1Itd3FMeUY5bm9lSFVUQXRDdnQ1bVV2Y00wQk5vNWNVbmRDVTBNNlhqUTJuWVVadllEajQ?oc=5
@@ -177,21 +177,21 @@ SNB: rate 0.00 (checked 2027-01-02); last move hold on 2026-12-10; next meeting 
 - Much loved California restaurant mogul dies suddenly, leaving behind wife and two young sons (New York Post, 2027-01-01T17:56) https://news.google.com/rss/articles/CBMirAFBVV95cUxPSjRLVUlleTFObFZ2WjdoWDd6SkRrQlVOQ0NIUzh1Z1ItR2VfTlFwSHI1cVdFVjA4RVNHNWJkMjFJN0ZlcHRpeDFRSWJmZXRQUG1yTnNpRlFKTS1ZZ1E1LWYzRzNJX2ZWaG9Kb2RFOGpmcWhseGxBVWZvZllTS3haQWRZRVZUMGthS2V2MHhMdVBJMGFsUmEyNlN1NU1pZDZVRGoxd1M1VUtrZmto?oc=5
 
 ## WATCHLIST MOVERS (largest daily moves, with the latest headline)
-Hanwha Aerospace (012450.KS, Korea largest): 752,000 d1 -3.22% w1 +3.58% | Samsung Electro-Mechanics, Samsung Life, Celltrion fill void left by shipbuilding, defense and nuclear stocks in Kospi top 10
+Hanwha Aerospace (012450.KS, Korea largest): 752,000 d1 -3.22% w1 +3.58% | CJ CheilJedang, Hanwha Aerospace, and Others Set for New Year Corporate Bond Demand Forecasts
 SK Hynix (000660.KS, Korea largest): 1,124,000 d1 -2.85% w1 -4.91% | Will Samsung Electronics and SK Hynix Rebound in the New Year? A January 2020 Analysis
 Samsung Electronics (005930.KS, Korea largest): 176,100 d1 -2.76% w1 -1.57% | Will Samsung Electronics and SK Hynix Rebound in the New Year? A January 2020 Analysis
-Broadcom (AVGO, US largest): 386.85 d1 -1.74% w1 -3.20% | Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There
+Broadcom (AVGO, US largest): 386.85 d1 -1.74% w1 -3.20% | Broadcom Stock: AI Revenue Momentum To Drive Stock Higher (NASDAQ:AVGO)
 KB Financial (105560.KS, Korea largest): 142,400 d1 -1.66% w1 +1.64% | KB Breaks Below $108.89 Support
 Nvidia (NVDA, US largest): 134.85 d1 -1.33% w1 -4.23% | Nvidia Is Down 28% for 2026. Here's What History Says About the Year After a Down Year. (Hint: It's a Smart Time to Buy)
-Tencent (0700.HK, Hong Kong largest): 349.00 d1 -1.08% w1 -3.22% | China's Chip Giants Are Still Overvalued After A Brutal Tech Selloff. Their Troubles Could Last Until 2029.
-Microsoft (MSFT, US largest): 457.31 d1 -1.05% w1 -0.63% | Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.
+Tencent (0700.HK, Hong Kong largest): 349.00 d1 -1.08% w1 -3.22%
+Microsoft (MSFT, US largest): 457.31 d1 -1.05% w1 -0.63% | Vanguard ETF Allocates 44.8% to Apple Nvidia and Microsoft
 Samsung Biologics (207940.KS, Korea largest): 1,591,000 d1 +8.45% w1 +13.24% | South Korean Stocks Fall Over 1 Percent on AI and Geopolitics
 LG Energy Solution (373220.KS, Korea largest): 367,000 d1 +3.53% w1 +4.71% | Stellantis to Sell Indiana Battery Venture Stake to Samsung SDI for $812 Million
 Toyota (7203.T, Japan largest): 3,627 d1 +2.05% w1 +0.89% | 5 Toyota Land Cruiser Accessories To Get Your SUV Off-Road Ready
 Nintendo (7974.T, Japan largest): 9,707 d1 +1.67% w1 +5.26% | Start the Year With a Zelda Switch 2: Here’s Where to Watch for Restocks
-Xiaomi (1810.HK, Hong Kong largest): 24.46 d1 +1.41% w1 -0.97% | Xiaomi's Robots Clear 3,294 Boxes Unattended as Auto Deliveries Slip Below Target
+Xiaomi (1810.HK, Hong Kong largest): 24.46 d1 +1.41% w1 -0.97%
 SAP (SAP.DE, Europe largest): 195.50 d1 +1.21% w1 +2.81% | SAP270617C00095000 interactive stock chart | SAP Jun 2027 95.000 call stock
-BYD (1211.HK, Hong Kong largest): 59.85 d1 +1.01% w1 +5.84% | What BYD Electronic Shares Suspension Of Executive Director Means For Shareholders
+BYD (1211.HK, Hong Kong largest): 59.85 d1 +1.01% w1 +5.84%
 Hitachi (6501.T, Japan largest): 6,008 d1 +0.99% w1 +3.78% | Step-Up and Step-Down Transformers Market Size, Share & Forecast 2036
 
 ## WATCHLIST EVENTS NEXT 8 DAYS
