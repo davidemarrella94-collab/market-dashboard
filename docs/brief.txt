@@ -1,4 +1,4 @@
-MARKET DIGEST generated 2027-01-01T23:04:43+00:00 (UTC). Delayed public quotes. d1/w1/m1/ytd are % changes; yields in %, changes in bp.
+MARKET DIGEST generated 2027-01-02T00:00:44+00:00 (UTC). Delayed public quotes. d1/w1/m1/ytd are % changes; yields in %, changes in bp.
 
 ## EQUITY INDICES
 S&P 500 [US]: 7,266 d1 -0.90% w1 -1.53% m1 -1.87% ytd +0.00% (as of 2026-12-31)
@@ -28,16 +28,16 @@ Dow fut [Futures]: 49,806 d1 -1.01% w1 -1.34% m1 -2.30% ytd +0.00% (as of 2026-1
 Russell 2000 fut [Futures]: 2,636 d1 -1.03% w1 -2.70% m1 -4.88% ytd +0.00% (as of 2026-12-31)
 
 ## FX
-EUR/USD: 1.0544 d1 -0.50% w1 -1.22% m1 -2.90% ytd -0.50% (as of 2027-01-01)
-USD/JPY: 162.55 d1 +0.08% w1 +0.46% m1 +1.14% ytd +0.08% (as of 2027-01-01)
-GBP/USD: 1.2677 d1 -0.19% w1 -0.57% m1 -2.60% ytd -0.19% (as of 2027-01-01)
-USD/CHF: 0.8743 d1 +0.63% w1 +1.03% m1 +3.22% ytd +0.63% (as of 2027-01-01)
-EUR/GBP: 0.8315 d1 -0.34% w1 -0.66% m1 -0.33% ytd -0.34% (as of 2027-01-01)
-EUR/JPY: 171.55 d1 -0.33% w1 -0.65% m1 -1.69% ytd -0.33% (as of 2027-01-01)
-EUR/CHF: 0.9214 d1 +0.08% w1 -0.24% m1 +0.19% ytd +0.08% (as of 2027-01-01)
-GBP/JPY: 206.31 d1 +0.01% w1 +0.02% m1 -1.36% ytd +0.01% (as of 2027-01-01)
-GBP/CHF: 1.1082 d1 +0.42% w1 +0.45% m1 +0.53% ytd +0.42% (as of 2027-01-01)
-CHF/JPY: 186.08 d1 -0.44% w1 -0.45% m1 -1.92% ytd -0.44% (as of 2027-01-01)
+EUR/USD: 1.0597 d1 -0.30% w1 -0.99% m1 -2.63% ytd +0.00% (as of 2026-12-31)
+USD/JPY: 162.43 d1 -0.19% w1 +0.51% m1 +1.76% ytd +0.00% (as of 2026-12-31)
+GBP/USD: 1.2701 d1 -0.25% w1 -0.76% m1 -2.61% ytd +0.00% (as of 2026-12-31)
+USD/CHF: 0.8689 d1 +0.12% w1 +0.47% m1 +3.26% ytd +0.00% (as of 2026-12-31)
+EUR/GBP: 0.8343 d1 -0.04% w1 -0.23% m1 -0.01% ytd +0.00% (as of 2026-12-31)
+EUR/JPY: 172.12 d1 -0.47% w1 -0.47% m1 -0.91% ytd +0.00% (as of 2026-12-31)
+EUR/CHF: 0.9207 d1 -0.17% w1 -0.53% m1 +0.54% ytd +0.00% (as of 2026-12-31)
+GBP/JPY: 206.29 d1 -0.43% w1 -0.24% m1 -0.89% ytd +0.00% (as of 2026-12-31)
+GBP/CHF: 1.1036 d1 -0.10% w1 -0.26% m1 +0.58% ytd +0.00% (as of 2026-12-31)
+CHF/JPY: 186.90 d1 -0.32% w1 +0.04% m1 -1.45% ytd +0.00% (as of 2026-12-31)
 Dollar index: 107.44 d1 +0.41% w1 +1.01% m1 +2.60% ytd +0.00% (as of 2026-12-31)
 
 ## COMMODITIES
@@ -45,6 +45,7 @@ Gold: 3,597 d1 +1.79% w1 -0.61% m1 -0.85% ytd +0.00% (as of 2026-12-31)
 WTI crude: 80.87 d1 +5.91% w1 -0.52% m1 -6.41% ytd +0.00% (as of 2026-12-31)
 Brent crude: 90.33 d1 +3.79% w1 -0.35% m1 -4.71% ytd +0.00% (as of 2026-12-31)
 US nat gas: 2.6890 d1 -2.15% w1 -24.10% m1 -22.84% ytd +0.00% (as of 2026-12-31)
+Silver: 42.44 d1 +5.38% w1 +2.37% m1 -0.83% ytd +0.00% (as of 2026-12-31)
 Copper: 5.9815 d1 +10.11% w1 +10.54% m1 +8.68% ytd +0.00% (as of 2026-12-31)
 
 ## GOVERNMENT YIELDS (USD=UST, EUR=Bund, GBP=Gilt)
@@ -56,10 +57,10 @@ EUR 2Y: 3.068 d -0.6bp w -3.1bp
 EUR 5Y: 3.070 d -0.4bp w -0.4bp
 EUR 10Y: 3.287 d +0.0bp w +2.5bp
 EUR 30Y: 3.770 d +0.0bp w +4.2bp
-GBP 2Y: 4.720 d +0.0bp w +7.1bp
-GBP 5Y: 4.776 d +0.0bp w +9.5bp
-GBP 10Y: 5.139 d +0.0bp w +10.3bp
-GBP 30Y: 5.704 d +0.0bp w +14.9bp
+GBP 2Y: 4.720 d +0.0bp w +6.0bp
+GBP 5Y: 4.776 d +0.0bp w +9.1bp
+GBP 10Y: 5.139 d +0.0bp w +10.7bp
+GBP 30Y: 5.704 d +0.0bp w +13.5bp
 
 ## SPREADS (bp)
 UST 2s10s: 21.7 d +0.0 w +4.4
@@ -68,21 +69,21 @@ UST 2s30s: 59.8 d -3.5 w +2.1
 Bund 2s10s: 21.9 d +0.6 w +5.6
 Bund 5s30s: 70.0 d +0.4 w +4.6
 Bund 2s30s: 70.2 d +0.6 w +7.3
-Gilt 2s10s: 41.9 d +0.0 w +3.2
-Gilt 5s30s: 92.8 d +0.0 w +5.4
-Gilt 2s30s: 98.4 d +0.0 w +7.8
+Gilt 2s10s: 41.9 d +0.0 w +4.7
+Gilt 5s30s: 92.8 d +0.0 w +4.4
+Gilt 2s30s: 98.4 d +0.0 w +7.5
 UST-Bund 2Y: 191.5 d +15.0 w +15.9
-Gilt-Bund 2Y: 165.2 d +0.6 w +10.2
-UST-Gilt 2Y: 26.3 d +14.4 w +5.7
+Gilt-Bund 2Y: 165.2 d +0.6 w +9.1
+UST-Gilt 2Y: 26.3 d +14.4 w +6.8
 UST-Bund 5Y: 196.1 d +16.5 w +17.3
-Gilt-Bund 5Y: 170.6 d +0.4 w +9.9
-UST-Gilt 5Y: 25.5 d +16.1 w +7.4
+Gilt-Bund 5Y: 170.6 d +0.4 w +9.5
+UST-Gilt 5Y: 25.5 d +16.1 w +7.8
 UST-Bund 10Y: 191.3 d +14.4 w +14.7
-Gilt-Bund 10Y: 185.2 d +0.0 w +7.8
-UST-Gilt 10Y: 6.1 d +14.4 w +6.9
+Gilt-Bund 10Y: 185.2 d +0.0 w +8.2
+UST-Gilt 10Y: 6.1 d +14.4 w +6.5
 UST-Bund 30Y: 181.1 d +10.9 w +10.7
-Gilt-Bund 30Y: 193.4 d +0.0 w +10.7
-UST-Gilt 30Y: -12.3 d +10.9 w +0.0
+Gilt-Bund 30Y: 193.4 d +0.0 w +9.3
+UST-Gilt 30Y: -12.3 d +10.9 w +1.4
 
 ## 3M FUTURES STRIPS (implied rate %, d and w in bp of implied rate)
 SOFR Mar 27: 4.675 d +5.0 w +3.5
@@ -114,11 +115,11 @@ SONIA Dec 28: 4.500 d +8.5 w +10.0
 SONIA Mar 29: 4.490 d +8.5 w +9.5
 
 ## CENTRAL BANKS (policy rates read automatically, date checked shown per bank; consensus only when a decision is upcoming this week)
-Fed: rate 4.00-4.25 (checked 2027-01-01); last move +25bp on 2026-12-09; next meeting 2027-01-27; consensus n/a; going in n/a; front implied 4.675 (Mar 27); peak implied 4.94 (Sep 27)
-ECB (deposit): rate 2.75 (checked 2027-01-01); last move +25bp, seen 2026-12-26; next meeting 2027-02-04; consensus n/a; going in n/a; front implied 3.13 (Mar 27); peak implied 3.31 (Sep 27)
-BoE: rate 4.00 (checked 2027-01-01); last move hold 5-4 on 2026-12-17 (4 for +25bp); next meeting 2027-02-04; consensus n/a; going in n/a; front implied 4.38 (Mar 27); peak implied 4.645 (Sep 27)
-BoJ: rate 1.50 (checked 2027-01-01); last move +25bp, seen 2026-12-18; next meeting 2027-01-22; consensus n/a; going in n/a; front implied n/a (); peak implied n/a ()
-SNB: rate 0.00 (checked 2027-01-01); last move hold on 2026-12-10; next meeting 2027-03-18; consensus n/a; going in n/a; front implied n/a (); peak implied n/a ()
+Fed: rate 4.00-4.25 (checked 2027-01-02); last move +25bp on 2026-12-09; next meeting 2027-01-27; consensus n/a; going in n/a; front implied 4.675 (Mar 27); peak implied 4.94 (Sep 27)
+ECB (deposit): rate 2.75 (checked 2027-01-02); last move +25bp, seen 2026-12-26; next meeting 2027-02-04; consensus n/a; going in n/a; front implied 3.13 (Mar 27); peak implied 3.31 (Sep 27)
+BoE: rate 4.00 (checked 2027-01-02); last move hold 5-4 on 2026-12-17 (4 for +25bp); next meeting 2027-02-04; consensus n/a; going in n/a; front implied 4.38 (Mar 27); peak implied 4.645 (Sep 27)
+BoJ: rate 1.50 (checked 2027-01-02); last move +25bp, seen 2026-12-18; next meeting 2027-01-22; consensus n/a; going in n/a; front implied n/a (); peak implied n/a ()
+SNB: rate 0.00 (checked 2027-01-02); last move hold on 2026-12-10; next meeting 2027-03-18; consensus n/a; going in n/a; front implied n/a (); peak implied n/a ()
 
 ## CALENDAR (previous 14h to next 40h; times as given by the feed with UTC offset; the feed has NO actual values)
 
@@ -136,43 +137,42 @@ SNB: rate 0.00 (checked 2027-01-01); last move hold on 2026-12-10; next meeting 
 ## HEADLINES: ECB OFFICIALS
 - AI valuations and increased borrowing pose risks to financial stability (Cyprus Mail, 2027-01-01T06:00) https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWXIyVEFoVzdlQUxFM0tHbTF6WEtucGwyLVhjSHBFc0J6dHZYMldCQmp5ZWV2WnBHT2UwNi1ReTR0b2VHYXBIbTB6bks3NVc3bWM2aEpCZXpKMFV2MkNLX0ZwWUppM21xWHZQRnBZcnY5UXc2UmJSdkhHWHpZNlRKQUw2QnJrVVRYSGZabHN3NXRhSFhFdXBoX2VEcFdKbkR3UndSWGNaaFIwZw?oc=5
 - Bank of England vs ECB Rate Decisions: How to Read the Statements (JournalArta, 2027-01-01T05:48) https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYVhsZHAwMDlZRU1kUUh5djN4ZExkQThCTThjMVlPSGpQMWVlYVN6dmxqbE04MDJia3lNUWhVWUNsWUpWMmZwRjg5ZUl0XzlGbHF1Um5OaHhwUGZicE1DaEYwem9LSjE5VEFET3RBT3hzWExGODRoYzZ0a3p2bWVmMG5SSF9qRmRI?oc=5
-- Stocks Recover from Bitcoin Selloff as Cybersecurity Stocks and Chipmakers Rally (TradingView, 2027-01-01T04:08) https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRkRadFd0SV9wUTlkY256SHoyUjZDTDdCbjcyZi1uMkNPenJLOTNVV3BEMzBhNmh5eVJYNXN6Z2lObDJiWEYxZ2c5dlk0Q1l1Vlh3dWFRQ3FhcXIyWWNqblRoa29RTWlJRVFWM0RMM28tUXptdjRLLUxLcG8zdEFrbmRHWUVyc2xWQ1NvYXhjNGFlb1FCYzdSV3dXcnJUNWJsS0tEX1FTS0JEdkFZNEQ4cGF3WkRiMEdMMnFHYWpobjN0WU1kb3AwUnN0N3ZaVGl2dC1pYw?oc=5
 
 ## HEADLINES: BOE OFFICIALS
 - The two Greater Manchester areas tipped to 'outperform' UK housing market in 2027 (Manchester Evening News, 2027-01-01T06:30) https://news.google.com/rss/articles/CBMingFBVV95cUxQTkxwTkVaZjJYTHFRM01FdkFtaV9zX3ZqdnJVZ0ZrYXcwaTVUMzVLZnpPOXRWT2xXR21QV2hUQ1dDbllvNk9wUzVNYmtIS3JfTi1VTTNWNHg5MnFwUktOME5mOFUyUHJzdEJIemotNk9WM0tlYjN5eVRQQkR1YnRvdnVYWTBmMjVGV2R4bjdjSldGNncwTFU5NFhFQ05TQdIBowFBVV95cUxQejEwZUZ3aU5wWjNZZ0h6QWkxZkx2bXpQemlxWjRfZzdncGFoaXFoeGVFb3VZTUhIZy1BcnZUZXZkZmtpbGpPcWtJY0pkelJ5VWJia2M3ODFOTUdBT0tBLTlXLXN6Zlk0UlAybFVVQm00cElmYVk3WGRMZ2JmQ2ZZamxKS2VHcXlEbWx6OS1zQnhkMU4weGstVFBxTFhqT0czaVdv?oc=5
 
 ## HEADLINES: GEOPOLITICS
-- 2027: From summit hall to expo floor (China Daily Global Edition, 2027-01-01T23:00) https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ1RTUEt2RUdzRmVYQm9YMnF0NVRZeERRSnRRbHN0SDVNRmdWZXpMZUVVUjYyOUdfYWZmRTZfNlk1YjZUT0NCY0JvSUdmbXRCWTEzY3ZRTTJvR0FCVzh5SkxKeTlvbmQ5V191RzZUR05uMENsS2MyLW1hRW9kOVVoTmxn?oc=5
-- Chinese engines power most of Russia's new jet drones, experts say. Telefly, maker of some, is on none of the four sanctions lists (Euromaidan Press, 2027-01-01T22:31) https://news.google.com/rss/articles/CBMi-AFBVV95cUxPTG5GOHJTUDcxTVpsSWJfWlZwal9NejRla05OLTJ1V1VCcEloMUtBRXpXTFhtNl9TQXVYbVAxZm8zR2VteW5QU1RkODctWVNSSFFUSG9NdmZSMnVLZmtCMFNHaVhGWndRV01SRkNjeW4yUzU3clFoR3Z1NTlkeFdTdmI1S3lKTk1VYVJ3MXF4dm9OYUF0VWlJVXRmZGtQOTBIZHpqclVzZXRNWk9pMnhyQUlhSFU1OFVlRHF6aVppTkNXeXRwZDFXRVRGSVdVeENvdWs5UExqMWRnRENDanpKX3pwZVhwekJMbEtOWVZTLTB3TWFKNGJ4NQ?oc=5
-- Hikers ring in New Year at Jack London State Historic Park as North Bay awaits next winter storm (The Press Democrat, 2027-01-01T22:29) https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYzc4M1U0U0UtZmg3TUlGOFVQYWFYdVlwTFI5T2xSR2c5SUVpRzc5cDhZU2Vjc1YwSnR4X1pUSnE2MW5IcmxaRTBsczhFZnpXd3BxMk9fMHh2RGVUd1lmR0dyeHBBb1VZVmpYRjhieVRnRXdFWTZYWEdERk96SGdoeTBPWjJpd3NhQ0FrVnBwbjI0OFlwaEpaY21XOWNvYzVNZmlSaHU0WWZPODlkVnNXS2dqdzI5UXBJNGNWRTNIa1lJQ1U1bnFQN3ltSWx3Tlh2cGFiSQ?oc=5
-- Ukraine: Russian attacks kill 6 during ceasefire (Charleston Gazette-Mail, 2027-01-01T22:28) https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWk80WUxoRlh0ZU9RRXppZ2hCaDFUenRZdTZDdGpWdU4xWUk1bDM1d2dDRm92VHhQNU5fZE93cDdGZnJlbnlkVGc0NUMyZHJ6dmZnZERQdzlnQWppckh4MlVlRmd4ZXoycFZxZFJSX25RRF9pRWlEaGU1a2FuQnVnUzhxNlVUMUZ6X1loSGQ1NjRFTUlSZTZTcTFoS3pDN2tBQk1fQlJkdjlvN2l3V1hkNG4zZThjR0ZkVmxIYjdSZXBVNXZSWmVVQlE3OUN0cHRhZmJkNm50QkxtLUxa?oc=5
-- Russia reports over 4,000 Ukrainian violations of New Year ceasefire (巴士的報, 2027-01-01T22:27) https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUWQwNjUtQk16allRSnh6UzkteU9XZVpJbUNZT3M4SEZtYTRuQTVFNEMtR1lZdTQyU2dYWU1zanp5TE5nN1BXZEt6M2pZQ2VOVjFTM3hVVi1ESnF2Q19mcE1RYWtyNUVFWkhpdUtwSjhfRXpvejV6LWFOdXZjaTN6WE1KNjBUNXJSN0Y4UzdsYktOMklVTVkxbFB2aTZ0akE5eEUwaEVwWWdqQzhGZkdoUnZ1VDlwOUJPekxF?oc=5
-- Authorities issue, then lift missile alerts in Kyiv after New Year ceasefire expires (SRN News, 2027-01-01T22:26) https://news.google.com/rss/articles/CBMipwFBVV95cUxQdHAwYnp4Z2d5blVOczBwSWRncDJBOEtjUXk5VUxFRWxBei1MWDUyU2dubFNYQkxod2w0OGpjdkI2OEFsZkw2RDFrYkFwQVo1ekZGVEZmNzFrU0tkLWUyRERFbGZ3bjdIREVBWVBONVpPVjVCRExtbUlrS1VORFIwVVByMjRCSC1ZR2VEbTJfdkN5MHZpOHYzZ190S1c1UnNwNlBLY08zcw?oc=5
-- Turkey condemns Israel attacks on Gaza amid ceasefire (Middle East Eye, 2027-01-01T22:26) https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcWxtTlN5TXoxSDgweHBLVU9wTXZjQjNiTUZMbl8wOVlSRjVrcDdJc1QtVmlkbi1TM1dDRjBmS2pWS3FhMFpLXzl4UzA4ZXdlcUVfd1pMMmgxbFZwczVBdjExTEZQQXhqTHhhSENRNE5XSmNudjBRMlgzSHloaGxQay1NSDVGTmpDRlRCekNRdTdoN3JDV1hNLXpLZ3NaZDZPbUFCVFRuMmlxVU0?oc=5
-- New Year Ceasefire Between Russia And Ukraine Ends (NDTV, 2027-01-01T22:25) https://news.google.com/rss/articles/CBMilgFBVV95cUxNcm9rQU5NUGw0LXpfMWhvX2RmR0pGWV9pMHlsTEJaNmhpTjVsSlE1aHZ3dml0YVB2bEdpcFprdk5wckpPcU51QWFNajVmb0prNGZzTURNaU1jejgxNlRMUHZrbnlMZDFMM2dzN1lNelJOeWV2WEpOLVdoRWd1T1o4YU9oczQ5YWVQMVdOdm1mNE9aTld2NlHSAZ4BQVVfeXFMTUlrcWJpUUR1cnJFWXN0emNYbXEzRmEybklXdFp0NmZDdHduN3hVT2VaS0dtSG1DV1NFRzNIM1R2Q1lLbm1wbF96cUVJQ1A0d3dhTG9aNjdoSk9mcnRKcjZVQ21rM0RONDZqV1NPNVFieVFlWFlsRHg4emZnMDQ2TTVNUlpwX205VDh2VFBIOUJMWHN2cHI5SnVoU3lKbEE?oc=5
-- Missile alerts across Ukraine minutes after U.S.-brokered New Year ceasefire ends (NBC News, 2027-01-01T22:03) https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGhxaTRwakZOMHQ2ZTViVGRfY1NDc1RuSUVWVHNfb0N1SDZaLXBRNG5SUFVFMjFnYXBZX1pJZVY0alluM295RnNmVWNYRjRhaFY4OFI1c1hDWThySEpMWGRpdmpmQUctUWIzTDdYQlVrTlFxeVBSVWtPY3RXc2VGYXB6V2U0bGZOVUV3OTI3eUVYOGxWZFE?oc=5
+- Trump announces joint strikes with Israel against Iran, renewing conflict (WCYB, 2027-01-01T23:51) https://news.google.com/rss/articles/CBMixgFBVV95cUxQTnJNcVZwRjlTZFVSN19YWGJTa0dDWU81cXE1RXBmVk5NbHEzOEV0X3dEUUNIUktCeDJjU201TDhHSk85c2NRbzM4SGFEdlpkLWNmOUZzUTd4Nm50aGU0MmN1a3pENkYxNlp3RnlMOUwySXVSdkN5cW5Zdks5SEp1NXVoV2xadlhfYTF6NGlNdnlkb0xqU3VfTER5YVV6YVZpcm5kTEE2THBCSTdIcDlCZmdkdUt4OEJMbzdQQk5JSnZlNGZlS2c?oc=5
+- Missile alerts issued across Ukraine after New Year ceasefire ends (Al Jazeera, 2027-01-01T23:44) https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdlptQlNVZFZMQWg2YUV6VEh2TGlISmcxTm0xdjZuZHkwdG5sQTRCb2pLVFBXa2JTSUJKci1FemdxWnZJQ18wSHlZNUtfVmlJdjU0d0hfN1JDWnJta0J2NTN4cmRieXRoS0JJeC1CcFhLeC1ESV9iQnIyMUpoY2E0WUt3RWdVSTJMUUFleE1LSzdEVjJEQVdpT002aDFQOV9pcGJ6eTVNWjRZUdIBrwFBVV95cUxQWFJZRHVaZkNlbk1jRHllXzF4M3ZlMUFWdjRkS3Z4X3ByQmZDb1poY0tDQm5TTUhvSHNBMS1odFh5Z083MDhvUFNDbnI0TEd0cnJkWUlwRHFRRk9vN3RPNjhhamVJMmtGY2ZUSmR5d2NjbHkzOEE4eXhuaEZQd2g3VVdxbWYyeUZDMzdmckJ3MjdGbzVjTng5WXllcVZUZXFXUUtscmtRTnN4cnN1ODNF?oc=5
+- Trump announces joint strikes with Israel against Iran, renewing conflict (WWMT, 2027-01-01T23:44) https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcVptUHNzbDBBTU5raU11alkwQWR5Ym5QY1l5QS1hb0FSakVsSEZNQ1oxb2dsZnk4SjlaQlNIdFNhUGFIUl94aEhENmhjYXd4LTB0QVh2eTY4YTBnWEdpaGkzNXdwV09XUVFTSEdSQWJCYXAwYkowZGlKMnZTZEE2MEQ1bFhER2U2NUVmVGx2NXFmeEUtRlJNbDZDc09tYjdKZjJwN043eHpkYlB5NU9zRlVzN2pTcjRyeHB3?oc=5
+- Blasts heard in Tehran, Mashhad and other Iranian cities (Al Jazeera, 2027-01-01T23:25) https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUdwaFlyZ181TnNmRUtIekVha0RzaTRtd19yVTNnaGFQRUlQZl9pTWYtUWRENERPNDY0WFAtNU01ZkhXSzRXWFMyU3VpV2dBbTlNV0QwWHVWX3lwYjlRMU00QkRxYUxReDJNWDRjWTIxVU5zanRNeGt5aktOaTltM0twbWZmbFoxYVFPRGk0N1dOdjMyc2wxdlRhbW8wOHJj0gGmAUFVX3lxTFBaaHZhYy1McGNBcW4zcmFtMHBJei1IaFI2UUZSOFhnZjZGbFRDb0owbEdyVzNxZUxpUjRGQTdpSmEweE1aUnBMTnVYc2pjMmYtWFplNUlGN0ZDX1NkQWdMdTYyOFlZMHhHbE92VkdrblV6dkxvRGdMVnBpaUEwVWZHMzd3QlJaTEZlLVRsYzNwaTNfUGhoRjFWSGRMZFRfS0lteTZfY3c?oc=5
+- Clarks Summit's Jaya Yoga focuses on mindfulness and community to start 2027 (fox56.com, 2027-01-01T23:24) https://news.google.com/rss/articles/CBMisgFBVV95cUxPM04yYkp6ZnBBQVRfOFZ3UnpXT2plMkhfWGlFSUpJLVBXY25ZUm1wMUd2bnNpV1BvYkNhTjdHdGtfQkh5ZGNzLVE2LWFtRGF5WFZxcmsxQU9GOWl1dXJzLXlVVGRSbnFmTkxPQWdKRE5uczdDdExLTTBYdXB5SmRKN0dRblhNTldoR3pKMFdzSGFiZmV2enM5a1hxdXc4QUYxSXVLTnc0aFNnSndoX1RQd0hR?oc=5
+- Clarks Summit's Jaya Yoga focuses on mindfulness and community to start 2027 (fox56.com, 2027-01-01T23:23) https://news.google.com/rss/articles/CBMipwFBVV95cUxNS09BdklYTW9zRGlCbF9zVUJ5OUZUVHBTUEJOcC1fLXU5VV92bHdpZUg2cG1PamlEZmliTms3RVFIV1NZQ2V5dzdFVlZaU1REeHVveUVjSXNRMHNKR01KbHpkWnU1YXNGR1FMZ1RxSXJpejFFV09rc184WnkwX0NoZEVWVW4zUEI2SVlYY2p2cDBvYUp6dk9RSVJRd3QzX09tRExpZU1KVQ?oc=5
+- Trump revives a Red Scare law that sought to outlaw an American political party (Axios, 2027-01-01T23:21) https://news.google.com/rss/articles/CBMigAFBVV95cUxNQVBnWGJrYzN4VHVqdl8xd2VwVEJENEZfejVDeElEM2NvX1V5ZFJRQ1J2Z01iVy1SVmptUzZqSzN2YURHUVQyeDJJZGNmWVctSS1fdVlWdFh0bURPVDg1WjJfTlh6NXdOcHlsRFc5S0pfYjJ1SWM4RWl2eFBLSWhHMA?oc=5
+- A 48-hour New Year ceasefire between Russia and Ukraine comes to an end, (Al Arabiya English, 2027-01-01T23:14) https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSGR4LW1BZThyYmR1TkZkcVZfWTR6MWk2TjdocFFwU2tHRDduMF9UN1NPNm9NZmQ2UnFXVHJIRnNHY2p5SUZ0OG1Bd3J3OGlvSmtROGpLdTZVczZrb2FxdENRd0NiMGROZ2V5Q0Exd3RtUVg2ZVZQQTl1cF9LYlFjd3RwT1Y0SW9nbHVsWG0tODBQb3JrcUNaaUNhREwtd3hnSU5UR3ZwUXZUZXB6bDAyZFJPc2p5SXlEVDFTckRSYnnSAcYBQVVfeXFMTWVERXVna1VQSkFxSURwZDhUSFVWMHluS0VXQ2wwaFp6UlU4bTNOVXRlTnMzWExDeUF6THNWUFR4dVlIQkVlbFJtSlA4ZHpkQ193QmNwcTMwaERrbEVGVHR2c1hYUS1DQzNHSkxFWUdycHFSdHpRX0dGcE8wWE50UWVMNjQwVVZ5QlJRb0JnYXpZbExhS3RWU09melZvN1IwOXI2WGo5ejlaLUlyOG16bEdYdjFxQ0pNNHR3UFpDUEZlVk0xbUFn?oc=5
+- Explosions Reported Across Iran as Conflict Heats Back Up (NOTUS, 2027-01-01T23:13) https://news.google.com/rss/articles/CBMipAFBVV95cUxPbllOOEs5VXBPOUpxdzZaMEpFM3FPcWZtRVRCVy1XTDNGYVY5Z2ZLbmtZbW96cVRlMmwwOFRoUUNpemNybGJvZkFwMHE2Nkd1bVlhQl9VMk1rNDNxZ296VG1aUnFTUGl1TWxSeDdpWlJxcHlFUmU2VW5XUnVGQlVFcHJxR19OUkFjbVhQYmo3OUplazZCVldVWElzemJPbVV0a3BSMw?oc=5
 
 ## HEADLINES: WORLD
+- Israeli Strikes Kill 18 People in Gaza, Health Officials Say (The New York Times, 2027-01-01T23:38) https://news.google.com/rss/articles/CBMiggFBVV95cUxOMTdMRXl5bDBIb2VxNHk4VVd4NnJXeVBvdWhiSldtLW1xbGdjRjJCWUkxdURsRy1WdGZEa2hseFQ4SVdNRGxxaEdHd0ZzWXM3LVZzcjZmRGdOdE9iLTlVUFNISUc4anJCeXQwXzBXMTdKdTkzQWdBNk5hMlp0LW9qa2Nn?oc=5
+- Well-preserved mosaic from the 4th century BC found at ancient high school where Aristotle taught (FOX Weather, 2027-01-01T21:30) https://news.google.com/rss/articles/CBMimgFBVV95cUxPV1RNRmQyTEpxSmk1V3RORGdWX1E4enkwcHY1S2Rwb1RsN3ptSjZ4VGdTX05nV1h3WFlJWGZCRklYRXJOZHRZb1BTVXNaVDBFdHVmVHVuQkgyNXJPeGRBNk1qVkVZVDI2eHRnS0ZLbHEtbmwxSDRDLWxBWFB1MVMxcktIanJodmdoLS1ZclNfRHoxYzRJclRqS0xB0gGfAUFVX3lxTE9CS0tDRWQwVTNvcWlfZ3Zfd0FFdUtNVG1yUzJrNjVyR1pUdi1uT1lUYTBtdTVVVGRxRGRTbHNjX0szU1B3X3BqaXhjUjdLQ1BHcU1VcjdROW4xWDNnandrNW0yejU1Q1lSZktfVXNxei0xNlpvSGt1X1U1RmZ1UU44LXNaYXJYXzBRbjZ6d0dSZFhnaWlVaElTNkZYdHpJbw?oc=5
 - UK withdraws embassy staff from Iran as Trump weighs major military strikes (CNBC, 2027-01-01T20:58) https://news.google.com/rss/articles/CBMihwFBVV95cUxPVU5abzVmNmFlZWdnZDBBRlVORi1CWF9DeDlSVEV3VzhZZ19BQXI4d2trcFlWZjgzNGxGV1lRa3lrNVQtRkllZERuR0FUb01yRlpxSDlxNktCZW1UT1FQUWdVMzBzRUh4bXdnbHpKUi1uamJKc1Y0NVJTQ1hNQU5NY3pBZFMxeUXSAYwBQVVfeXFMTjJGaTRKUUVab3R1Z3d0UGszYXRudDJ0R3NmT3RsTnQwbVVDZG9FYUVGYWlNUDkxcDFWZC14Umo5ajNvMVBXRmg5dmVQWjBTR09EYVM2ZEJGaTJVTFQ0UG5jVEVjYXEybnRFY1pxNnBUMzZWT29zVU15N3VnRExjYjY4ZkpaZ1RCU3FRQzg?oc=5
-- Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran (Axios, 2027-01-01T20:51) https://news.google.com/rss/articles/CBMic0FVX3lxTE9UaXpHdWtrYms2eVlnV0pnMnVpS25FQWdIV2xCd2pDa0lkM0lacHFHY1VjQ0RWOWxXMkZSNTQzbFdvWW1ldEg2bk9FZGUwQ0hKWUdhMFg5TklFd0JRdVZmZGFIQl9qbmotWDZiUENSaGw1dDA?oc=5
+- Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran (Axios, 2027-01-01T20:46) https://news.google.com/rss/articles/CBMic0FVX3lxTE9UaXpHdWtrYms2eVlnV0pnMnVpS25FQWdIV2xCd2pDa0lkM0lacHFHY1VjQ0RWOWxXMkZSNTQzbFdvWW1ldEg2bk9FZGUwQ0hKWUdhMFg5TklFd0JRdVZmZGFIQl9qbmotWDZiUENSaGw1dDA?oc=5
 - Iran to Host Talks With Regional Powers as Trump Weighs Strikes (The New York Times, 2027-01-01T20:11) https://news.google.com/rss/articles/CBMinwFBVV95cUxNVnRnYTB0TnlyNTRTand4ZjlZSGhxU3RrbUhNeUNmTkdoeHhDRnktdUg3MzRKM2VGdU1LMGVYWjh3VjBfTl9lOEVBc1hvUFdJSzNmdi1GWDIyX1ROVW9uMnpzblNTY0FOYnYyc1ViWFNhZDdBaElkTWtXeEQ2NXpMSTI3N3plQ0d6LXBiMGdsTTVGRUJOX3kxZkhKdlZkNDQ?oc=5
-- Here’s where things stand as US-Iran tensions rise again (AP News, 2027-01-01T19:57) https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWpMUTg4UmxRMUlIMDdub0JsREJpVkNoQlRYVk1uYkM0TEtoNzVNYm5ha3ZQOFM5cnEyaXBySThkYThlZFZITFhwWkhWSFJsMjNzdUpKMWhQVDhRemxSdlIwSS1fZ3YyQmVtT1JyZ3ZyZkR4dy1BT3hzWjl1T2dwN3RUOWtySzIxdkpNZG1WSTVVdW4zMzZMemgtS1JhbFdQMDRF?oc=5
+- Here’s where things stand as Iran reports new strikes there (AP News, 2027-01-01T19:57) https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWpMUTg4UmxRMUlIMDdub0JsREJpVkNoQlRYVk1uYkM0TEtoNzVNYm5ha3ZQOFM5cnEyaXBySThkYThlZFZITFhwWkhWSFJsMjNzdUpKMWhQVDhRemxSdlIwSS1fZ3YyQmVtT1JyZ3ZyZkR4dy1BT3hzWjl1T2dwN3RUOWtySzIxdkpNZG1WSTVVdW4zMzZMemgtS1JhbFdQMDRF?oc=5
+- Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site (Reuters, 2027-01-01T19:32) https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVRtcTdfSUk1a05pMkNXa0dJbWdUSVJvWm5VRk53dXBZbC1Oc0ctV2YtdGRiOGxKdHN1d0tDSnl5bWlkU2JwMDl1QTFLeDhwMWlzNTNySEJRbTY2bUdveGo5aGI1TmNXcGI4bEVaUHJkczZ2MXYycTNsY2ZjVjE5em41ZGFUMkUwQ2JHRHF0bTBTS01rUk9NWFJPelR3VFJEeE1sZ2p3Rm9YUldkQzJDeE1uUHlydWJSRENkbFpOcVotLVZQWVhHSkJR?oc=5
 - Storm Éric slams France, snarling holiday travel with wind, rain and snow (AP News, 2027-01-01T18:34) https://news.google.com/rss/articles/CBMioAFBVV95cUxQUV9iajRFUzJtMTZZQ0ZoaXF6Z3BVN0IxeVU0VXU1NXFJYnlDM2RIRjRyc1VoRGVKQWd6ZDA1a2Z2Q2xhemc2QldXVE80RnpibWZnb0wwRjBabExIaHdnQm9TVDN2a1Fyb0RPWVhrMEJJSUlfQkRSTDhlTEQ4Nm1adURoLS10YlpUT3VRUEZtd0t5Z1Z5Qi1mblJPZTliQTZ5?oc=5
 - Five Hamas, Palestinian Islamic Jihad terrorists killed in New Year's Day strikes (The Jerusalem Post, 2027-01-01T18:32) https://news.google.com/rss/articles/CBMibkFVX3lxTE9LejhFQW41OXQ2SVVNRlhORlZFU3ltWFBNVlpaOWtNZ0d3bXBjeHkyWks1OVBxZmM4eWJNeGxUZDh4bjQyTEVjS05SdmVpdGtJUlZZVUgtdUdLSncwVFNBeTFqRUZQaG9jdkJiSGNn?oc=5
-- Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot (Reuters, 2027-01-01T18:20) https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUg5LWRvZk1tajhWN3FOblNoTExhVkRkUmwzZE5BeWtoajRMSExUTmlFd01uSy1ZX3hHQl9pQXZBQTdVbnlzaWVWRjBjMEQtbnhMMzFTR1JpbmlEOTRNR2tvUjhPR1F6b1lSemhTU2Z6cG5DcTgxZ0pJaUVHTFh6UTBMWW5Ib2tKTXZoaGdqRVNPbXJmU2tzNF9sTUk4a0dqcUhsNkxEcm9wMDBUTWJJV0xrQmdDcUdK?oc=5
-- At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days (France 24, 2027-01-01T18:02) https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYkxnUV9HWnFNNkxTUHpncndUcWFiSjQtaTNKNzRscTd5QmE0TzZXVG1nREdkUW9GQWpiZkdMVXBqUHJjay1lWUVDbUZ1dGFuRDRyUUtPcFZKT0ZmSHJLN1ZzQzQzUkl5ZmhodEtKSF80M2ZrLWpIVXMxQ3owMHpTWEFlcGR3UlZzLVhWTlhGbDIyemNlN2NRd0kzRzV2QWhRQmxnYzVoUE4zTmhwV3RIczRCMzUzYUhzWk81MkRpSndyNnBwVkM5UnAybmw1YU1B?oc=5
-- At Ellis Island, White Europeans enjoyed a virtual open door (The Washington Post, 2027-01-01T18:00) https://news.google.com/rss/articles/CBMipwFBVV95cUxNLUtGZVFRSl9YQnY3SjV6ekxxQ2xJbWFHa3dqVFJvLVpQT2Fhd3N0WmQ2SFB3V1NmN3JNeVBBMnpUeU1OTFh0MHNBbG5NZ2Q1YmxmUW0xczRyV2s5cjlLYzJvRk1XU2tJMHRSZlRJWk51QUpnZ1RHczNUeEk2TjVQRzUxYlFYUEwwcVduTklJM1FfaXFqcnZDSmZhZVBoX2FYc2t5a3JYOA?oc=5
 
 ## HEADLINES: BUSINESS
+- JetBlue Plane Lands With Collapsed Nose Gear at Florida Airport (The New York Times, 2027-01-01T22:42) https://news.google.com/rss/articles/CBMihAFBVV95cUxQcWR0VnJNWG1kUmpNaWhKT0l5QUFCSTR5UFl4OWtzRFBsUWRxQVlSd0tpVHVwWGs4MWs0VGhvYno5NTlUOTN3UHprMThwakZMc1Itd3FMeUY5bm9lSFVUQXRDdnQ1bVV2Y00wQk5vNWNVbmRDVTBNNlhqUTJuWVVadllEajQ?oc=5
+- Thrill seekers reveal their weirdest and wackiest New Years resolutions at the 2027 Coney Island polar plunge (New York Post, 2027-01-01T22:16) https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRUJ4UXV0SlB4NnhwdEZHc3dqWjBhNmZmMGM1aVpSZTZCUngyNEZLZlo2LUpUREJld1FHYXU3Y1RFbjJqcjNLSU5QeGZZeVdzN1BidGJNNDVSMGVFQXNweG5RaDVtTmVsQUNnTjQwTGVQd2V4R2Q2WUpFWnZqeVpEQUVkejhSWnV4a0g0OThZQ3FFWGtrTjFhVEpkZzBWcGY3QXRiVkZHbHVfbW9sYXNvaTFraktpbGNtbHVzMEstS0FzS1BFRldqMDdUeXJfclM0ZFFDZV9qT0FITElDVV9UN0x3?oc=5
 - Law Firms Feared an AI Bust. Instead They Got a Boom. (WSJ, 2027-01-01T20:08) https://news.google.com/rss/articles/CBMikgFBVV95cUxPVkpCby1RS29iXzR1NGluMDdidUl1MjRjNVVSeEt3TUQtZ3pLSjhKSWk3UUo4Rm1yd0pTLTJHLUNCY0Z6MHV0ZldWak84SEtlRXg3eFhzdXRRNDhmRUxnVnF3UVVZbGZUQmxhRXYtRFVPeFdydW5CYVBILUVoVkdNc2poMy1mVUhHVlBZTHZaQXR6dw?oc=5
-- China proposes law to curb runaway AI models, raising hope of US safety pact (The Guardian, 2027-01-01T18:33) https://news.google.com/rss/articles/CBMingFBVV95cUxPVHM4dlp5QUFIVHRXU0V3QlY5TmJGZW9rWWVaS0thYzkybTlhelVMMmd1TUFlY1cxOFMyNzFVcVpmbXZaRENSLVVaWFJtZXNZVTJwMzd0dXNDTGpIX1RuTlV4MzBvSkxjR1MydGpEZG92MTVYVUE3MzlBMW1IY3c1eE9FRDhxNTkwbl9MeGg3ckkyeFJUZmNSSlpBcFVCdw?oc=5
+- Seattle NYE altercation at Pacific Place goes viral (FOX 13 Seattle, 2027-01-01T19:54) https://news.google.com/rss/articles/CBMibEFVX3lxTE52ZlVxTnROZGgtUk9TZ0RXLWFQV1k4bVFadDNMUmJXLXpKR05NV2lFZWlYUnBEQUpHTFJ5VFM2M1BkYk5EcXVaRFZfUlEyN3ljeXNaUE9pTDROcFYtMFNISTYwWmpkb2toQlRsaNIBckFVX3lxTE1SQjZQckF6WnYwbTFOMGVFcUphbW4yNUFYczN2UXJRc3AzcjJqWktiUjl4SEdxWW5ONjFWME92RUl5S0VCNkFMd2FWZkd2OVZvdGxnRFVtTUk0dTdBQ3VXSldubGxXTHhLdGN2UWVFY09Ndw?oc=5
+- Gucci owner Kering dumped more than 150,000 handbags, shoes and other luxury goods last year (CBS News, 2027-01-01T19:44) https://news.google.com/rss/articles/CBMihAFBVV95cUxQVkZuNzBWQUhyaU8yR2N2Vl83RGVLd1hzc0Zsb0hUVDdaSnhOeU1HQWI4Z180dllhVGJRQ3VRODI2dERYTF9DbEhleEhxZVlOaTlCMmdPMlBIRVdMYi1jN1ZMS1VoWHlXRHZjZjB4RjI4V0dUeG1jMTZyQl9sdVRiRXBidWo?oc=5
 - ‘Get ready for Monday’ as data point to New Year’s swings - Jim Bianco (SPY) (Seeking Alpha, 2027-01-01T18:10) https://news.google.com/rss/articles/CBMipwFBVV95cUxOYTJnVzlzaUtPcTRmcWUzUlFqY0MyWmJUR1NiZEF3VEtlYjdkdGRkdjI0ZzVFT1l5V1hJbm10ekdNTDNVQWRjbjduSWk5UEwxZU42d0JEOFp5M2dpbHZxLXVRT3UzUmw1ZzNHUkZUZmhCN1RBRHRuNmRBV1Zrb2UzMklFZ01JeGpCWkhpaDEteHlfYlQ5WFdWRUlBS2hnaEQzN1JlMjYtYw?oc=5
 - Much loved California restaurant mogul dies suddenly, leaving behind wife and two young sons (New York Post, 2027-01-01T17:56) https://news.google.com/rss/articles/CBMirAFBVV95cUxPSjRLVUlleTFObFZ2WjdoWDd6SkRrQlVOQ0NIUzh1Z1ItR2VfTlFwSHI1cVdFVjA4RVNHNWJkMjFJN0ZlcHRpeDFRSWJmZXRQUG1yTnNpRlFKTS1ZZ1E1LWYzRzNJX2ZWaG9Kb2RFOGpmcWhseGxBVWZvZllTS3haQWRZRVZUMGthS2V2MHhMdVBJMGFsUmEyNlN1NU1pZDZVRGoxd1M1VUtrZmto?oc=5
 - Tolls for drivers, fares for MTA and PATH riders going up in 2027 (Gothamist, 2027-01-01T17:49) https://news.google.com/rss/articles/CBMilgFBVV95cUxPV3hGcm1qdmVjVy1YR2dvNTZsMGF3ZXlWdk5PYnM2cHhwWUVEeFJxY1QxcjlCSjczTHNBYUNZVW9HOU54S1VzQVo0am9qdGxVUFp5TS1pLUtBTlhWM3NzMHBZWUk3SEdERldMRnNpRmJ6MkFCNDhCYVduS1AwbEs0RVJHQkh1T3BrVE1HcTNxNnJ5VjJXWWc?oc=5
 - Ford sends clear message to Americans priced out of trucks (TheStreet, 2027-01-01T17:37) https://news.google.com/rss/articles/CBMirwFBVV95cUxOWkhZZ2tDdTJWTVFRWnhSNVNzVWtvLVJnMEhwZ1NUSG5LOGdyajJfc1RRRl9FeG5pUTVLVFBua1JmaHJxeWc2ZkF1cjJUb1V1MEgwUjJFY3FoY0U4cS04ZUVHX3hkYjMzU0RSWWRXOHlycnFfWFRIcU14ZkRDWjNoNENQS3RmeWJPTkp0LVdHVXNkMmJ4N0xIWkRvUFNUN3VnWGk4MmhPTWlxaEZuNGlV?oc=5
-- Anthropic says it ‘unintentionally’ sent chat and location data to a third party (The Verge, 2027-01-01T16:56) https://news.google.com/rss/articles/CBMiogFBVV95cUxOekxraXduQVB3WGJ4LUZ5LXg5dUhYbG9aWEotUTBIZ0pKODQyMUtJWk1SSUc2NTJ0a3VYcW1xaTVYSGwzRXdHemFUd1BxTnJMV24yc1o2SlBPY0tlTnRwUlQtZ0t1cU9LZkNadUV2QzRJUkJLRVZpSTZPYWwwMXMtZUJsSVNnQnJ6bjM2TEVGd1V1a3dGZjEtc2hJS0VmMjRxV2c?oc=5
-- Two Tesla Optimus Gen 3 robots play a three-minute football match (The Next Web, 2027-01-01T16:40) https://news.google.com/rss/articles/CBMieEFVX3lxTFBGZmhFVGYtY3FZLXFRcjRVbzJIVm5fYzZuYmptMWl4QW1GVXctZnpzTmlCTGJyS3gza2RvVWVwOWxVYXA2eE5zT3BEbHQ5NFYwWWdrenBVMmRxLWZsekRuUDZhQVJzQnRnc2tzeUZSY21tX2NoRUptQw?oc=5
-- Sephora birthday gifts 2027: Full list and how to redeem (The Points Guy, 2027-01-01T14:01) https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xMXlVdHR3Y0hpdVFwamRwcV8yUUpsOWxiSi01YjVPaGVlR1h2T3h0OFRoREF1MFhOQjFueXhaQWRWc3dnam15cXEwblVRR1o0dEFFdDZEN1pLTU95QUhPRXRVMURieHp3?oc=5
 
 ## WATCHLIST MOVERS (largest daily moves, with the latest headline)
 Hanwha Aerospace (012450.KS, Korea largest): 752,000 d1 -3.22% w1 +3.58% | Samsung Electro-Mechanics, Samsung Life, Celltrion fill void left by shipbuilding, defense and nuclear stocks in Kospi top 10
@@ -196,4 +196,4 @@ Hitachi (6501.T, Japan largest): 6,008 d1 +0.99% w1 +3.78% | Sony, Hitachi and 9
 JPMorgan (JPM): ex-dividend 2027-01-06
 
 ## DATA GAPS IN THIS RUN
-Tickers without a price: SI=F
+none
